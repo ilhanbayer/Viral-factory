@@ -186,3 +186,4 @@ Kuyruk (kullanıcının seçtiği konular): S008 Tarsus'un Gizemli Kazısı (5 b
 - B4: liste kartı yerine bölünmüş ekran çalıştı; ancak "DİLEK TUT" araması (Hen's Eye, ikinci kullanım) bir kuş çizimi getirdi → a 1,5. Puan 8,9 (paylaşılmadı). B5: Binbirdirek araması yine açık hava kalıntısı → 9,0.
 - Düzeltme: "DİLEK TUT" → "Basilica Cistern column", Binbirdirek → "Cistern of Philoxenos" (Binbirdirek'in Bizans adı). Yeniden üretim tetiklendi; B4/B5 4 Ara 17:00/20:30'a o sürümden zamanlanacak.
 - Ders: aynı Commons araması bir bölümde ikinci kez kullanılınca tekrar önleme yüzünden alakasız sonuç gelebiliyor; ikinci kullanımda farklı ama dar arama yaz.
+- video-21: B4 "DİLEK TUT" artık oyma desenli sarnıç sütunu → 9,1; B5 Binbirdirek hâlâ açık hava görseli (Commons'ta iç mekân fotoğrafı az) → 9,0. B4 4 Ara 17:00, B5 4 Ara 20:30 Metricool'da zamanlandı. Siyah kare 0, −14,0/−14,1 LUFS.
