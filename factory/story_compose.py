@@ -217,6 +217,23 @@ def render_chunk(args):
                     if si > 0 and t - t0s < 0.12:   # çekim içi kesme: kısa flaş
                         fr = fr + 90 * (1 - (t - t0s) / 0.12)
                     fr = np.clip(fr, 0, 255).astype(np.uint8)
+            # 28 Kas: uzun fotoğraf sahnelerinde polaroid kart ile sahnenin KENDİ fotoğrafının tam ekran,
+            # net, hareketli çekimi ~1,4 sn'de bir dönüşümlü (referanstaki gibi tam ekran gerçek foto; ekran hiç sabit kalmaz)
+            pfull = False
+            own = show.get("_local") if show.get("type") == "photo" else None
+            if own and D > 2.2:
+                n_ = max(2, int(round(D / 1.4)))
+                sub_ = D / n_
+                j_ = min(n_ - 1, int(t / sub_))
+                if j_ % 2 == 1:
+                    bdf = BR.load_full(own, W, H)
+                    if bdf is not None:
+                        fr = BR.shot_frame(bdf, W, H, t - j_ * sub_, sub_, s["i"] * 13 + j_)
+                        if t - j_ * sub_ < 0.08:
+                            fr = np.clip(fr.astype(np.int16) + int(80 * (1 - (t - j_ * sub_) / 0.08)), 0, 255).astype(np.uint8)
+                        pfull = True
+                        bdp = None
+                        cs = cs or (0, (0, own, 0))
             # anahtar kelimede tüm kare (arka plan fotoğrafı dahil) kısa zoom darbesi
             bpunch = sum(max(0.0, 1 - (t - h) / 0.22) for h in hot if t >= h)
             if bpunch > 0.01 and cs:
@@ -230,6 +247,9 @@ def render_chunk(args):
             layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             if is_mg:
                 MG.draw(layer, show, t, D, u)
+            elif pfull:
+                if show.get("label"):
+                    MG._stamp(layer, ST.up(show["label"]), W / 2, H * 0.17, u, MG.PAL["yellow"], rot=-3, size=40)
             else:
                 ST.ghost_word(fr, kw, t, D, W, H, u)
                 ST.draw_visual(layer, show, t, D, cx, cy, u)

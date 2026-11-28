@@ -54,6 +54,29 @@ def load_bd(path, W, H):
     return out
 
 
+def load_full(path, W, H):
+    """28 Kas: sahnenin KENDİ fotoğrafı için tam ekran, net ve parlak sürüm (b-roll zeminindeki gibi karartılmaz)."""
+    key = ("full", path, W, H)
+    if key in _CACHE:
+        return _CACHE[key]
+    out = None
+    try:
+        im = Image.open(path).convert("RGB")
+        k = 1.25
+        sc = max(W * k / im.width, H * k / im.height)
+        im = im.resize((int(im.width * sc) + 2, int(im.height * sc) + 2), Image.LANCZOS)
+        a = np.array(im).astype(np.float32)
+        hh, ww = a.shape[:2]
+        yy, xx = np.mgrid[0:hh, 0:ww].astype(np.float32)
+        d = np.sqrt(((xx - ww / 2) / (ww / 2)) ** 2 + ((yy - hh / 2) / (hh / 2)) ** 2)
+        a = a * 1.04 * np.clip(1.18 - 0.38 * d, 0.55, 1)[..., None]   # hafif vinyet, alt yazı için alt/üst biraz koyu
+        out = np.clip(a, 0, 255).astype(np.uint8)
+    except Exception as e:
+        print("  [foto] okunamadı:", path, type(e).__name__)
+    _CACHE[key] = out
+    return out
+
+
 def shot_frame(bd, W, H, t, dur, seed):
     """Tek çekim: yön ve hareket tohumdan; yakınlaşma/uzaklaşma + kayma + perspektif eğim."""
     rng = np.random.default_rng(seed)
