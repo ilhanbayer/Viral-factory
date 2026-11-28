@@ -116,7 +116,11 @@ def _fit(d, text, size, maxw, weight=800):
 
 def _stamp(img, text, cx, cy, u, col, rot=-8, size=46):
     """Eğik etiket/rozet (ör. '1100'LER', 'SELÇUKLU')."""
+    size = size * 1.45   # 28 Kas: rozet yazıları büyütüldü (referansta okunaklı, iri)
     f = ST.F(size * u, 900)
+    while f.getlength(text) + 44 * u > img.size[0] * 0.86 and size > 30:
+        size *= 0.92
+        f = ST.F(size * u, 900)
     tw = int(f.getlength(text) + 44 * u)
     th = int(size * 1.55 * u)
     im = Image.new("RGBA", (tw, th), (0, 0, 0, 0))

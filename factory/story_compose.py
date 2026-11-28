@@ -123,6 +123,37 @@ def assign_backdrops(segs, extra=None):
         s["bd"] = cand[0] if cand else extra
 
 
+# 28 Kas: infografik sahneleri 3-5 sn tek görüntüde kalıyordu (referansta ~1-1,5 sn'de bir yeni görüntü).
+# Uzun infografik beat'leri alt çekimlere bölünür: her ~1,4 sn'de hızlı "snap zoom" ile yeni kadraj
+# (yakın plan / geniş / yana kaymış) + 0,08 sn flaş. Ardışık beat'lerde kadraj sırası farklı başlar.
+MG_FRAMES = [(1.0, 0.0, 0.0, 0.0), (1.22, 0.0, -0.015, -1.2), (1.12, 0.06, 0.0, 1.0), (1.26, -0.05, -0.01, 0.0),
+             (1.08, -0.05, 0.05, -0.8)]
+
+
+def _mg_reframe(fr, t, D, bi, cx, cy):
+    H, W = fr.shape[:2]
+    n = max(2, int(round(D / 1.4)))
+    sub = D / n
+    j = min(n - 1, int(t / sub))
+    order = MG_FRAMES[(bi % 2) * 2:] + MG_FRAMES[:(bi % 2) * 2]
+    z1, ox1, oy1, a1 = order[j % len(order)]
+    z0, ox0, oy0, a0 = order[(j - 1) % len(order)] if j > 0 else (z1, ox1, oy1, a1)
+    e = ST.eo(ST.cl((t - j * sub) / 0.16)) if j > 0 else 1.0
+    z = z0 + (z1 - z0) * e
+    ox, oy, an = ox0 + (ox1 - ox0) * e, oy0 + (oy1 - oy0) * e, a0 + (a1 - a0) * e
+    z *= 1.0 + 0.03 * ((t - j * sub) / sub)   # alt çekim içinde de yavaş itme
+    if abs(z - 1.0) < 1e-3 and abs(an) < 1e-3:
+        out = fr
+    else:
+        M = cv2.getRotationMatrix2D((cx, cy), an, z)
+        M[0, 2] += ox * W
+        M[1, 2] += oy * H
+        out = cv2.warpAffine(fr, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    if j > 0 and t - j * sub < 0.08:
+        out = np.clip(out.astype(np.int16) + int(70 * (1 - (t - j * sub) / 0.08)), 0, 255).astype(np.uint8)
+    return out
+
+
 def render_chunk(args):
     segs, fmt, brand, theme, out_path, preview, total = (list(args) + [None])[:7]
     cv2.setNumThreads(1)
@@ -214,6 +245,8 @@ def render_chunk(args):
             if pulse > 0.01:
                 f += red_vig * np.array(ST.C["red"], np.float32) * 0.55 * pulse
             fr = np.clip(f, 0, 255).astype(np.uint8)
+            if is_mg and D > 2.2:
+                fr = _mg_reframe(fr, t, D, s["i"], cx, cy)
             fr = ST.transition(fr, trans, t, s["i"]) if s["i"] > 0 else fr
             ST.hud(fr, gt, total, W, H, hu)
             ST.draw_caption(fr, s["kinds"], s["words"], t, W / 2, H * P["cap_y"], P["cap_u"])
