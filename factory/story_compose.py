@@ -5,10 +5,11 @@ import re
 import os
 import subprocess
 import time
-from multiprocessing import Pool
+from multiprocessing import get_context
 
 import numpy as np
 import cv2
+cv2.setNumThreads(1)   # 28 Kas: fork öncesi OpenCV iş parçacıkları alt süreçleri kilitliyordu (S014 B2'de 5 saat donma)
 from PIL import Image, ImageFilter
 
 from . import tts
@@ -152,6 +153,13 @@ def _mg_reframe(fr, t, D, bi, cx, cy):
     if j > 0 and t - j * sub < 0.08:
         out = np.clip(out.astype(np.int16) + int(70 * (1 - (t - j * sub) / 0.08)), 0, 255).astype(np.uint8)
     return out
+
+
+def _worker_init(logo, lang):
+    """spawn ile açılan alt süreçlere ebeveynin ayarlarını (logo, dil) taşı."""
+    BR.LOGO.update(logo)
+    ST.LANG = lang
+    cv2.setNumThreads(1)
 
 
 def render_chunk(args):
@@ -681,8 +689,26 @@ def produce_one(vid, beats, fmt, brand, theme, publish, out_dir, use_tts=True, w
     jobs = [(c, fmt, brand, theme, os.path.join(work, f"c_{i:03d}.mp4"), None, total) for i, c in enumerate(chunks)]
     todo = [j for j in jobs if not os.path.exists(j[4])]
     t0 = time.time()
-    with Pool(workers or os.cpu_count()) as pool:
-        list(pool.imap_unordered(render_chunk, todo))
+    # 'spawn' bağlamı: ebeveyn süreçte AI görseli için kullanılan OpenCV/OpenMP iş parçacıkları fork sonrası
+    # alt süreçleri kilitleyebiliyor. Ayrıca her parça için zaman sınırı: takılırsa havuz kapatılıp tekrar denenir.
+    for attempt in range(3):
+        todo = [j for j in jobs if not os.path.exists(j[4])]
+        if not todo:
+            break
+        ctx = get_context("spawn")
+        pool = ctx.Pool(workers or os.cpu_count(), initializer=_worker_init, initargs=(dict(BR.LOGO), ST.LANG))
+        try:
+            rs = [pool.apply_async(render_chunk, (j,)) for j in todo]
+            for r in rs:
+                r.get(timeout=900)
+            pool.close()
+        except Exception as e:
+            print(f"  [render] parça hatası/zaman aşımı ({type(e).__name__}); deneme {attempt + 1}/3")
+            pool.terminate()
+        finally:
+            pool.join()
+    if any(not os.path.exists(j[4]) for j in jobs):
+        raise RuntimeError("render tamamlanamadı")
     print(f"  render {time.time() - t0:.0f}s")
     sfx, voices, events, inten, wind = plan_audio(segs, total)
     mix = A.build_mix(total, voices, sfx, inten, wind, events, bpm=72)
