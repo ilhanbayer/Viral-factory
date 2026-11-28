@@ -422,12 +422,10 @@
     {
      "say": "Science is simpler: the cistern's *humidity* keeps the stone wet.",
      "show": {
-      "type": "list",
-      "items": [
-       "HIGH HUMIDITY",
-       "COOL STONE",
-       "DRIPPING WATER"
-      ]
+      "type": "split",
+      "top": "TEARS?",
+      "bottom": "HUMIDITY",
+      "badge": "SCIENCE"
      }
     },
     {
@@ -451,9 +449,10 @@
     {
      "say": "Visitors still put a finger in its hole and make a *wish*.",
      "show": {
-      "type": "icon",
-      "name": "star",
-      "label": "MAKE A WISH"
+      "type": "photo",
+      "search": "Hen's Eye column Basilica Cistern",
+      "label": "MAKE A WISH",
+      "extra": 2
      }
     },
     {
@@ -574,7 +573,7 @@
      "say": "Like *Binbirdirek*, which now hosts concerts and events.",
      "show": {
       "type": "photo",
-      "search": "Binbirdirek Cistern",
+      "search": "Binbirdirek Cistern interior",
       "label": "BINBIRDIREK CISTERN",
       "extra": 2
      }

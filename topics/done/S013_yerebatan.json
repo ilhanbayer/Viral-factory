@@ -449,12 +449,10 @@
     {
      "say": "Bilim ise basit konuşuyor: Sarnıçtaki *nem* yüzeyi hep ıslak tutuyor.",
      "show": {
-      "type": "list",
-      "items": [
-       "YÜKSEK NEM",
-       "SERİN TAŞ",
-       "DAMLAYAN SU"
-      ]
+      "type": "split",
+      "top": "GÖZYAŞI?",
+      "bottom": "NEM",
+      "badge": "BİLİM"
      }
     },
     {
@@ -478,9 +476,10 @@
     {
      "say": "Ziyaretçiler hâlâ sütunun deliğine parmağını sokup *dilek* tutuyor.",
      "show": {
-      "type": "icon",
-      "name": "star",
-      "label": "DİLEK TUT"
+      "type": "photo",
+      "search": "Hen's Eye column Basilica Cistern",
+      "label": "DİLEK TUT",
+      "extra": 2
      }
     },
     {
@@ -602,7 +601,7 @@
      "say": "Binbirdirek ise bugün etkinlik ve *konserlere* ev sahipliği yapıyor.",
      "show": {
       "type": "photo",
-      "search": "Binbirdirek Cistern",
+      "search": "Binbirdirek Cistern interior",
       "label": "BİNBİRDİREK SARNICI",
       "extra": 2
      }
