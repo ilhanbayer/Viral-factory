@@ -25,9 +25,15 @@ def gen_doc(prompt, w, h, seed, out, tries=4):
     return gen(prompt, w, h, seed, out, tries=tries, pre=DOC_PRE, style=DOC_STYLE)
 
 
-def gen(prompt, w, h, seed, out, model="flux", tries=5, pre=None, style=None):
+FAILS = [0]   # 28 Kas: art arda başarısız üretim sayacı (Pollinations çökünce iş saatlerce uzamasın)
+
+
+def gen(prompt, w, h, seed, out, model="flux", tries=3, pre=None, style=None):
     if os.path.exists(out) and os.path.getsize(out) > 20000:
         return out
+    if FAILS[0] >= 3:
+        print("  [ai-görsel] servis art arda başarısız; bu çalışmada atlanıyor (Commons/havuz fotoğrafı kullanılacak)")
+        return None
     full = f"{PRE if pre is None else pre}{prompt}. {STYLE if style is None else style}"
     q = urllib.parse.quote(full[:1800], safe="")
     url = (f"https://image.pollinations.ai/prompt/{q}?width={w}&height={h}&seed={seed}&model={model}"
@@ -35,15 +41,17 @@ def gen(prompt, w, h, seed, out, model="flux", tries=5, pre=None, style=None):
     for k in range(tries):
         try:
             req = urllib.request.Request(url, headers=UA)
-            data = urllib.request.urlopen(req, timeout=180).read()
+            data = urllib.request.urlopen(req, timeout=75).read()
             if len(data) > 20000 and data[:3] in (b"\xff\xd8\xff", b"\x89PN"):
                 open(out, "wb").write(data)
                 _clean(out)
+                FAILS[0] = 0
                 return out
             print("  [görsel] geçersiz yanıt", len(data))
         except Exception as e:
             print("  [görsel] hata", type(e).__name__, str(e)[:80])
-        time.sleep(8 * (k + 1))
+        time.sleep(6 * (k + 1))
+    FAILS[0] += 1
     return None
 
 
