@@ -158,3 +158,9 @@ Kuyruk (kullanıcının seçtiği konular): S008 Tarsus'un Gizemli Kazısı (5 b
 - Paylaşım: EN Derinkuyu Part 4 (TxfObMNtvYM), Part 5 (ax3ZWk8kKak) ve Troy uzun video (4dhtgtYug8I, 1920x1080 doğrulandı) yüklendi. TR Truva uzun videosu 4 Ara 15:00'te Metricool'da zamanlı (1920x1080 doğrulandı).
 - Sorun: Metricool'daki 28 Kas 15:00 Göbeklitepe uzun videosu "You have reached your Metricool account limit" hatası verdi (Shorts etkilenmedi). Video Zapier TR yedek bağlantısıyla yüklendi (qNdj1fBgN78). 30 Kas / 2 Ara / 4 Ara uzun videoları izlenecek.
 - Kuyruk: S015 Ayasofya'nın Sırları (TR, 5 bölüm) + S015e Secrets of Hagia Sophia (EN) yazıldı (bölüm başı 2 AI sahnesi: Nika isyanı, kubbe çöküşü, Varang Muhafızları).
+
+## 2026-11-28 (20:50) — S014 Pamukkale üretimi 5 saat dondu: neden ve çözüm
+- Actions 16. çalışma 300 dk sınırında iptal oldu. Log: B1 157 sn'de render edildi; B2'de 2 AI görseli üretildikten sonra ("[ai-görsel] üretildi" ×2, araya 3 kez HTTP 402) render havuzu hiç ilerlemedi.
+- Neden: ebeveyn süreç AI görselini OpenCV ile işledi (çok iş parçacıklı), sonra `multiprocessing` **fork** ile alt süreç açtı → alt süreçler kilitlendi (bilinen OpenCV/OpenMP + fork sorunu). B1'de AI görseli olmadığı için sorun çıkmadı.
+- Çözüm: render havuzu artık **spawn** bağlamında (logo/dil alt süreçlere taşınıyor), parça başına 15 dk zaman sınırı + 3 deneme, `cv2.setNumThreads(1)`. Yerelde EN parça ile doğrulandı (HT logosu ve FOLLOW animasyonu doğru, 1080x1920).
+- S014/S014e kuyrukta; S013 çalışmasından sonra ek üretim (46172513810) tetiklendi.
