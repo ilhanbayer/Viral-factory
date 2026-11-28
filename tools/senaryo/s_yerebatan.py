@@ -56,7 +56,7 @@ dict(title="Bu Sütun Yüzyıllardır Ağlıyor mu? 💧 Bölüm 4 #shorts",desc
  ("Bilim ise basit konuşuyor: Sarnıçtaki *nem* yüzeyi hep ıslak tutuyor.",SPLIT("GÖZYAŞI?","NEM","BİLİM")),
  ("Benzer desenli sütunlar bir zamanlar *Theodosius Forumu'nda* da vardı.",P("Theodosius Forum column","THEODOSİUS FORUMU")),
  ("Yani sütun büyük ihtimalle başka bir yapıdan *getirildi*.",P("Basilica Cistern","DEVŞİRME SÜTUN")),
- ("Ziyaretçiler hâlâ sütunun deliğine parmağını sokup *dilek* tutuyor.",P("Hen's Eye column Basilica Cistern","DİLEK TUT")),
+ ("Ziyaretçiler hâlâ sütunun deliğine parmağını sokup *dilek* tutuyor.",P("Basilica Cistern column","DİLEK TUT")),
  ("Bölüm 5'te: *James Bond* bu sarnıçta ne arıyordu?",T(["BÖLÜM 5","JAMES BOND","BURADA"])),
  ("*Takip et* ki kaçırma.",FOL)]),
 dict(title="James Bond Bu Sarnıçta Kayıkla Gezdi 🎬 Bölüm 5 #shorts",desc="1963 yapımı 'Rusya'dan Sevgilerle' filmi, Dan Brown'un 'Cehennem'i, 2017-2022 restorasyonu ve İstanbul'un diğer sarnıçları.",tags=TAGS,
@@ -70,7 +70,7 @@ dict(title="James Bond Bu Sarnıçta Kayıkla Gezdi 🎬 Bölüm 5 #shorts",desc
  ("2017'de sarnıç *depreme* karşı güçlendirme için kapatıldı.",BLD("columns","GÜÇLENDİRME","2017"),"riser"),
  ("2022'de yeni ışıkları ve *sanat eserleriyle* yeniden açıldı.",SIGN("YENİDEN AÇIK","green",tag="2022")),
  ("İstanbul'un altında yüzlerce sarnıç daha var; *Şerefiye* ve *Binbirdirek* gibi.",P("Theodosius Cistern","ŞEREFİYE SARNICI")),
- ("Binbirdirek ise bugün etkinlik ve *konserlere* ev sahipliği yapıyor.",P("Binbirdirek Cistern interior","BİNBİRDİREK SARNICI")),
+ ("Binbirdirek ise bugün etkinlik ve *konserlere* ev sahipliği yapıyor.",P("Cistern of Philoxenos","BİNBİRDİREK SARNICI")),
  ("Dizinin sonu! Sen Yerebatan'a gittin mi? *Yorumlara yaz*.",SPLIT("GİTTİM","GİTMEDİM","YEREBATAN")),
  ("Yeni dizi için *takip et*.",FOL)]),
 ]

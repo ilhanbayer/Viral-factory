@@ -477,7 +477,7 @@
      "say": "Ziyaretçiler hâlâ sütunun deliğine parmağını sokup *dilek* tutuyor.",
      "show": {
       "type": "photo",
-      "search": "Hen's Eye column Basilica Cistern",
+      "search": "Basilica Cistern column",
       "label": "DİLEK TUT",
       "extra": 2
      }
@@ -601,7 +601,7 @@
      "say": "Binbirdirek ise bugün etkinlik ve *konserlere* ev sahipliği yapıyor.",
      "show": {
       "type": "photo",
-      "search": "Binbirdirek Cistern interior",
+      "search": "Cistern of Philoxenos",
       "label": "BİNBİRDİREK SARNICI",
       "extra": 2
      }

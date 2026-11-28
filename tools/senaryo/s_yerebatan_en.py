@@ -54,7 +54,7 @@ dict(title="This Column Has Been Crying for Centuries 💧 Part 4 #shorts",desc=
  ("Science is simpler: the cistern's *humidity* keeps the stone wet.",SPLIT("TEARS?","HUMIDITY","SCIENCE")),
  ("Similar columns once stood in the *Forum of Theodosius*.",P("Theodosius Forum column","FORUM OF THEODOSIUS")),
  ("So it was probably *recycled* from another building.",P("Basilica Cistern","A RECYCLED COLUMN")),
- ("Visitors still put a finger in its hole and make a *wish*.",P("Hen's Eye column Basilica Cistern","MAKE A WISH")),
+ ("Visitors still put a finger in its hole and make a *wish*.",P("Basilica Cistern column","MAKE A WISH")),
  ("In Part 5: what was *James Bond* doing down here?",T(["PART 5","JAMES BOND","WAS HERE"])),
  ("*Follow* so you don't miss it.",FOL)]),
 dict(title="James Bond Rowed a Boat Through Here 🎬 Part 5 #shorts",desc="From Russia with Love (1963), Dan Brown's Inferno, the 2017–2022 restoration and Istanbul's other hidden cisterns.",tags=TAGS,
@@ -68,7 +68,7 @@ dict(title="James Bond Rowed a Boat Through Here 🎬 Part 5 #shorts",desc="From
  ("In 2017 it closed for *earthquake* strengthening.",BLD("columns","STRENGTHENING","2017"),"riser"),
  ("It reopened in 2022 with new lights and *art installations*.",SIGN("REOPENED","green",tag="2022")),
  ("And Istanbul hides *hundreds* more cisterns underground.",P("Theodosius Cistern","THEODOSIUS CISTERN")),
- ("Like *Binbirdirek*, which now hosts concerts and events.",P("Binbirdirek Cistern interior","BINBIRDIREK CISTERN")),
+ ("Like *Binbirdirek*, which now hosts concerts and events.",P("Cistern of Philoxenos","BINBIRDIREK CISTERN")),
  ("Series finale! Would you visit? *Comment* below.",SPLIT("I WOULD","NO WAY","GO DOWN?")),
  ("*Follow* for the next hidden story.",FOL)]),
 ]
