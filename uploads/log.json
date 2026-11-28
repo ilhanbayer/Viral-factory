@@ -1,7 +1,7 @@
 {
  "months": {
   "2026-11": {
-   "uploads": 33,
+   "uploads": 35,
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil"
   }
  },
@@ -240,7 +240,7 @@
    "type": "video",
    "media": "yatay-S009_gobeklitepe_dizi",
    "format": "yatay 1920x1080",
-   "status": "ERROR 28 Kas: You have reached your Metricool account limit"
+   "status": "Metricool ERROR (account limit) → 28 Kas 17:03 Zapier TR yedek bağlantısıyla yüklendi: qNdj1fBgN78"
   },
   "video-12-S010_derinkuyu_urgup_full": {
    "post_id": 443288117,
@@ -430,7 +430,16 @@
    "subscribers": 53,
    "views": 36397,
    "videos": 62
+  },
+  "stats_2026-11-28": {
+   "subscribers": 53,
+   "views": 36439,
+   "videos": 65
+  },
+  "zapier_uploaded": {
+   "yatay-S009_gobeklitepe_dizi": "qNdj1fBgN78"
   }
  },
- "note_yon": "26 Kas: kullanıcı isteği — Shorts dikey, normal videolar gerçek yatay (yatay.yml). Eski birlestir.yml çıktıları (Tarsus TR vK2BinGNMCM, Göbekli Tepe EN VHKSKHNlxus) dikey görünümlü yayınlandı."
+ "note_yon": "26 Kas: kullanıcı isteği — Shorts dikey, normal videolar gerçek yatay (yatay.yml). Eski birlestir.yml çıktıları (Tarsus TR vK2BinGNMCM, Göbekli Tepe EN VHKSKHNlxus) dikey görünümlü yayınlandı.",
+ "note_metricool_limit": "28 Kas: Metricool uzun YouTube videosunda 'You have reached your Metricool account limit' verdi (Shorts gönderileri etkilenmedi). 30 Kas, 2 Ara, 4 Ara uzun videolarını gün içinde kontrol et; hata verirse Zapier TR yedek bağlantısıyla yükle."
 }
