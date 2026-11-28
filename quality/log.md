@@ -172,3 +172,12 @@ Kuyruk (kullanıcının seçtiği konular): S008 Tarsus'un Gizemli Kazısı (5 b
 - Puan: TR 8,6 / 8,4 / 8,6 / 8,4 / 8,6 · EN 8,6 / 8,4 / 8,6 / 8,4 / 8,6 → 9 hedefinin altında, PAYLAŞILMADI.
 - İyileştirme (bugün, 3.): fotoğraf sahnelerinde polaroid kart ile sahnenin **kendi fotoğrafının tam ekran, net (karartılmamış) hareketli çekimi** ~1,4 sn'de bir dönüşümlü; tam ekran çekimde etiket sarı rozetle üstte (`BR.load_full`, `story_compose` pfull). Yerel önizlemede doğrulandı.
 - S013/S013e tekrar kuyruğa alındı; S014 üretiminin ardından ek üretim tetiklenecek.
+
+## 2026-11-28 (22:15) — S013 Yerebatan (TR) + S013e (EN), video-19: tam ekran foto dönüşümlü motor
+- Hata yok; süreler TR 38,5-39,6 sn; 1080x1920; ses −14,0…−14,2 LUFS; siyah kare 0, donma 0; b-roll havuzu 21-27 (hepsi ≥ 8); render parça başı 159-237 sn (spawn havuzu sorunsuz).
+- Tam ekran foto dönüşümü çalışıyor: polaroid ile sahnenin kendi fotoğrafının net, renkli tam ekran çekimi ~1,4 sn'de bir değişiyor; ekran hiçbir an 2 sn'den uzun aynı kalmıyor. Yerebatan sütunları, Medusa başları, Justinianus mozaiği artık tam ekran ve canlı.
+- Puan (a görsel-konu / b kanca / c ritim / d içerik / e ses-yazı):
+  - B1 9,0 (a 1,6: "Büyük Saray" görseli zayıf eşleşme) · B2 9,2 · B3 9,2 · B4 8,8 (a 1,4: liste kartının arkasında alakasız eski gazete/çiçek görseli, "DİLEK TUT" ikonu sokak fotoğrafı üstünde) · B5 9,0 (Binbirdirek görseli açık hava kalıntısı).
+  - EN aynı sahne yapısı: 9,0 / 9,2 / 9,2 / 8,8 / 9,0.
+- Paylaşım: TR B1-B3 Metricool'da 3 Ara 17:00, 3 Ara 20:30, 4 Ara 13:00 zamanlandı (AI görseli yok, AI bayrakları false).
+- Düzeltme: B4'te eski liste kartı → bölünmüş ekran (GÖZYAŞI? / NEM), "DİLEK TUT" ikonu → Ağlayan Sütun fotoğrafı; B5 Binbirdirek araması "Binbirdirek Cistern interior". S013/S013e kuyruğa geri kondu ve yeniden üretim tetiklendi; B4-B5 yeni sürümden paylaşılacak.

@@ -370,6 +370,36 @@
    "type": "video",
    "media": "yatay-S012_truva",
    "format": "yatay 1920x1080"
+  },
+  "video-19-S013_yerebatan_part1": {
+   "post_id": 445732407,
+   "at": "2026-12-03T17:00+03:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "quality": "9+"
+  },
+  "video-19-S013_yerebatan_part2": {
+   "post_id": 445732445,
+   "at": "2026-12-03T20:30+03:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "quality": "9+"
+  },
+  "video-19-S013_yerebatan_part3": {
+   "post_id": 445732483,
+   "at": "2026-12-04T13:00+03:00",
+   "networks": [
+    "youtube",
+    "instagram",
+    "tiktok"
+   ],
+   "quality": "9+"
   }
  },
  "en_channel": {
