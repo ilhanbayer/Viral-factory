@@ -164,3 +164,11 @@ Kuyruk (kullanıcının seçtiği konular): S008 Tarsus'un Gizemli Kazısı (5 b
 - Neden: ebeveyn süreç AI görselini OpenCV ile işledi (çok iş parçacıklı), sonra `multiprocessing` **fork** ile alt süreç açtı → alt süreçler kilitlendi (bilinen OpenCV/OpenMP + fork sorunu). B1'de AI görseli olmadığı için sorun çıkmadı.
 - Çözüm: render havuzu artık **spawn** bağlamında (logo/dil alt süreçlere taşınıyor), parça başına 15 dk zaman sınırı + 3 deneme, `cv2.setNumThreads(1)`. Yerelde EN parça ile doğrulandı (HT logosu ve FOLLOW animasyonu doğru, 1080x1920).
 - S014/S014e kuyrukta; S013 çalışmasından sonra ek üretim (46172513810) tetiklendi.
+
+## 2026-11-28 (21:30) — S013 Yerebatan (TR) + S013e (EN) yeniden üretim (video-17, infografik alt çekim motoru)
+- Hata yok, süre 22 dk. Süreler TR 38,5-39,6 sn; hepsi 1080x1920; ses −14,0…−14,2 LUFS; siyah kare 0, 2,5 sn'den uzun donma 0.
+- Gelişme: infografik sahneleri artık ~1,4 sn'de bir kadraj değiştiriyor, rozet yazıları büyük ve okunaklı ("336 SÜTUN", "9 METRE").
+- Kalan kusurlar: fotoğraf sahnelerinde polaroid kart 3-4 sn aynı kalıyor (arka plan değişse de ana görüntü sabit algılanıyor); B1 "Büyük Saray" görseli zayıf eşleşme; B3'te bir b-roll karesi mor renk kaymalı heykel; kanca hâlâ polaroid içinde (tam ekran değil).
+- Puan: TR 8,6 / 8,4 / 8,6 / 8,4 / 8,6 · EN 8,6 / 8,4 / 8,6 / 8,4 / 8,6 → 9 hedefinin altında, PAYLAŞILMADI.
+- İyileştirme (bugün, 3.): fotoğraf sahnelerinde polaroid kart ile sahnenin **kendi fotoğrafının tam ekran, net (karartılmamış) hareketli çekimi** ~1,4 sn'de bir dönüşümlü; tam ekran çekimde etiket sarı rozetle üstte (`BR.load_full`, `story_compose` pfull). Yerel önizlemede doğrulandı.
+- S013/S013e tekrar kuyruğa alındı; S014 üretiminin ardından ek üretim tetiklenecek.
