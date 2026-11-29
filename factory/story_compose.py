@@ -221,11 +221,13 @@ def render_chunk(args):
             # net, hareketli çekimi ~1,4 sn'de bir dönüşümlü (referanstaki gibi tam ekran gerçek foto; ekran hiç sabit kalmaz)
             pfull = False
             own = show.get("_local") if show.get("type") == "photo" else None
-            if own and D > 2.2:
+            is_hook = s["i"] == 0 and bool(show.get("hook"))
+            if own and (D > 2.2 or is_hook):
                 n_ = max(2, int(round(D / 1.4)))
                 sub_ = D / n_
                 j_ = min(n_ - 1, int(t / sub_))
-                if j_ % 2 == 1:
+                # 29 Kas: kancada ilk an (0-0,3 sn) polaroid değil, en çarpıcı fotoğrafın TAM EKRAN canlı çekimi
+                if j_ % 2 == (0 if is_hook else 1):
                     bdf = BR.load_full(own, W, H)
                     if bdf is not None:
                         fr = BR.shot_frame(bdf, W, H, t - j_ * sub_, sub_, s["i"] * 13 + j_)
@@ -469,6 +471,46 @@ def _ai_photo(sh, cache):
 AI_USED = [False]
 
 
+def _vivid_score(path):
+    """Renk canlılığı (Hasler-Süsstrunk) + parlaklık + kontrast: kanca karesi için 'çarpıcılık' puanı."""
+    im = cv2.imread(path)
+    if im is None:
+        return -1
+    im = cv2.resize(im, (320, int(320 * im.shape[0] / max(1, im.shape[1])))).astype(np.float32)
+    b, g, r = im[..., 0], im[..., 1], im[..., 2]
+    rg, yb = r - g, 0.5 * (r + g) - b
+    col = np.sqrt(rg.std() ** 2 + yb.std() ** 2) + 0.3 * np.sqrt(rg.mean() ** 2 + yb.mean() ** 2)
+    gray = im.mean(axis=2)
+    bright = gray.mean()
+    return col + 0.35 * gray.std() - 0.25 * abs(bright - 140)
+
+
+def _vivid_pick(query, cache, n=5):
+    """Kanca fotoğrafı: aramanın ilk n uygun sonucundan en çarpıcı olanı seç; seçilmeyenler havuza açık kalır."""
+    try:
+        titles = [t for t in _commons_search(query) if t not in USED_TITLES][: n + 3]
+    except Exception:
+        return None, None
+    cands = []
+    for tt in titles:
+        if len(cands) >= n:
+            break
+        url, credit = commons_lookup(title=tt)
+        if not url:
+            continue
+        USED_TITLES.discard(tt)
+        fn = _download(url, cache)
+        if fn:
+            cands.append((_vivid_score(fn), tt, url, credit))
+    if not cands:
+        return None, None
+    cands.sort(key=lambda c: -c[0])
+    sc, tt, url, credit = cands[0]
+    USED_TITLES.add(tt)
+    print(f"  [kanca] {len(cands)} aday içinden en canlı seçildi: {tt[:60]} (puan {sc:.0f})")
+    return url, credit
+
+
 def fetch_photos(beats, cache):
     """'photo' sahneleri: url, commons (dosya adı) ya da search (arama) ile telifsiz görsel indir.
     Bulunamazsa 'fallback_scene' varsa sahne canlandırmasına, yoksa ikona düşer."""
@@ -483,6 +525,8 @@ def fetch_photos(beats, cache):
         if sh.get("ai") and (sh.get("ai_first") or not (sh.get("commons") or sh.get("search") or url)):
             if _ai_photo(sh, cache):
                 continue
+        if not url and sh.get("hook") and sh.get("search") and not sh.get("commons"):
+            url, credit = _vivid_pick(sh["search"], cache)   # 29 Kas: kancada en canlı/renkli aday
         if not url and (sh.get("commons") or sh.get("search")):
             url, credit = commons_lookup(sh.get("commons"), sh.get("search"))
             if not url and sh.get("commons") and sh.get("search"):
@@ -673,6 +717,8 @@ def produce_one(vid, beats, fmt, brand, theme, publish, out_dir, use_tts=True, w
     os.makedirs(work, exist_ok=True)
     print(f"▶ {vid} [{fmt}]: seslendirme + zaman çizelgesi")
     AI_USED[0] = False
+    if beats and beats[0].get("show", {}).get("type") == "photo":
+        beats[0]["show"]["hook"] = True   # 29 Kas: kanca = en canlı aday + tam ekran açılış
     fetch_photos(beats, os.path.join(out_dir, "_photos"))
     if beats and beats[0].get("show", {}).get("type") == "photo":
         beats[0]["show"].setdefault("circle", True)   # kanca: ilk fotoğrafta kırmızı daire vurgusu

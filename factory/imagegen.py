@@ -17,7 +17,7 @@ UA = {"User-Agent": "viral-factory/1.0 (https://github.com/ilhanbayer/viral-fact
 
 DOC_PRE = "photorealistic historical documentary reconstruction, cinematic still: "
 DOC_STYLE = ("shot on 35mm film, natural light, realistic textures, accurate period details, muted documentary color grade, "
-             "shallow depth of field, highly detailed, no text, no letters, no watermark, no logo, no modern objects")
+             "shallow depth of field, highly detailed, all people fully clothed in modest period dress, no nudity, family friendly, no text, no letters, no watermark, no logo, no modern objects")
 
 
 def gen_doc(prompt, w, h, seed, out, tries=4):
@@ -39,6 +39,8 @@ def gen(prompt, w, h, seed, out, model="flux", tries=3, pre=None, style=None):
     url = (f"https://image.pollinations.ai/prompt/{q}?width={w}&height={h}&seed={seed}&model={model}"
            f"&nologo=true&private=true&enhance=false")
     for k in range(tries):
+        if k == tries - 1 and model == "flux":   # 29 Kas: son denemede yedek model (flux 402 veriyordu)
+            url = url.replace("model=flux", "model=turbo")
         try:
             req = urllib.request.Request(url, headers=UA)
             data = urllib.request.urlopen(req, timeout=75).read()
@@ -50,6 +52,9 @@ def gen(prompt, w, h, seed, out, model="flux", tries=3, pre=None, style=None):
             print("  [görsel] geçersiz yanıt", len(data))
         except Exception as e:
             print("  [görsel] hata", type(e).__name__, str(e)[:80])
+            if "402" in str(e) or "429" in str(e):   # anonim kota/sıra dolu: daha uzun bekle
+                time.sleep(20 * (k + 1))
+                continue
         time.sleep(6 * (k + 1))
     FAILS[0] += 1
     return None

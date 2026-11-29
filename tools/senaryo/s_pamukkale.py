@@ -1,8 +1,9 @@
 import sys; sys.path.insert(0,'.')
 from series import *
+KAY="\n\nKaynak: UNESCO, Britannica, Pamukkale Ören Yeri (T.C. Kültür ve Turizm Bakanlığı)."
 TAGS=["#pamukkale","#hierapolis","#denizli","#tarih","#ilginçbilgiler","#shorts"]
 parts=[
-dict(title="Pamukkale Kar Değil, Bakın Ne? ☁️ Bölüm 1 #shorts",desc="Denizli'deki Pamukkale travertenleri: sıcak su kaynaklarındaki kireçten binlerce yılda oluşan beyaz teraslar. 1988'den beri UNESCO Dünya Mirası.",tags=TAGS,
+dict(title="Pamukkale Kar Değil, Bakın Ne? ☁️ Bölüm 1 #shorts",desc="Denizli'deki Pamukkale travertenleri: sıcak su kaynaklarındaki kireçten binlerce yılda oluşan beyaz teraslar. 1988'den beri UNESCO Dünya Mirası."+KAY,tags=TAGS,
  thumb={"lines":["KAR DEĞİL","BAKIN NE?"],"red":1,"photo_search":"Pamukkale travertines"},
  broll=["Pamukkale","Pamukkale travertines","Pamukkale terraces","Hierapolis"],
  beats=[
@@ -17,23 +18,23 @@ dict(title="Pamukkale Kar Değil, Bakın Ne? ☁️ Bölüm 1 #shorts",desc="Den
  ("Ama bir dönem bu beyaz tepe *kahverengiye* döndü.",P("Pamukkale terraces","NE OLDU?")),
  ("Bölüm 2'de: travertenlerin üstüne kurulan *oteller*.",T(["BÖLÜM 2","TEPENİN ÜSTÜNDEKİ","OTELLER"])),
  ("Kaçırmamak için *takip et*.",FOL)]),
-dict(title="Pamukkale'nin Üstüne Otel Yapılmıştı 🏨 Bölüm 2 #shorts",desc="Travertenlerin üstüne yapılan oteller, havuzları kurutan su ve UNESCO sonrası yıkım: bugün teraslarda neden çıplak ayakla yürünüyor?",tags=TAGS,
+dict(title="Pamukkale'nin Üstüne Otel Yapılmıştı 🏨 Bölüm 2 #shorts",desc="Travertenlerin üstüne yapılan oteller, havuzları kurutan su ve UNESCO sonrası yıkım: bugün teraslarda neden çıplak ayakla yürünüyor?"+KAY,tags=TAGS,
  thumb={"lines":["TEPENİN ÜSTÜNE","OTEL"],"red":1,"photo_search":"Pamukkale travertines"},
  broll=["Pamukkale","Pamukkale travertines","Pamukkale tourists","Hierapolis"],
  beats=[
- ("Bir zamanlar Pamukkale'nin *tam üstünde* oteller vardı.",P("Pamukkale travertines","PAMUKKALE · DENİZLİ"),"hit"),
+ ("Bir zamanlar Pamukkale'nin *tam üstünde* oteller vardı.",P("Pamukkale aerial view","PAMUKKALE · DENİZLİ"),"hit"),
  ("Turizm patlayınca tepeye *oteller* ve yollar yapıldı.",P("Pamukkale","TEPEDEKİ OTELLER",ai="1980s hotels and a paved road built directly on top of the white travertine terraces of Pamukkale, tourists and parked cars, faded color photograph",ai_first=True)),
  ("Sıcak su otellerin *havuzlarına* çekildi.",BLD("house","OTEL HAVUZLARI","1980'LER")),
  ("Su gelmeyen teraslar kurudu ve *kararmaya* başladı.",P("Pamukkale terraces","KURUYAN TERASLAR"),"riser"),
  ("Anlatılana göre insanlar teraslarda *motosikletle* bile geziyordu.",P("Pamukkale travertines","TERASLARDA MOTOSİKLET",ai="a 1980s motorbike riding across the white travertine pools of Pamukkale, splashing water, faded color photograph",ai_first=True)),
  ("Kar gibi beyaz teraslar *gri-kahverengi* bir renge döndü.",P("Pamukkale travertines","RENGİ KARARDI")),
- ("UNESCO listesine girince oteller *yıkıldı*.",P("Hierapolis","OTELLER YIKILDI")),
+ ("UNESCO listesine girince oteller *yıkıldı*.",P("Pamukkale travertines","OTELLER YIKILDI",ai="1990s excavators demolishing a concrete hotel building next to the white travertine terraces of Pamukkale, dust in the air, workers in hard hats, faded color photograph",ai_first=True)),
  ("Tepeden geçen yol da *kaldırıldı*.",P("Pamukkale pools","YOL KALDIRILDI")),
  ("Bugün teraslarda sadece *çıplak ayakla* yürünebiliyor.",P("Pamukkale tourists","ÇIPLAK AYAK KURALI")),
  ("Su artık havuzlara *sırayla* veriliyor ki beyaz kalsın.",RATIO(10,4,"SIRAYLA SULAMA")),
  ("Bölüm 3'te: tepenin üstündeki *Cehennem Kapısı*.",T(["BÖLÜM 3","CEHENNEM","KAPISI"])),
  ("Kaçırmamak için *takip et*.",FOL)]),
-dict(title="Cehennem Kapısı Pamukkale'de 🔥 Bölüm 3 #shorts",desc="Hierapolis'teki Plutonion: içine girenin öldüğü anlatılan antik mağara. 2013'te İtalyan arkeologlar yeniden buldu; ölümlerin sırrı karbondioksit.",tags=TAGS,
+dict(title="Cehennem Kapısı Pamukkale'de 🔥 Bölüm 3 #shorts",desc="Hierapolis'teki Plutonion: içine girenin öldüğü anlatılan antik mağara. 2013'te İtalyan arkeologlar yeniden buldu; ölümlerin sırrı karbondioksit."+KAY,tags=TAGS,
  thumb={"lines":["CEHENNEM","KAPISI"],"red":1,"photo_search":"Ploutonion Hierapolis"},
  broll=["Ploutonion Hierapolis","Hierapolis","Pluto statue","Hierapolis ruins"],
  beats=[
@@ -48,7 +49,7 @@ dict(title="Cehennem Kapısı Pamukkale'de 🔥 Bölüm 3 #shorts",desc="Hierapo
  ("Gaz ağır olduğu için yere çöküyor; boylu rahipler belki de bu yüzden *kurtuldu*.",P("Hierapolis","GAZ YERDE KALIYOR")),
  ("Sence rahipler sırrı biliyor muydu? *Yorumlara yaz*.",SPLIT("BİLİYORLARDI","ŞANS","RAHİPLER")),
  ("Bölüm 4'te: *Kleopatra Havuzu*. Kaçırmamak için takip et.",FOL)]),
-dict(title="Antik Sütunların Arasında Yüzülen Havuz 🏊 Bölüm 4 #shorts",desc="Pamukkale Antik Havuz (Kleopatra Havuzu): depremde düşen antik sütunların arasında sıcak suda yüzmek. Kleopatra efsanesi ve gerçek.",tags=TAGS,
+dict(title="Antik Sütunların Arasında Yüzülen Havuz 🏊 Bölüm 4 #shorts",desc="Pamukkale Antik Havuz (Kleopatra Havuzu): depremde düşen antik sütunların arasında sıcak suda yüzmek. Kleopatra efsanesi ve gerçek."+KAY,tags=TAGS,
  thumb={"lines":["SÜTUNLARIN","ARASINDA YÜZ"],"red":1,"photo_search":"Antique Pool Pamukkale"},
  broll=["Antique Pool Pamukkale","Cleopatra pool Hierapolis","Hierapolis","Pamukkale"],
  beats=[
@@ -56,7 +57,7 @@ dict(title="Antik Sütunların Arasında Yüzülen Havuz 🏊 Bölüm 4 #shorts"
  ("Sütunlar Hierapolis'teki bir *depremde* suya devrildi.",P("Cleopatra pool Hierapolis","DEPREMDE DÜŞEN SÜTUNLAR")),
  ("Su yıl boyu yaklaşık *36 derece*.",DOC("ÖLÇÜM","ANTİK HAVUZ","36","DERECE",sub="YIL BOYU · YAKLAŞIK"),"riser"),
  ("Havuzun bilinen adı *Kleopatra Havuzu*.",SIGN("KLEOPATRA HAVUZU","brown")),
- ("Efsaneye göre Antonius burayı Kleopatra'ya *hediye* etti.",P("Cleopatra pool Hierapolis","EFSANE",ai="Queen Cleopatra bathing in a warm turquoise thermal pool among marble Roman columns, steam rising, golden hour",ai_first=True)),
+ ("Efsaneye göre Antonius burayı Kleopatra'ya *hediye* etti.",P("Cleopatra VII bust Altes Museum","EFSANE · KLEOPATRA")),
  ("Ama Kleopatra'nın burada yüzdüğüne dair *kanıt yok*.",TAPE("KANIT YOK")),
  ("Havuzun dibinde mermer *sütun parçaları* hâlâ yatıyor.",P("Cleopatra pool Hierapolis","SUYUN ALTINDAKİ SÜTUNLAR")),
  ("Antik çağda Hierapolis zaten bir *şifa* şehriydi.",P("Hierapolis","ŞİFALI SULAR ŞEHRİ")),
@@ -64,17 +65,17 @@ dict(title="Antik Sütunların Arasında Yüzülen Havuz 🏊 Bölüm 4 #shorts"
  ("Bugün de su kabarcıklarla *köpürüyor*.",P("Antique Pool Pamukkale","KABARCIKLI SU")),
  ("Bölüm 5'te: Hierapolis'teki *dünyanın en eski makinesi*.",T(["BÖLÜM 5","EN ESKİ","MAKİNE"])),
  ("Kaçırmamak için *takip et*.",FOL)]),
-dict(title="Bu Mezar Taşında Bir Makine Var ⚙️ Bölüm 5 #shorts",desc="Hierapolis Nekropolü, Ammianos'un mezarındaki taş kesme makinesi kabartması (krank-biyel düzeneğinin bilinen en eski tasviri) ve Aziz Filipus.",tags=TAGS,
+dict(title="Bu Mezar Taşında Bir Makine Var ⚙️ Bölüm 5 #shorts",desc="Hierapolis Nekropolü, Ammianos'un mezarındaki taş kesme makinesi kabartması (krank-biyel düzeneğinin bilinen en eski tasviri) ve Aziz Filipus."+KAY,tags=TAGS,
  thumb={"lines":["MEZARDA","MAKİNE"],"red":1,"photo_search":"Hierapolis sawmill"},
  broll=["Hierapolis necropolis","Hierapolis sawmill","Hierapolis theatre","Martyrium of Saint Philip Hierapolis"],
  beats=[
  ("Pamukkale'deki bir mezar taşında *bir makine* çizili.",P("Hierapolis sawmill","AMMİANOS'UN MEZARI"),"hit"),
  ("Hierapolis'in nekropolünde *1.200'den fazla* mezar var.",P("Hierapolis necropolis","HİERAPOLİS NEKROPOLÜ")),
  ("Bunlardan biri Marcus Aurelius *Ammianos* adlı bir ustanın.",P("Hierapolis necropolis tomb","USTANIN MEZARI")),
- ("Taşta su gücüyle çalışan bir *taş kesme* makinesi var.",P("Hierapolis sawmill","SU GÜCÜYLE TAŞ KESME",ai="reconstruction of a 3rd century Roman water-powered stone sawmill: a large wooden water wheel driving cranks and connecting rods that move two saw blades through marble blocks, Hierapolis",ai_first=True),"riser"),
+ ("Taşta su gücüyle çalışan bir *taş kesme* makinesi var.",P("Roman water wheel","SU GÜCÜYLE TAŞ KESME",ai="reconstruction of a 3rd century Roman water-powered stone sawmill: a large wooden water wheel driving cranks and connecting rods that move two saw blades through marble blocks, Hierapolis",ai_first=True),"riser"),
  ("Bu, krank ve biyel düzeneğinin bilinen *en eski* tasviri.",POD("HİERAPOLİS",title="EN ESKİ TASVİR")),
  ("Yaklaşık *1.700 yıl* önce, MS 3. yüzyılda yapıldı.",DOC("TARİHLEME","AMMİANOS MEZARI","1.700","YILLIK",sub="MS 3. YÜZYIL")),
- ("Yani bu taş, sanayi devriminden çok önceki bir *mühendisliğin* kanıtı.",BLD("bridge","ANTİK MÜHENDİSLİK")),
+ ("Yani bu taş, sanayi devriminden çok önceki bir *mühendisliğin* kanıtı.",SPLIT("MS 3. YÜZYIL","1760'LAR","1.500 YIL")),
  ("Şehrin dev tiyatrosu bugün hâlâ *ayakta*.",P("Hierapolis theatre","HİERAPOLİS TİYATROSU")),
  ("Havari *Filipus*'un burada öldüğüne inanılıyor.",P("Martyrium of Saint Philip Hierapolis","AZİZ FİLİPUS ANITI")),
  ("Dizinin sonu! Pamukkale'ye gittin mi? *Yorumlara yaz*.",SPLIT("GİTTİM","GİTMEDİM","PAMUKKALE")),

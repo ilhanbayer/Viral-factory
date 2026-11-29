@@ -1,9 +1,10 @@
 import sys; sys.path.insert(0,'.')
 from series import *
+KAY="\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism."
 FOL={"type":"icon","name":"eye","label":"FOLLOW · TURN ON NOTIFICATIONS"}
 TAGS=["#pamukkale","#hierapolis","#turkey","#history","#shorts"]
 parts=[
-dict(title="This Isn't Snow. It's Pamukkale ☁️ Part 1 #shorts",desc="The travertine terraces of Pamukkale in Denizli, Türkiye: white limestone pools built by hot spring water over thousands of years. A UNESCO World Heritage Site since 1988.",tags=TAGS,
+dict(title="This Isn't Snow. It's Pamukkale ☁️ Part 1 #shorts",desc="The travertine terraces of Pamukkale in Denizli, Türkiye: white limestone pools built by hot spring water over thousands of years. A UNESCO World Heritage Site since 1988."+KAY,tags=TAGS,
  thumb={"lines":["NOT SNOW","SO WHAT IS IT?"],"red":1,"photo_search":"Pamukkale travertines"},
  broll=["Pamukkale","Pamukkale travertines","Pamukkale terraces","Hierapolis"],
  beats=[
@@ -18,23 +19,23 @@ dict(title="This Isn't Snow. It's Pamukkale ☁️ Part 1 #shorts",desc="The tra
  ("But for years, this white hill was turning *brown*.",P("Pamukkale terraces","WHAT HAPPENED?")),
  ("In Part 2: the *hotels* built on top of it.",T(["PART 2","HOTELS ON","THE TERRACES"])),
  ("*Follow* so you don't miss it.",FOL)]),
-dict(title="They Built Hotels on Top of Pamukkale 🏨 Part 2 #shorts",desc="Hotels on the travertines, spring water diverted into their pools, and the demolition after UNESCO listing: why you now walk Pamukkale barefoot.",tags=TAGS,
+dict(title="They Built Hotels on Top of Pamukkale 🏨 Part 2 #shorts",desc="Hotels on the travertines, spring water diverted into their pools, and the demolition after UNESCO listing: why you now walk Pamukkale barefoot."+KAY,tags=TAGS,
  thumb={"lines":["HOTELS ON","TOP OF IT"],"red":1,"photo_search":"Pamukkale travertines"},
  broll=["Pamukkale","Pamukkale travertines","Pamukkale tourists","Hierapolis"],
  beats=[
- ("There used to be *hotels* right on top of Pamukkale.",P("Pamukkale travertines","PAMUKKALE · DENİZLİ"),"hit"),
+ ("There used to be *hotels* right on top of Pamukkale.",P("Pamukkale aerial view","PAMUKKALE · DENİZLİ"),"hit"),
  ("When tourism boomed, hotels and *roads* went up on the hill.",P("Pamukkale","HOTELS ON THE HILL",ai="1980s hotels and a paved road built directly on top of the white travertine terraces of Pamukkale, tourists and parked cars, faded color photograph",ai_first=True)),
  ("The hot spring water was pumped into hotel *swimming pools*.",BLD("house","HOTEL POOLS","1980S")),
  ("Terraces without water dried out and started to turn *dark*.",P("Pamukkale terraces","DRYING TERRACES"),"riser"),
  ("Reportedly, people even rode *motorbikes* across the terraces.",P("Pamukkale travertines","MOTORBIKES ON THE POOLS",ai="a 1980s motorbike riding across the white travertine pools of Pamukkale, splashing water, faded color photograph",ai_first=True)),
  ("The snow-white stone turned *grey and brown*.",P("Pamukkale travertines","LOSING ITS WHITE")),
- ("After the UNESCO listing, the hotels were *demolished*.",P("Hierapolis","HOTELS DEMOLISHED")),
+ ("After the UNESCO listing, the hotels were *demolished*.",P("Pamukkale travertines","HOTELS DEMOLISHED",ai="1990s excavators demolishing a concrete hotel building next to the white travertine terraces of Pamukkale, dust in the air, workers in hard hats, faded color photograph",ai_first=True)),
  ("The road over the terraces was *removed* too.",P("Pamukkale pools","ROAD REMOVED")),
  ("Today you can only walk the terraces *barefoot*.",P("Pamukkale tourists","BAREFOOT ONLY")),
  ("Water is now sent to the pools in *rotation* to keep them white.",RATIO(10,4,"WATER IN ROTATION")),
  ("In Part 3: the *Gate to Hell* above the terraces.",T(["PART 3","THE GATE","TO HELL"])),
  ("*Follow* so you don't miss it.",FOL)]),
-dict(title="The Real Gate to Hell Is in Türkiye 🔥 Part 3 #shorts",desc="The Ploutonion of Hierapolis: an ancient cave where animals died instantly. Rediscovered by Italian archaeologists in 2013; the killer was carbon dioxide.",tags=TAGS,
+dict(title="The Real Gate to Hell Is in Türkiye 🔥 Part 3 #shorts",desc="The Ploutonion of Hierapolis: an ancient cave where animals died instantly. Rediscovered by Italian archaeologists in 2013; the killer was carbon dioxide."+KAY,tags=TAGS,
  thumb={"lines":["GATE","TO HELL"],"red":1,"photo_search":"Ploutonion Hierapolis"},
  broll=["Ploutonion Hierapolis","Hierapolis","Pluto statue","Hierapolis ruins"],
  beats=[
@@ -49,7 +50,7 @@ dict(title="The Real Gate to Hell Is in Türkiye 🔥 Part 3 #shorts",desc="The 
  ("The gas is heavy and stays low, so tall priests may have *breathed above it*.",P("Hierapolis","THE GAS STAYS LOW")),
  ("Did the priests know the trick? *Comment* below.",SPLIT("THEY KNEW","PURE LUCK","PRIESTS")),
  ("In Part 4: *Cleopatra's Pool*. *Follow* so you don't miss it.",FOL)]),
-dict(title="Swim Between 2,000-Year-Old Columns 🏊 Part 4 #shorts",desc="The Antique Pool of Pamukkale, known as Cleopatra's Pool: warm spring water over ancient columns toppled by an earthquake. The legend and the facts.",tags=TAGS,
+dict(title="Swim Between 2,000-Year-Old Columns 🏊 Part 4 #shorts",desc="The Antique Pool of Pamukkale, known as Cleopatra's Pool: warm spring water over ancient columns toppled by an earthquake. The legend and the facts."+KAY,tags=TAGS,
  thumb={"lines":["SWIM WITH","RUINS"],"red":1,"photo_search":"Antique Pool Pamukkale"},
  broll=["Antique Pool Pamukkale","Cleopatra pool Hierapolis","Hierapolis","Pamukkale"],
  beats=[
@@ -57,7 +58,7 @@ dict(title="Swim Between 2,000-Year-Old Columns 🏊 Part 4 #shorts",desc="The A
  ("The columns fell into the water during an *earthquake* in Hierapolis.",P("Cleopatra pool Hierapolis","TOPPLED BY AN EARTHQUAKE")),
  ("The water stays around *36 degrees* all year.",DOC("MEASUREMENT","ANTIQUE POOL","36","°C",sub="ALL YEAR · APPROX."),"riser"),
  ("Its famous nickname: *Cleopatra's Pool*.",SIGN("CLEOPATRA'S POOL","brown")),
- ("According to legend, Mark Antony gave it to Cleopatra as a *gift*.",P("Cleopatra pool Hierapolis","THE LEGEND",ai="Queen Cleopatra bathing in a warm turquoise thermal pool among marble Roman columns, steam rising, golden hour",ai_first=True)),
+ ("According to legend, Mark Antony gave it to Cleopatra as a *gift*.",P("Cleopatra VII bust Altes Museum","THE LEGEND · CLEOPATRA")),
  ("But there's *no evidence* she ever swam here.",TAPE("NO EVIDENCE")),
  ("Marble column pieces still lie on the *bottom* of the pool.",P("Cleopatra pool Hierapolis","COLUMNS UNDERWATER")),
  ("In ancient times, Hierapolis was already a *healing* city.",P("Hierapolis","CITY OF HEALING WATERS")),
@@ -65,17 +66,17 @@ dict(title="Swim Between 2,000-Year-Old Columns 🏊 Part 4 #shorts",desc="The A
  ("And the water still *fizzes* with bubbles today.",P("Antique Pool Pamukkale","BUBBLING WATER")),
  ("In Part 5: one of the *oldest machines* ever drawn.",T(["PART 5","THE OLDEST","MACHINE"])),
  ("*Follow* so you don't miss it.",FOL)]),
-dict(title="There's a Machine Carved on This Tomb ⚙️ Part 5 #shorts",desc="The Hierapolis necropolis and the tomb of Marcus Aurelius Ammianos, whose relief shows a water-powered stone saw: the earliest known crank and connecting rod. Plus Saint Philip.",tags=TAGS,
+dict(title="There's a Machine Carved on This Tomb ⚙️ Part 5 #shorts",desc="The Hierapolis necropolis and the tomb of Marcus Aurelius Ammianos, whose relief shows a water-powered stone saw: the earliest known crank and connecting rod. Plus Saint Philip."+KAY,tags=TAGS,
  thumb={"lines":["A MACHINE","ON A TOMB"],"red":1,"photo_search":"Hierapolis sawmill"},
  broll=["Hierapolis necropolis","Hierapolis sawmill","Hierapolis theatre","Martyrium of Saint Philip Hierapolis"],
  beats=[
  ("A tomb near Pamukkale has a *machine* carved on it.",P("Hierapolis sawmill","TOMB OF AMMIANOS"),"hit"),
  ("The necropolis of Hierapolis holds *more than 1,200* tombs.",P("Hierapolis necropolis","HIERAPOLIS NECROPOLIS")),
  ("One belongs to a craftsman named Marcus Aurelius *Ammianos*.",P("Hierapolis necropolis tomb","A CRAFTSMAN'S TOMB")),
- ("It shows a water-powered *stone-cutting saw*.",P("Hierapolis sawmill","WATER-POWERED STONE SAW",ai="reconstruction of a 3rd century Roman water-powered stone sawmill: a large wooden water wheel driving cranks and connecting rods that move two saw blades through marble blocks, Hierapolis",ai_first=True),"riser"),
+ ("It shows a water-powered *stone-cutting saw*.",P("Roman water wheel","WATER-POWERED STONE SAW",ai="reconstruction of a 3rd century Roman water-powered stone sawmill: a large wooden water wheel driving cranks and connecting rods that move two saw blades through marble blocks, Hierapolis",ai_first=True),"riser"),
  ("It's the earliest known image of a *crank and connecting rod*.",POD("HIERAPOLIS",title="EARLIEST KNOWN")),
  ("It was carved about *1,700 years* ago, in the 3rd century AD.",DOC("DATING","TOMB OF AMMIANOS","1,700","YEARS OLD",sub="3RD CENTURY AD")),
- ("Engineering long before the *Industrial Revolution*.",BLD("bridge","ANCIENT ENGINEERING")),
+ ("Engineering long before the *Industrial Revolution*.",SPLIT("3RD CENTURY AD","THE 1760s","1,500 YEARS")),
  ("The city's huge *theatre* is still standing.",P("Hierapolis theatre","HIERAPOLIS THEATRE")),
  ("And the apostle *Philip* is believed to have died here.",P("Martyrium of Saint Philip Hierapolis","MARTYRIUM OF ST PHILIP")),
  ("Series finale! Would you visit Pamukkale? *Comment* below.",SPLIT("I WOULD","NOT FOR ME","PAMUKKALE")),
