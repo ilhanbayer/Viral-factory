@@ -1,0 +1,43 @@
+name: YouTube TR yukle
+
+# 29 Kas 2026: TR Shorts'larını YouTube Data API ile doğrudan yükler/zamanlar (Metricool ücretsiz limiti: ayda 20 gönderi).
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: 'JSON liste: [{"tag":"video-..","title":"..","description":"..","tags":[..],"publish_at":"2026-12-05T10:00:00Z","ai":false}]'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yt-yukle
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install google-api-python-client google-auth
+      - name: Yükle
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          ITEMS: ${{ github.event.inputs.items }}
+        run: python tools/yt_yukle.py "$ITEMS"
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add uploads/yt_api.json || true
+          git commit -m "YouTube TR API yüklemeleri [skip ci]" || true
+          git pull --rebase -q || true
+          git push || true
