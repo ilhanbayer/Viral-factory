@@ -146,7 +146,7 @@
    ],
    "publish": {
     "title": "This Isn't Snow. It's Pamukkale ☁️ Part 1 #shorts",
-    "description": "The travertine terraces of Pamukkale in Denizli, Türkiye: white limestone pools built by hot spring water over thousands of years. A UNESCO World Heritage Site since 1988.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 1/5. Watch all parts on the channel.",
+    "description": "The travertine terraces of Pamukkale in Denizli, Türkiye: white limestone pools built by hot spring water over thousands of years. A UNESCO World Heritage Site since 1988.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 1/5. Watch all parts on the channel.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
@@ -162,7 +162,7 @@
      "say": "There used to be *hotels* right on top of Pamukkale.",
      "show": {
       "type": "photo",
-      "search": "Pamukkale travertines",
+      "search": "Pamukkale aerial view",
       "label": "PAMUKKALE · DENİZLİ",
       "extra": 2
      },
@@ -222,9 +222,11 @@
      "say": "After the UNESCO listing, the hotels were *demolished*.",
      "show": {
       "type": "photo",
-      "search": "Hierapolis",
+      "search": "Pamukkale travertines",
       "label": "HOTELS DEMOLISHED",
-      "extra": 2
+      "extra": 2,
+      "ai": "1990s excavators demolishing a concrete hotel building next to the white travertine terraces of Pamukkale, dust in the air, workers in hard hats, faded color photograph",
+      "ai_first": true
      }
     },
     {
@@ -291,7 +293,7 @@
    ],
    "publish": {
     "title": "They Built Hotels on Top of Pamukkale 🏨 Part 2 #shorts",
-    "description": "Hotels on the travertines, spring water diverted into their pools, and the demolition after UNESCO listing: why you now walk Pamukkale barefoot.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 2/5. Watch all parts on the channel.",
+    "description": "Hotels on the travertines, spring water diverted into their pools, and the demolition after UNESCO listing: why you now walk Pamukkale barefoot.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 2/5. Watch all parts on the channel.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
@@ -424,7 +426,7 @@
    ],
    "publish": {
     "title": "The Real Gate to Hell Is in Türkiye 🔥 Part 3 #shorts",
-    "description": "The Ploutonion of Hierapolis: an ancient cave where animals died instantly. Rediscovered by Italian archaeologists in 2013; the killer was carbon dioxide.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 3/5. Watch all parts on the channel.",
+    "description": "The Ploutonion of Hierapolis: an ancient cave where animals died instantly. Rediscovered by Italian archaeologists in 2013; the killer was carbon dioxide.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 3/5. Watch all parts on the channel.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
@@ -479,11 +481,9 @@
      "say": "According to legend, Mark Antony gave it to Cleopatra as a *gift*.",
      "show": {
       "type": "photo",
-      "search": "Cleopatra pool Hierapolis",
-      "label": "THE LEGEND",
-      "extra": 2,
-      "ai": "Queen Cleopatra bathing in a warm turquoise thermal pool among marble Roman columns, steam rising, golden hour",
-      "ai_first": true
+      "search": "Cleopatra VII bust Altes Museum",
+      "label": "THE LEGEND · CLEOPATRA",
+      "extra": 2
      }
     },
     {
@@ -566,7 +566,7 @@
    ],
    "publish": {
     "title": "Swim Between 2,000-Year-Old Columns 🏊 Part 4 #shorts",
-    "description": "The Antique Pool of Pamukkale, known as Cleopatra's Pool: warm spring water over ancient columns toppled by an earthquake. The legend and the facts.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 4/5. Watch all parts on the channel.",
+    "description": "The Antique Pool of Pamukkale, known as Cleopatra's Pool: warm spring water over ancient columns toppled by an earthquake. The legend and the facts.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 4/5. Watch all parts on the channel.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
@@ -610,7 +610,7 @@
      "say": "It shows a water-powered *stone-cutting saw*.",
      "show": {
       "type": "photo",
-      "search": "Hierapolis sawmill",
+      "search": "Roman water wheel",
       "label": "WATER-POWERED STONE SAW",
       "extra": 2,
       "ai": "reconstruction of a 3rd century Roman water-powered stone sawmill: a large wooden water wheel driving cranks and connecting rods that move two saw blades through marble blocks, Hierapolis",
@@ -640,9 +640,10 @@
     {
      "say": "Engineering long before the *Industrial Revolution*.",
      "show": {
-      "type": "building",
-      "kind": "bridge",
-      "label": "ANCIENT ENGINEERING"
+      "type": "split",
+      "top": "3RD CENTURY AD",
+      "bottom": "THE 1760s",
+      "badge": "1,500 YEARS"
      }
     },
     {
@@ -697,7 +698,7 @@
    ],
    "publish": {
     "title": "There's a Machine Carved on This Tomb ⚙️ Part 5 #shorts",
-    "description": "The Hierapolis necropolis and the tomb of Marcus Aurelius Ammianos, whose relief shows a water-powered stone saw: the earliest known crank and connecting rod. Plus Saint Philip.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 5/5. Watch all parts on the channel.",
+    "description": "The Hierapolis necropolis and the tomb of Marcus Aurelius Ammianos, whose relief shows a water-powered stone saw: the earliest known crank and connecting rod. Plus Saint Philip.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Pamukkale & Hierapolis — Part 5/5. Watch all parts on the channel.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",

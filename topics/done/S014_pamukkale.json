@@ -146,7 +146,7 @@
    ],
    "publish": {
     "title": "Pamukkale Kar Değil, Bakın Ne? ☁️ Bölüm 1 #shorts",
-    "description": "Denizli'deki Pamukkale travertenleri: sıcak su kaynaklarındaki kireçten binlerce yılda oluşan beyaz teraslar. 1988'den beri UNESCO Dünya Mirası.\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "description": "Denizli'deki Pamukkale travertenleri: sıcak su kaynaklarındaki kireçten binlerce yılda oluşan beyaz teraslar. 1988'den beri UNESCO Dünya Mirası.\n\nKaynak: UNESCO, Britannica, Pamukkale Ören Yeri (T.C. Kültür ve Turizm Bakanlığı).\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
@@ -163,7 +163,7 @@
      "say": "Bir zamanlar Pamukkale'nin *tam üstünde* oteller vardı.",
      "show": {
       "type": "photo",
-      "search": "Pamukkale travertines",
+      "search": "Pamukkale aerial view",
       "label": "PAMUKKALE · DENİZLİ",
       "extra": 2
      },
@@ -223,9 +223,11 @@
      "say": "UNESCO listesine girince oteller *yıkıldı*.",
      "show": {
       "type": "photo",
-      "search": "Hierapolis",
+      "search": "Pamukkale travertines",
       "label": "OTELLER YIKILDI",
-      "extra": 2
+      "extra": 2,
+      "ai": "1990s excavators demolishing a concrete hotel building next to the white travertine terraces of Pamukkale, dust in the air, workers in hard hats, faded color photograph",
+      "ai_first": true
      }
     },
     {
@@ -292,7 +294,7 @@
    ],
    "publish": {
     "title": "Pamukkale'nin Üstüne Otel Yapılmıştı 🏨 Bölüm 2 #shorts",
-    "description": "Travertenlerin üstüne yapılan oteller, havuzları kurutan su ve UNESCO sonrası yıkım: bugün teraslarda neden çıplak ayakla yürünüyor?\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "description": "Travertenlerin üstüne yapılan oteller, havuzları kurutan su ve UNESCO sonrası yıkım: bugün teraslarda neden çıplak ayakla yürünüyor?\n\nKaynak: UNESCO, Britannica, Pamukkale Ören Yeri (T.C. Kültür ve Turizm Bakanlığı).\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
@@ -426,7 +428,7 @@
    ],
    "publish": {
     "title": "Cehennem Kapısı Pamukkale'de 🔥 Bölüm 3 #shorts",
-    "description": "Hierapolis'teki Plutonion: içine girenin öldüğü anlatılan antik mağara. 2013'te İtalyan arkeologlar yeniden buldu; ölümlerin sırrı karbondioksit.\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "description": "Hierapolis'teki Plutonion: içine girenin öldüğü anlatılan antik mağara. 2013'te İtalyan arkeologlar yeniden buldu; ölümlerin sırrı karbondioksit.\n\nKaynak: UNESCO, Britannica, Pamukkale Ören Yeri (T.C. Kültür ve Turizm Bakanlığı).\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
@@ -482,11 +484,9 @@
      "say": "Efsaneye göre Antonius burayı Kleopatra'ya *hediye* etti.",
      "show": {
       "type": "photo",
-      "search": "Cleopatra pool Hierapolis",
-      "label": "EFSANE",
-      "extra": 2,
-      "ai": "Queen Cleopatra bathing in a warm turquoise thermal pool among marble Roman columns, steam rising, golden hour",
-      "ai_first": true
+      "search": "Cleopatra VII bust Altes Museum",
+      "label": "EFSANE · KLEOPATRA",
+      "extra": 2
      }
     },
     {
@@ -569,7 +569,7 @@
    ],
    "publish": {
     "title": "Antik Sütunların Arasında Yüzülen Havuz 🏊 Bölüm 4 #shorts",
-    "description": "Pamukkale Antik Havuz (Kleopatra Havuzu): depremde düşen antik sütunların arasında sıcak suda yüzmek. Kleopatra efsanesi ve gerçek.\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "description": "Pamukkale Antik Havuz (Kleopatra Havuzu): depremde düşen antik sütunların arasında sıcak suda yüzmek. Kleopatra efsanesi ve gerçek.\n\nKaynak: UNESCO, Britannica, Pamukkale Ören Yeri (T.C. Kültür ve Turizm Bakanlığı).\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
@@ -614,7 +614,7 @@
      "say": "Taşta su gücüyle çalışan bir *taş kesme* makinesi var.",
      "show": {
       "type": "photo",
-      "search": "Hierapolis sawmill",
+      "search": "Roman water wheel",
       "label": "SU GÜCÜYLE TAŞ KESME",
       "extra": 2,
       "ai": "reconstruction of a 3rd century Roman water-powered stone sawmill: a large wooden water wheel driving cranks and connecting rods that move two saw blades through marble blocks, Hierapolis",
@@ -644,9 +644,10 @@
     {
      "say": "Yani bu taş, sanayi devriminden çok önceki bir *mühendisliğin* kanıtı.",
      "show": {
-      "type": "building",
-      "kind": "bridge",
-      "label": "ANTİK MÜHENDİSLİK"
+      "type": "split",
+      "top": "MS 3. YÜZYIL",
+      "bottom": "1760'LAR",
+      "badge": "1.500 YIL"
      }
     },
     {
@@ -701,7 +702,7 @@
    ],
    "publish": {
     "title": "Bu Mezar Taşında Bir Makine Var ⚙️ Bölüm 5 #shorts",
-    "description": "Hierapolis Nekropolü, Ammianos'un mezarındaki taş kesme makinesi kabartması (krank-biyel düzeneğinin bilinen en eski tasviri) ve Aziz Filipus.\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "description": "Hierapolis Nekropolü, Ammianos'un mezarındaki taş kesme makinesi kabartması (krank-biyel düzeneğinin bilinen en eski tasviri) ve Aziz Filipus.\n\nKaynak: UNESCO, Britannica, Pamukkale Ören Yeri (T.C. Kültür ve Turizm Bakanlığı).\n\nDizi: Pamukkale ve Hierapolis'in Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
     "hashtags": [
      "#pamukkale",
      "#hierapolis",
