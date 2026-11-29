@@ -485,12 +485,24 @@ def _vivid_score(path):
     return col + 0.35 * gray.std() - 0.25 * abs(bright - 140)
 
 
+GENERIC_WORDS = {"aerial", "view", "ancient", "ruins", "photo", "image", "panorama", "interior", "exterior",
+                 "inside", "outside", "night", "statue", "museum", "detail", "turkey", "türkiye"}
+
+
 def _vivid_pick(query, cache, n=5):
     """Kanca fotoğrafı: aramanın ilk n uygun sonucundan en çarpıcı olanı seç; seçilmeyenler havuza açık kalır."""
     try:
-        titles = [t for t in _commons_search(query) if t not in USED_TITLES][: n + 3]
+        titles = [t for t in _commons_search(query) if t not in USED_TITLES]
     except Exception:
         return None, None
+    # 29 Kas: alaka süzgeci — dosya adı aramadaki anahtar kelimelerden en az birini içermeli
+    # (ör. "Pamukkale aerial view" gevşeyince "Ancient necropolis.jpg" geliyordu)
+    keys = [w.lower() for w in query.split() if len(w) >= 5 and w.lower() not in GENERIC_WORDS]
+    if keys:
+        rel = [t for t in titles if any(k[:6] in t.lower() for k in keys)]
+        if rel:
+            titles = rel
+    titles = titles[: n + 3]
     cands = []
     for tt in titles:
         if len(cands) >= n:

@@ -22,11 +22,11 @@ dict(title="Pamukkale'nin Üstüne Otel Yapılmıştı 🏨 Bölüm 2 #shorts",d
  thumb={"lines":["TEPENİN ÜSTÜNE","OTEL"],"red":1,"photo_search":"Pamukkale travertines"},
  broll=["Pamukkale","Pamukkale travertines","Pamukkale tourists","Hierapolis"],
  beats=[
- ("Bir zamanlar Pamukkale'nin *tam üstünde* oteller vardı.",P("Pamukkale aerial view","PAMUKKALE · DENİZLİ"),"hit"),
+ ("Bir zamanlar Pamukkale'nin *tam üstünde* oteller vardı.",P("Pamukkale hot springs travertine","PAMUKKALE · DENİZLİ"),"hit"),
  ("Turizm patlayınca tepeye *oteller* ve yollar yapıldı.",P("Pamukkale","TEPEDEKİ OTELLER",ai="1980s hotels and a paved road built directly on top of the white travertine terraces of Pamukkale, tourists and parked cars, faded color photograph",ai_first=True)),
  ("Sıcak su otellerin *havuzlarına* çekildi.",BLD("house","OTEL HAVUZLARI","1980'LER")),
  ("Su gelmeyen teraslar kurudu ve *kararmaya* başladı.",P("Pamukkale terraces","KURUYAN TERASLAR"),"riser"),
- ("Anlatılana göre insanlar teraslarda *motosikletle* bile geziyordu.",P("Pamukkale travertines","TERASLARDA MOTOSİKLET",ai="a 1980s motorbike riding across the white travertine pools of Pamukkale, splashing water, faded color photograph",ai_first=True)),
+ ("Anlatılana göre insanlar teraslarda *motosikletle* bile geziyordu.",SPLIT("MOTOSİKLET","ÇIPLAK AYAK","1980 VS BUGÜN")),
  ("Kar gibi beyaz teraslar *gri-kahverengi* bir renge döndü.",P("Pamukkale travertines","RENGİ KARARDI")),
  ("UNESCO listesine girince oteller *yıkıldı*.",P("Pamukkale travertines","OTELLER YIKILDI",ai="1990s excavators demolishing a concrete hotel building next to the white travertine terraces of Pamukkale, dust in the air, workers in hard hats, faded color photograph",ai_first=True)),
  ("Tepeden geçen yol da *kaldırıldı*.",P("Pamukkale pools","YOL KALDIRILDI")),

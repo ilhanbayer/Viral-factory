@@ -23,11 +23,11 @@ dict(title="They Built Hotels on Top of Pamukkale 🏨 Part 2 #shorts",desc="Hot
  thumb={"lines":["HOTELS ON","TOP OF IT"],"red":1,"photo_search":"Pamukkale travertines"},
  broll=["Pamukkale","Pamukkale travertines","Pamukkale tourists","Hierapolis"],
  beats=[
- ("There used to be *hotels* right on top of Pamukkale.",P("Pamukkale aerial view","PAMUKKALE · DENİZLİ"),"hit"),
+ ("There used to be *hotels* right on top of Pamukkale.",P("Pamukkale hot springs travertine","PAMUKKALE · DENİZLİ"),"hit"),
  ("When tourism boomed, hotels and *roads* went up on the hill.",P("Pamukkale","HOTELS ON THE HILL",ai="1980s hotels and a paved road built directly on top of the white travertine terraces of Pamukkale, tourists and parked cars, faded color photograph",ai_first=True)),
  ("The hot spring water was pumped into hotel *swimming pools*.",BLD("house","HOTEL POOLS","1980S")),
  ("Terraces without water dried out and started to turn *dark*.",P("Pamukkale terraces","DRYING TERRACES"),"riser"),
- ("Reportedly, people even rode *motorbikes* across the terraces.",P("Pamukkale travertines","MOTORBIKES ON THE POOLS",ai="a 1980s motorbike riding across the white travertine pools of Pamukkale, splashing water, faded color photograph",ai_first=True)),
+ ("Reportedly, people even rode *motorbikes* across the terraces.",SPLIT("MOTORBIKES","BARE FEET","1980s VS TODAY")),
  ("The snow-white stone turned *grey and brown*.",P("Pamukkale travertines","LOSING ITS WHITE")),
  ("After the UNESCO listing, the hotels were *demolished*.",P("Pamukkale travertines","HOTELS DEMOLISHED",ai="1990s excavators demolishing a concrete hotel building next to the white travertine terraces of Pamukkale, dust in the air, workers in hard hats, faded color photograph",ai_first=True)),
  ("The road over the terraces was *removed* too.",P("Pamukkale pools","ROAD REMOVED")),
