@@ -1,0 +1,697 @@
+{
+ "id": "S016e_mount_nemrut_en",
+ "format": "story",
+ "title": "Series: Secrets of Mount Nemrut (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Mount Nemrut",
+  "Nemrut Dag statues",
+  "Adıyaman"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "On top of a mountain in Türkiye, stone heads *taller than a person* lie on the ground.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut heads",
+      "label": "MOUNT NEMRUT · ADIYAMAN",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "This is *Mount Nemrut*, about 2,100 meters high.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Adıyaman",
+        "label": "Mount Nemrut"
+       }
+      ],
+      "focus": "Adıyaman",
+      "zoom": 2.6
+     }
+    },
+    {
+     "say": "It was built in the 1st century BC by King *Antiochus I* of Commagene.",
+     "show": {
+      "type": "photo",
+      "search": "Antiochus I Commagene relief",
+      "label": "KING ANTIOCHUS I",
+      "extra": 2
+     }
+    },
+    {
+     "say": "On the summit sits a man-made hill about *50 meters* high.",
+     "show": {
+      "type": "doc",
+      "org": "MEASURE",
+      "row": "TUMULUS",
+      "value": "50",
+      "unit": "METERS",
+      "sub": "ABOUT 150 M WIDE"
+     }
+    },
+    {
+     "say": "The whole hill is made of *crushed rock*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut tumulus",
+      "label": "A HILL OF CRUSHED ROCK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Around it sat statues of gods *8 to 9 meters* tall.",
+     "show": {
+      "type": "photo",
+      "search": "Nemrut Dag statues",
+      "label": "8-9 METERS TALL",
+      "extra": 2,
+      "ai": "reconstruction of colossal seated stone statues of gods with intact heads on a terrace in front of a huge stone tumulus on Mount Nemrut, 1st century BC, sunrise, wide shot",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "But today their heads have broken off and lie *on the ground*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut east terrace",
+      "label": "FALLEN HEADS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In 1987 it became a *UNESCO* World Heritage Site.",
+     "show": {
+      "type": "sign",
+      "text": "MOUNT NEMRUT",
+      "style": "brown",
+      "tag": "UNESCO · 1987"
+     }
+    },
+    {
+     "say": "So who are these giants *supposed to be*?",
+     "show": {
+      "type": "qmark",
+      "word": "WHO?"
+     }
+    },
+    {
+     "say": "In Part 2: Greek and Persian *gods* in one statue.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "GODS OF",
+       "TWO WORLDS"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "GIANT HEADS",
+     "ON A MOUNTAIN"
+    ],
+    "red": 1,
+    "photo_search": "Mount Nemrut heads"
+   },
+   "broll": [
+    "Mount Nemrut",
+    "Nemrut Dag statues",
+    "Mount Nemrut heads",
+    "Mount Nemrut sunrise"
+   ],
+   "publish": {
+    "title": "Giant Stone Heads on a Mountaintop 🗿 Part 1 #shorts",
+    "description": "Mount Nemrut in Adıyaman, Türkiye: the 1st-century-BC tomb-sanctuary of King Antiochus I of Commagene, with 8-9 m statues and fallen giant heads. UNESCO World Heritage since 1987.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Mount Nemrut — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#mountnemrut",
+     "#turkey",
+     "#ancienthistory",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Each of these statues is *two gods* at once.",
+     "show": {
+      "type": "photo",
+      "search": "Nemrut Dag statues",
+      "label": "NEMRUT · EAST TERRACE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Zeus, for example, is called *Zeus-Oromasdes* here.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut Zeus head",
+      "label": "ZEUS-OROMASDES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Oromasdes is a name of the Persian god *Ahura Mazda*.",
+     "show": {
+      "type": "split",
+      "top": "ZEUS",
+      "bottom": "AHURA MAZDA",
+      "badge": "GREEK + PERSIAN"
+     }
+    },
+    {
+     "say": "Apollo is merged with *Mithras*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut Apollo head",
+      "label": "APOLLO-MITHRAS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And Heracles shares a statue with the Persian hero *Artagnes*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut Heracles head",
+      "label": "HERACLES-ARTAGNES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Why? Antiochus claimed descent from both *Darius* of Persia and Seleucus of Macedon.",
+     "show": {
+      "type": "split",
+      "top": "DARIUS",
+      "bottom": "SELEUCUS",
+      "badge": "TWO BLOODLINES"
+     }
+    },
+    {
+     "say": "And he put his own statue *among the gods*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut Antiochus head",
+      "label": "A KING AMONG GODS",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Giant *eagles* and lions guarded them.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut eagle",
+      "label": "EAGLE AND LION",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Nobody knows exactly why the heads fell, but the damaged noses suggest *deliberate destruction*.",
+     "show": {
+      "type": "tape",
+      "text": "BROKEN NOSES"
+     }
+    },
+    {
+     "say": "In Part 3: a *2,000-year-old* sky map carved in stone.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "A SKY MAP",
+       "IN STONE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "GODS OF",
+     "TWO WORLDS"
+    ],
+    "red": 1,
+    "photo_search": "Nemrut Dag statues"
+   },
+   "broll": [
+    "Nemrut Dag statues",
+    "Mount Nemrut heads",
+    "Mount Nemrut west terrace",
+    "Mount Nemrut eagle"
+   ],
+   "publish": {
+    "title": "These Statues Are Gods of Two Worlds 🏛️ Part 2 #shorts",
+    "description": "The statues of Mount Nemrut merge Greek and Persian gods: Zeus-Oromasdes, Apollo-Mithras, Heracles-Artagnes. Antiochus placed himself among them.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Mount Nemrut — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#mountnemrut",
+     "#turkey",
+     "#ancienthistory",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "This lion carries *one moment of the night sky*.",
+     "show": {
+      "type": "photo",
+      "search": "Lion horoscope Nemrut",
+      "label": "THE LION RELIEF",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "There are *19 stars* on its body.",
+     "show": {
+      "type": "doc",
+      "org": "COUNT",
+      "row": "LION RELIEF",
+      "value": "19",
+      "unit": "STARS"
+     }
+    },
+    {
+     "say": "Above its back: three planets, *Jupiter, Mercury and Mars*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut west terrace",
+      "label": "3 PLANETS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The crescent on its chest shows the *Moon*.",
+     "show": {
+      "type": "photo",
+      "search": "Lion horoscope Nemrut",
+      "label": "CRESCENT · MOON",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Researchers read it as the sky of *7 July 62 BC*.",
+     "show": {
+      "type": "doc",
+      "org": "DATE",
+      "row": "SKY MAP",
+      "value": "62",
+      "unit": "BC",
+      "sub": "7 JULY · INTERPRETATION"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "That makes it one of the *oldest known* horoscopes.",
+     "show": {
+      "type": "rank",
+      "pos": "1",
+      "name": "NEMRUT",
+      "title": "OLDEST HOROSCOPES"
+     }
+    },
+    {
+     "say": "But some scientists argue for *49 BC* instead.",
+     "show": {
+      "type": "split",
+      "top": "62 BC",
+      "bottom": "49 BC",
+      "badge": "DEBATE"
+     }
+    },
+    {
+     "say": "It may mark the *day* work on the sanctuary began.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut",
+      "label": "THE SUMMIT SANCTUARY",
+      "extra": 2,
+      "ai": "ancient Commagene priests watching the night sky with planets and a crescent moon above a mountaintop sanctuary with giant stone statues, 1st century BC, starry sky, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Calendar or *prophecy*? Tell me in the comments.",
+     "show": {
+      "type": "split",
+      "top": "CALENDAR",
+      "bottom": "PROPHECY",
+      "badge": "THE LION"
+     }
+    },
+    {
+     "say": "In Part 4: a king's tomb *nobody has found* in 2,000 years.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "THE LOST",
+       "TOMB"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "A HOROSCOPE",
+     "IN STONE"
+    ],
+    "red": 1,
+    "photo_search": "Lion horoscope Nemrut"
+   },
+   "broll": [
+    "Lion horoscope Nemrut",
+    "Mount Nemrut west terrace",
+    "Mount Nemrut",
+    "Mount Nemrut sunset"
+   ],
+   "publish": {
+    "title": "A 2,000-Year-Old Horoscope Carved in Stone ♌ Part 3 #shorts",
+    "description": "The Lion relief of Mount Nemrut: 19 stars plus Jupiter, Mercury and Mars. Often read as 7 July 62 BC, it is considered one of the oldest known horoscopes.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Mount Nemrut — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#mountnemrut",
+     "#turkey",
+     "#ancienthistory",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "A king may lie under this hill, but *no one has reached him*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut tumulus",
+      "label": "THE NEMRUT TUMULUS",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1881*: German engineer Karl Sester, surveying routes for the Ottomans, came here.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut heads",
+      "label": "1881 · KARL SESTER",
+      "extra": 2,
+      "ai": "1881 German engineer in a period suit and hat with Ottoman guides on mules reaching a mountaintop covered with giant fallen stone heads, sepia historical photograph style",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "He saw the giant heads, and the news reached *Europe*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Adıyaman",
+        "label": "Nemrut"
+       }
+      ],
+      "focus": "Adıyaman",
+      "zoom": 1.6
+     }
+    },
+    {
+     "say": "American archaeologist *Theresa Goell* first came here in 1947.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut east terrace",
+      "label": "THERESA GOELL · 1947",
+      "extra": 2
+     }
+    },
+    {
+     "say": "She went on to dig here and gave *years of her life* to this mountain.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut west terrace",
+      "label": "EXCAVATIONS · 1950s",
+      "extra": 2
+     }
+    },
+    {
+     "say": "But a hill of crushed rock is *hard and dangerous* to dig.",
+     "show": {
+      "type": "tape",
+      "text": "CRUSHED ROCK"
+     }
+    },
+    {
+     "say": "And Antiochus's *burial chamber* has never been found.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut tumulus",
+      "label": "BURIAL CHAMBER?",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Still, the king is believed to be buried *right here*.",
+     "show": {
+      "type": "qmark",
+      "word": "TOMB?"
+     }
+    },
+    {
+     "say": "Do you think there's *treasure* inside?",
+     "show": {
+      "type": "split",
+      "top": "TREASURE",
+      "bottom": "EMPTY",
+      "badge": "NEMRUT"
+     }
+    },
+    {
+     "say": "In Part 5: *sunrise* on Nemrut and the secrets nearby.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "SUNRISE ON",
+       "THE SUMMIT"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THE LOST",
+     "TOMB"
+    ],
+    "red": 1,
+    "photo_search": "Mount Nemrut tumulus"
+   },
+   "broll": [
+    "Mount Nemrut tumulus",
+    "Mount Nemrut",
+    "Nemrut Dag statues",
+    "Mount Nemrut heads"
+   ],
+   "publish": {
+    "title": "This King's Tomb Has Never Been Found ⛏️ Part 4 #shorts",
+    "description": "Mount Nemrut was reported in 1881 by German engineer Karl Sester, surveying routes for the Ottomans. Theresa Goell excavated it from the 1950s; Antiochus's burial chamber has never been found.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Mount Nemrut — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#mountnemrut",
+     "#turkey",
+     "#ancienthistory",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "People climb this mountain *in the dark*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut sunrise",
+      "label": "NEMRUT · SUNRISE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The reason: to watch the *sun* rise behind the giant heads.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut sunrise",
+      "label": "EAST TERRACE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In the evening, the *sunset* is watched from the west terrace.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut sunset",
+      "label": "SUNSET · WEST TERRACE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The summit is snowy in winter; the best time is *April to October*.",
+     "show": {
+      "type": "split",
+      "top": "APRIL",
+      "bottom": "OCTOBER",
+      "badge": "BEST TIME"
+     }
+    },
+    {
+     "say": "Tours usually start from *Kahta*, Adıyaman or Malatya.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Adıyaman",
+        "label": "Kahta"
+       },
+       {
+        "at": "Malatya",
+        "label": "Malatya"
+       }
+      ],
+      "focus": "Adıyaman",
+      "zoom": 2.2
+     }
+    },
+    {
+     "say": "On the way is *Arsameia*: a Commagene king shaking hands with Heracles.",
+     "show": {
+      "type": "photo",
+      "search": "Arsameia Commagene relief",
+      "label": "ARSAMEIA · THE HANDSHAKE",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "And a Roman bridge about *1,800 years* old: the Cendere Bridge.",
+     "show": {
+      "type": "photo",
+      "search": "Cendere Bridge",
+      "label": "CENDERE BRIDGE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "It is *still standing* today.",
+     "show": {
+      "type": "doc",
+      "org": "AGE",
+      "row": "CENDERE BRIDGE",
+      "value": "1,800",
+      "unit": "YEARS",
+      "sub": "ROMAN ERA · APPROX."
+     }
+    },
+    {
+     "say": "That's the series! Would you climb Nemrut for the sunrise? *Comment below*.",
+     "show": {
+      "type": "split",
+      "top": "I WOULD",
+      "bottom": "NOT FOR ME",
+      "badge": "NEMRUT?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "SUNRISE ON",
+     "THE SUMMIT"
+    ],
+    "red": 1,
+    "photo_search": "Mount Nemrut sunrise"
+   },
+   "broll": [
+    "Mount Nemrut sunrise",
+    "Mount Nemrut sunset",
+    "Arsameia Commagene",
+    "Cendere Bridge"
+   ],
+   "publish": {
+    "title": "They Climb in the Dark for This Sunrise 🌅 Part 5 #shorts",
+    "description": "Sunrise and sunset on Mount Nemrut, the handshake relief at Arsameia and the roughly 1,800-year-old Cendere Bridge. Best time to visit: April to October.\n\nSources: UNESCO, Britannica, Türkiye Ministry of Culture and Tourism.\n\nSeries: Secrets of Mount Nemrut — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#mountnemrut",
+     "#turkey",
+     "#ancienthistory",
+     "#history",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}

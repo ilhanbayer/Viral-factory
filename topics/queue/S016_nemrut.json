@@ -1,0 +1,698 @@
+{
+ "id": "S016_nemrut",
+ "format": "story",
+ "title": "Dizi: Nemrut Dağı'nın Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Mount Nemrut",
+  "Nemrut Dag statues",
+  "Adıyaman"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Bir dağın tepesinde *2 metreden büyük* taş kafalar yerde duruyor.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut heads",
+      "label": "NEMRUT DAĞI · ADIYAMAN",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Burası Adıyaman'daki *Nemrut Dağı*, yaklaşık 2.100 metre yüksekte.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Adıyaman",
+        "label": "Nemrut Dağı"
+       }
+      ],
+      "focus": "Adıyaman",
+      "zoom": 2.6
+     }
+    },
+    {
+     "say": "Bunu MÖ 1. yüzyılda Kommagene Kralı *I. Antiochos* yaptırdı.",
+     "show": {
+      "type": "photo",
+      "search": "Antiochus I Commagene relief",
+      "label": "KRAL I. ANTİOKHOS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Zirvede yaklaşık *50 metre* yüksekliğinde yapay bir tepe var.",
+     "show": {
+      "type": "doc",
+      "org": "ÖLÇÜM",
+      "row": "TÜMÜLÜS",
+      "value": "50",
+      "unit": "METRE",
+      "sub": "ÇAP YAKLAŞIK 150 METRE"
+     }
+    },
+    {
+     "say": "Bu tepe tamamen *kırma taşlardan* yığılarak yapıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut tumulus",
+      "label": "KIRMA TAŞ TÜMÜLÜS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Çevresinde *8-9 metrelik* tanrı heykelleri oturuyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Nemrut Dag statues",
+      "label": "8-9 METRE",
+      "extra": 2,
+      "ai": "reconstruction of colossal seated stone statues of gods with intact heads on a terrace in front of a huge stone tumulus on Mount Nemrut, 1st century BC, sunrise, wide shot",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Ama bugün başlar gövdelerinden kopmuş, *yerde* duruyor.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut east terrace",
+      "label": "YERDEKİ BAŞLAR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Alan 1987'de *UNESCO* Dünya Mirası listesine girdi.",
+     "show": {
+      "type": "sign",
+      "text": "NEMRUT DAĞI",
+      "style": "brown",
+      "tag": "UNESCO · 1987"
+     }
+    },
+    {
+     "say": "Peki bu dev heykeller *kimi* anlatıyor?",
+     "show": {
+      "type": "qmark",
+      "word": "KİM?"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: Yunan ve Pers *tanrıları* aynı heykelde.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "İKİ DÜNYANIN",
+       "TANRILARI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "DAĞIN TEPESİNDE",
+     "DEV KAFALAR"
+    ],
+    "red": 1,
+    "photo_search": "Mount Nemrut heads"
+   },
+   "broll": [
+    "Mount Nemrut",
+    "Nemrut Dag statues",
+    "Mount Nemrut heads",
+    "Mount Nemrut sunrise"
+   ],
+   "publish": {
+    "title": "Dağın Tepesinde Dev Taş Kafalar 🗿 Bölüm 1 #shorts",
+    "description": "Adıyaman'daki Nemrut Dağı: Kommagene Kralı I. Antiochos'un MÖ 1. yüzyılda yaptırdığı mezar-tapınak, 8-9 metrelik heykeller ve yere düşmüş dev başlar. 1987'den beri UNESCO Dünya Mirası.\n\nKaynak: UNESCO, Britannica, T.C. Kültür ve Turizm Bakanlığı.\n\nDizi: Nemrut Dağı'nın Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#nemrutdağı",
+     "#adıyaman",
+     "#kommagene",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu heykellerin her biri *iki tanrı* birden.",
+     "show": {
+      "type": "photo",
+      "search": "Nemrut Dag statues",
+      "label": "NEMRUT · DOĞU TERASI",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Örneğin Zeus burada *Zeus-Oromasdes* adını taşıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut Zeus head",
+      "label": "ZEUS-OROMASDES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Oromasdes, Pers tanrısı *Ahura Mazda'nın* adı.",
+     "show": {
+      "type": "split",
+      "top": "ZEUS",
+      "bottom": "AHURA MAZDA",
+      "badge": "YUNAN + PERS"
+     }
+    },
+    {
+     "say": "Apollon ise burada *Mithras* ile birleşiyor.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut Apollo head",
+      "label": "APOLLON-MİTHRAS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Herakles de Pers kahramanı *Artagnes* ile aynı heykelde.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut Heracles head",
+      "label": "HERAKLES-ARTAGNES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sebebi şu: Antiochos hem Pers kralı *Dareios'un* hem de Makedon Seleukos'un soyundan geldiğini söylüyordu.",
+     "show": {
+      "type": "split",
+      "top": "DAREİOS",
+      "bottom": "SELEUKOS",
+      "badge": "İKİ SOY"
+     }
+    },
+    {
+     "say": "Ve kendi heykelini de *tanrıların arasına* koydu.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut Antiochus head",
+      "label": "KRAL TANRILARIN ARASINDA",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Heykelleri dev *kartal* ve aslan heykelleri koruyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut eagle",
+      "label": "KARTAL VE ASLAN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Başların neden düştüğü kesin bilinmiyor; burunlardaki hasar *bilinçli tahribi* düşündürüyor.",
+     "show": {
+      "type": "tape",
+      "text": "BURUNLAR KIRIK"
+     }
+    },
+    {
+     "say": "Bölüm 3'te: taşa kazınmış *2 bin yıllık* bir gökyüzü haritası.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "TAŞTAKİ",
+       "BURÇ HARİTASI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "İKİ DÜNYANIN",
+     "TANRILARI"
+    ],
+    "red": 1,
+    "photo_search": "Nemrut Dag statues"
+   },
+   "broll": [
+    "Nemrut Dag statues",
+    "Mount Nemrut heads",
+    "Mount Nemrut west terrace",
+    "Mount Nemrut eagle"
+   ],
+   "publish": {
+    "title": "Bu Heykeller İki Dünyanın Tanrısı 🏛️ Bölüm 2 #shorts",
+    "description": "Nemrut Dağı'ndaki heykeller Yunan ve Pers tanrılarını birleştiriyor: Zeus-Oromasdes, Apollon-Mithras, Herakles-Artagnes. Antiochos kendini tanrıların arasına oturttu.\n\nKaynak: UNESCO, Britannica, T.C. Kültür ve Turizm Bakanlığı.\n\nDizi: Nemrut Dağı'nın Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#nemrutdağı",
+     "#adıyaman",
+     "#kommagene",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu aslanın üstünde *gökyüzünün bir anı* kazılı.",
+     "show": {
+      "type": "photo",
+      "search": "Lion horoscope Nemrut",
+      "label": "ASLAN KABARTMASI",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Aslanın gövdesinde *19 yıldız* var.",
+     "show": {
+      "type": "doc",
+      "org": "SAYIM",
+      "row": "ASLAN KABARTMASI",
+      "value": "19",
+      "unit": "YILDIZ"
+     }
+    },
+    {
+     "say": "Sırtının üstünde üç gezegen: *Jüpiter, Merkür ve Mars*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut west terrace",
+      "label": "3 GEZEGEN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Göğsündeki hilal ise *Ay'ı* gösteriyor.",
+     "show": {
+      "type": "photo",
+      "search": "Lion horoscope Nemrut",
+      "label": "HİLAL · AY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Araştırmacılar bunu *7 Temmuz MÖ 62* gecesinin haritası olarak yorumladı.",
+     "show": {
+      "type": "doc",
+      "org": "TARİH",
+      "row": "GÖKYÜZÜ HARİTASI",
+      "value": "62",
+      "unit": "MÖ",
+      "sub": "7 TEMMUZ · YORUM"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Bu yüzden *bilinen en eski* horoskoplardan biri sayılıyor.",
+     "show": {
+      "type": "rank",
+      "pos": "1",
+      "name": "NEMRUT",
+      "title": "EN ESKİ HOROSKOPLARDAN"
+     }
+    },
+    {
+     "say": "Ama bazı bilim insanları tarihin *MÖ 49* olduğunu savunuyor.",
+     "show": {
+      "type": "split",
+      "top": "MÖ 62",
+      "bottom": "MÖ 49",
+      "badge": "TARTIŞMA"
+     }
+    },
+    {
+     "say": "Belki de kutsal alanın yapımına başlanan *günü* gösteriyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut",
+      "label": "ZİRVEDEKİ TAPINAK",
+      "extra": 2,
+      "ai": "ancient Commagene priests watching the night sky with planets and a crescent moon above a mountaintop sanctuary with giant stone statues, 1st century BC, starry sky, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Sence bu bir takvim mi, *kehanet* mi? Yorumlara yaz.",
+     "show": {
+      "type": "split",
+      "top": "TAKVİM",
+      "bottom": "KEHANET",
+      "badge": "ASLAN"
+     }
+    },
+    {
+     "say": "Bölüm 4'te: 2 bin yıldır *bulunamayan* kral mezarı.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "KAYIP",
+       "MEZAR"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "TAŞTAKİ",
+     "BURÇ HARİTASI"
+    ],
+    "red": 1,
+    "photo_search": "Lion horoscope Nemrut"
+   },
+   "broll": [
+    "Lion horoscope Nemrut",
+    "Mount Nemrut west terrace",
+    "Mount Nemrut",
+    "Mount Nemrut sunset"
+   ],
+   "publish": {
+    "title": "Taşa Kazınmış 2 Bin Yıllık Burç Haritası ♌ Bölüm 3 #shorts",
+    "description": "Nemrut Dağı'ndaki aslan kabartması: 19 yıldız, Jüpiter, Merkür ve Mars. 7 Temmuz MÖ 62'yi gösterdiği düşünülüyor; bilinen en eski horoskoplardan biri sayılıyor.\n\nKaynak: UNESCO, Britannica, T.C. Kültür ve Turizm Bakanlığı.\n\nDizi: Nemrut Dağı'nın Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#nemrutdağı",
+     "#adıyaman",
+     "#kommagene",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu tepenin altında bir kral yatıyor olabilir ama *kimse ulaşamadı*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut tumulus",
+      "label": "NEMRUT TÜMÜLÜSÜ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yıl *1881*: Osmanlı için yol araştıran Alman mühendis Karl Sester buraya geldi.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut heads",
+      "label": "1881 · KARL SESTER",
+      "extra": 2,
+      "ai": "1881 German engineer in a period suit and hat with Ottoman guides on mules reaching a mountaintop covered with giant fallen stone heads, sepia historical photograph style",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Dev kafaları gördü ve haber *Avrupa'ya* yayıldı.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Adıyaman",
+        "label": "Nemrut"
+       }
+      ],
+      "focus": "Adıyaman",
+      "zoom": 1.6
+     }
+    },
+    {
+     "say": "Amerikalı arkeolog *Theresa Goell* buraya ilk kez 1947'de geldi.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut east terrace",
+      "label": "THERESA GOELL · 1947",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sonra kazılara başladı ve yıllarını bu dağa *adadı*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut west terrace",
+      "label": "KAZILAR · 1950'LER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Ama tepe kırma taştan yapıldığı için kazmak *çok zor ve tehlikeli*.",
+     "show": {
+      "type": "tape",
+      "text": "KIRMA TAŞ"
+     }
+    },
+    {
+     "say": "Ve Antiochos'un *mezar odası* hiçbir zaman bulunamadı.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut tumulus",
+      "label": "MEZAR ODASI?",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Yine de kralın *burada* gömülü olduğuna inanılıyor.",
+     "show": {
+      "type": "qmark",
+      "word": "MEZAR?"
+     }
+    },
+    {
+     "say": "Sence içinde *hazine* var mı?",
+     "show": {
+      "type": "split",
+      "top": "HAZİNE VAR",
+      "bottom": "BOŞ",
+      "badge": "NEMRUT"
+     }
+    },
+    {
+     "say": "Bölüm 5'te: Nemrut'ta güneşin *doğuşu* ve yakındaki sırlar.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "ZİRVEDE",
+       "GÜN DOĞUMU"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KAYIP",
+     "MEZAR"
+    ],
+    "red": 1,
+    "photo_search": "Mount Nemrut tumulus"
+   },
+   "broll": [
+    "Mount Nemrut tumulus",
+    "Mount Nemrut",
+    "Nemrut Dag statues",
+    "Mount Nemrut heads"
+   ],
+   "publish": {
+    "title": "Kralın Mezarı 2 Bin Yıldır Bulunamıyor ⛏️ Bölüm 4 #shorts",
+    "description": "Nemrut Dağı 1881'de Osmanlı için yol araştıran Alman mühendis Karl Sester tarafından bilim dünyasına tanıtıldı. Theresa Goell 1950'lerden itibaren kazdı; Antiochos'un mezar odası hâlâ bulunamadı.\n\nKaynak: UNESCO, Britannica, T.C. Kültür ve Turizm Bakanlığı.\n\nDizi: Nemrut Dağı'nın Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#nemrutdağı",
+     "#adıyaman",
+     "#kommagene",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "İnsanlar bu dağa *gecenin karanlığında* tırmanıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut sunrise",
+      "label": "NEMRUT · GÜN DOĞUMU",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Sebep: dev başların arkasından doğan *güneşi* görmek.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut sunrise",
+      "label": "DOĞU TERASI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Akşamları ise batı terasında *gün batımı* izleniyor.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Nemrut sunset",
+      "label": "GÜN BATIMI · BATI TERASI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Zirve kışın karla kaplı; ziyaret için en iyi dönem *Nisan-Ekim*.",
+     "show": {
+      "type": "split",
+      "top": "NİSAN",
+      "bottom": "EKİM",
+      "badge": "EN İYİ DÖNEM"
+     }
+    },
+    {
+     "say": "Turlar genelde *Kahta*, Adıyaman ya da Malatya'dan başlıyor.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Adıyaman",
+        "label": "Kahta"
+       },
+       {
+        "at": "Malatya",
+        "label": "Malatya"
+       }
+      ],
+      "focus": "Adıyaman",
+      "zoom": 2.2
+     }
+    },
+    {
+     "say": "Yolda *Arsameia* var: bir Kommagene kralının Herakles'le tokalaştığı kabartma.",
+     "show": {
+      "type": "photo",
+      "search": "Arsameia Commagene relief",
+      "label": "ARSAMEİA · TOKALAŞMA",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Bir de yaklaşık *1.800 yıllık* Roma köprüsü: Cendere Köprüsü.",
+     "show": {
+      "type": "photo",
+      "search": "Cendere Bridge",
+      "label": "CENDERE KÖPRÜSÜ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Köprü bugün hâlâ *ayakta*.",
+     "show": {
+      "type": "doc",
+      "org": "YAŞ",
+      "row": "CENDERE KÖPRÜSÜ",
+      "value": "1.800",
+      "unit": "YIL",
+      "sub": "ROMA DÖNEMİ · YAKLAŞIK"
+     }
+    },
+    {
+     "say": "Dizinin sonu! Nemrut'ta gün doğumunu gördün mü? *Yorumlara yaz*.",
+     "show": {
+      "type": "split",
+      "top": "GÖRDÜM",
+      "bottom": "GÖRMEDİM",
+      "badge": "NEMRUT"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "ZİRVEDE",
+     "GÜN DOĞUMU"
+    ],
+    "red": 1,
+    "photo_search": "Mount Nemrut sunrise"
+   },
+   "broll": [
+    "Mount Nemrut sunrise",
+    "Mount Nemrut sunset",
+    "Arsameia Commagene",
+    "Cendere Bridge"
+   ],
+   "publish": {
+    "title": "Gün Doğumu İçin Gece Tırmanıyorlar 🌅 Bölüm 5 #shorts",
+    "description": "Nemrut Dağı'nda gün doğumu ve gün batımı, Arsameia'daki tokalaşma kabartması ve yaklaşık 1.800 yıllık Cendere Köprüsü. Ziyaret için en uygun dönem Nisan-Ekim.\n\nKaynak: UNESCO, Britannica, T.C. Kültür ve Turizm Bakanlığı.\n\nDizi: Nemrut Dağı'nın Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#nemrutdağı",
+     "#adıyaman",
+     "#kommagene",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}
