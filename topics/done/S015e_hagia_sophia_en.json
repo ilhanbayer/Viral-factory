@@ -92,10 +92,12 @@
     {
      "say": "For nearly *a thousand years*, it was the largest church on Earth.",
      "show": {
-      "type": "rank",
-      "pos": "1",
-      "name": "HAGIA SOPHIA",
-      "title": "LARGEST CHURCH"
+      "type": "doc",
+      "org": "RECORD",
+      "row": "LARGEST CHURCH",
+      "value": "1,000",
+      "unit": "YEARS",
+      "sub": "537 - 1520 · APPROX."
      }
     },
     {
@@ -533,16 +535,19 @@
     {
      "say": "Each is about *7.5 meters* wide, among the largest in the Islamic world.",
      "show": {
-      "type": "podium",
-      "win": "HAGIA SOPHIA",
-      "title": "GIANT PANELS"
+      "type": "doc",
+      "org": "CALLIGRAPHY",
+      "row": "PANEL DIAMETER",
+      "value": "7.5",
+      "unit": "METERS",
+      "sub": "8 GIANT ROUNDELS"
      }
     },
     {
      "say": "They were written in the 1800s by calligrapher *Kazasker Mustafa İzzet Efendi*.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia roundel",
+      "search": "Hagia Sophia calligraphy roundel",
       "label": "KAZASKER MUSTAFA İZZET",
       "extra": 2
      }
@@ -600,8 +605,8 @@
      "say": "Hagia Sophia changed its identity *four times* in 1,500 years.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia",
-      "label": "HAGIA SOPHIA",
+      "search": "Hagia Sophia Mosque exterior",
+      "label": "HAGIA SOPHIA · 1,500 YEARS",
       "extra": 2
      },
      "sfx": "hit"
@@ -657,9 +662,12 @@
     {
      "say": "In 1985, it joined *UNESCO's* list with Istanbul's historic areas.",
      "show": {
-      "type": "podium",
-      "win": "ISTANBUL",
-      "title": "UNESCO · 1985"
+      "type": "doc",
+      "org": "UNESCO",
+      "row": "HISTORIC AREAS OF ISTANBUL",
+      "value": "1985",
+      "unit": "YEAR",
+      "sub": "WORLD HERITAGE"
      }
     },
     {
@@ -675,7 +683,7 @@
      "say": "Today, *millions* of visitors still come every year.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia night",
+      "search": "Hagia Sophia visitors",
       "label": "MILLIONS OF VISITORS",
       "extra": 2
      }
@@ -710,7 +718,7 @@
     "Hagia Sophia",
     "Hagia Sophia mosaic",
     "Hagia Sophia minaret",
-    "Hagia Sophia night"
+    "Hagia Sophia visitors"
    ],
    "publish": {
     "title": "Hagia Sophia: 4 Identities in 1,500 Years 🕰️ Part 5 #shorts",

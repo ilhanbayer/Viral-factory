@@ -92,10 +92,12 @@
     {
      "say": "Yaklaşık *bin yıl* boyunca dünyanın en büyük kilisesi oldu.",
      "show": {
-      "type": "rank",
-      "pos": "1",
-      "name": "AYASOFYA",
-      "title": "EN BÜYÜK KİLİSE"
+      "type": "doc",
+      "org": "REKOR",
+      "row": "EN BÜYÜK KİLİSE",
+      "value": "1.000",
+      "unit": "YIL",
+      "sub": "537 - 1520 · YAKLAŞIK"
      }
     },
     {
@@ -536,17 +538,20 @@
     {
      "say": "Çapları yaklaşık *7,5 metre*; İslam dünyasının en büyükleri arasında.",
      "show": {
-      "type": "podium",
-      "win": "AYASOFYA",
-      "title": "EN BÜYÜK LEVHALAR"
+      "type": "doc",
+      "org": "HAT LEVHALARI",
+      "row": "LEVHA ÇAPI",
+      "value": "7,5",
+      "unit": "METRE",
+      "sub": "8 DEV LEVHA"
      }
     },
     {
      "say": "Bunları 1800'lerde hattat *Kazasker Mustafa İzzet Efendi* yazdı.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia roundel",
-      "label": "KAZASKER MUSTAFA İZZET",
+      "search": "Hagia Sophia calligraphy roundel",
+      "label": "KAZASKER MUSTAFA İZZET HATTI",
       "extra": 2
      }
     },
@@ -604,8 +609,8 @@
      "say": "Ayasofya 1.500 yılda *dört kez* kimlik değiştirdi.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia",
-      "label": "AYASOFYA",
+      "search": "Hagia Sophia Mosque exterior",
+      "label": "AYASOFYA · 1.500 YIL",
       "extra": 2
      },
      "sfx": "hit"
@@ -661,9 +666,12 @@
     {
      "say": "1985'te İstanbul'un tarihi alanlarıyla birlikte *UNESCO* listesine girdi.",
      "show": {
-      "type": "podium",
-      "win": "İSTANBUL",
-      "title": "UNESCO · 1985"
+      "type": "doc",
+      "org": "UNESCO",
+      "row": "İSTANBUL'UN TARİHİ ALANLARI",
+      "value": "1985",
+      "unit": "YILI",
+      "sub": "DÜNYA MİRASI"
      }
     },
     {
@@ -679,7 +687,7 @@
      "say": "Bugün de her yıl *milyonlarca* ziyaretçi geliyor.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia night",
+      "search": "Hagia Sophia visitors",
       "label": "MİLYONLARCA ZİYARETÇİ",
       "extra": 2
      }
@@ -714,7 +722,7 @@
     "Hagia Sophia",
     "Hagia Sophia mosaic",
     "Hagia Sophia minaret",
-    "Hagia Sophia night"
+    "Hagia Sophia visitors"
    ],
    "publish": {
     "title": "Ayasofya 1.500 Yılda Kaç Kez Değişti? 🕰️ Bölüm 5 #shorts",
