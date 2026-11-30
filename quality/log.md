@@ -204,3 +204,14 @@ Kuyruk (kullanıcının seçtiği konular): S008 Tarsus'un Gizemli Kazısı (5 b
 - Puan: TR B1 9,1 · B2 8,6 (kanca araması "Pamukkale aerial view" gevşeyip yeşil bir nekropol hava fotoğrafı getirdi; motosiklet AI'ı TR'de 402 ile üretilemedi → alakasız sepya fotoğraf) · B3 9,0 · B4 9,0 · B5 9,1. EN benzer.
 - B2 9 altında olduğu için dizi sıralı yayın gereği BEKLİYOR. Düzeltme: kanca seçimine **alaka süzgeci** (dosya adı aramanın anahtar kelimesini içermeli; "ancient/aerial/view" gibi genel kelimeler sayılmaz), B2 kanca araması "Pamukkale hot springs travertine", motosiklet sahnesi → bölünmüş ekran "MOTOSİKLET / ÇIPLAK AYAK / 1980 VS BUGÜN". Kuyruğa geri kondu, yeniden üretim tetiklendi.
 - Kuyruk: S016 Nemrut Dağı'nın Sırları (TR, 5 bölüm) + S016e Secrets of Mount Nemrut (EN) yazıldı (kaynak: Wikipedia/Britannica doğrulaması; aslan horoskobu tarihi 'yorum/tartışma' olarak verildi).
+
+## 2026-11-30 — Günlük çalışma: S014 (video-26) ve S015 (video-24) kalite kontrolü
+- Bugünkü 14:47 zamanlı çalışma eski bir commit'te S014'ü tekrar üretti (video-26, B2 düzeltmeli). S016 Nemrut kuyrukta kaldığı için ek üretim tetiklendi.
+- **S014 Pamukkale (video-26)**: hepsi 1080x1920, 38,6-43,0 sn, −14,1/−14,2 LUFS, siyah kare 0, donma 0, b-roll 26-31, AI görselleri 7/7 üretildi (Pollinations sorunsuz).
+  Puan TR: B1 9,0 · B2 9,0 (motosiklet bölünmüş ekranı çalıştı, otel AI'ları yerinde) · B3 9,1 · B4 9,0 (Kleopatra büstü, batık sütunlar) · B5 9,1. EN aynı yapı 9,0-9,1 → **ONAY (9+)**.
+  Küçük kusur: kürsü (podium) infografiğinde 2. ve 3. basamak adsız.
+- **S015 Ayasofya (video-24)** ilk kez denetlendi: B1 9,0 (boş sıralama listesi) · B2 9,1 · B3 8,8 (kanca "rün yazısı" araması mum fotoğrafı getirdi) · B4 8,8 (kanca dış cephe, "en büyük levhalar" adsız kürsü, hattat etiketinde eski İstanbul haritası) · B5 8,7 (kanca sepya polaroid, UNESCO için anlamsız kürsü, ziyaretçi sahnesinde mor fıskiye) → PAYLAŞILMADI.
+- İyileştirme (bugün): (1) **Kanca alaka sıralaması**: Commons adayları aramadaki anahtar kelimelerden kaçını içerdiğine göre sıralanıp yalnız en çok eşleşenler arasından en canlısı seçiliyor (yalnız yer adını tutan alakasız kareler eleniyor). (2) **Kürsü ve sıralama infografiklerine ad desteği** (`others`): boş gri çubuklar yerine gerçek adlar (yerel önizlemeyle doğrulandı).
+- S015/S015e düzeltildi (anlamsız kürsü/sıralama → DOC kartları, hattat ve ziyaretçi aramaları, B5 kancası) ve yeniden üretim tetiklendi.
+- Kuyruk: **S017 Efes'in Sırları (TR, 5 bölüm) + S017e Secrets of Ephesus (EN)** yazıldı (Kaynak: UNESCO, World History Encyclopedia, Britannica; denize uzaklık 6-8 km kaynak farkıyla verildi, ayak izi 'iddia', Yedi Uyurlar 'efsaneye göre').
+- Paylaşım: EN S011e B3 yüklendi (tooynfQ9xfo). Zapier Kasım bütçesi 45/45 doldu. Metricool Aralık IG+TT hakkı (20) 1-10 Ara için dolu; S014 TR ve S015 TR bu yüzden bekliyor.

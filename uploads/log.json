@@ -1,7 +1,7 @@
 {
  "months": {
   "2026-11": {
-   "uploads": 43,
+   "uploads": 45,
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   }
  },
@@ -441,7 +441,8 @@
    "video-12-S010e_derinkuyu_cappadocia_en_part5": "ax3ZWk8kKak",
    "yatay-S012e_troy_en": "4dhtgtYug8I",
    "video-13-S011e_tarsus_en_part1": "my1HVGMbvzU",
-   "video-13-S011e_tarsus_en_part2": "s9gs0OxLRjg"
+   "video-13-S011e_tarsus_en_part2": "s9gs0OxLRjg",
+   "video-13-S011e_tarsus_en_part3": "tooynfQ9xfo"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -467,6 +468,11 @@
    "subscribers": 0,
    "views": 1191,
    "videos": 12
+  },
+  "stats_2026-11-30": {
+   "subscribers": 0,
+   "views": 1376,
+   "videos": 15
   }
  },
  "tr_channel": {
@@ -536,5 +542,9 @@
    "S009 uzun 28 Kas",
    "S010 uzun 30 Kas 15:00 (bekleniyor)"
   ]
+ },
+ "quality_ok_unpublished": {
+  "S014_pamukkale (video-26)": "TR 9,0-9,1 / EN 9,0 — onaylı; Metricool Aralık hakkı dolu (IG+TT 20/20), YouTube TR Zapier sırasında",
+  "S015_ayasofya (video-24)": "B3 8,8 · B4 8,8 · B5 8,7 → yeniden üretimde (30 Kas)"
  }
 }
