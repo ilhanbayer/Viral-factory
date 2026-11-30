@@ -66,7 +66,7 @@ def DOC(org, row, value=None, unit=None, year=None, sub=None):
         if v: d[kk]=str(v)
     return d
 def POD(win, **k): return {"type":"podium","win":win,**k}
-def RANK(pos, name, title=None): return {"type":"rank","pos":pos,"name":name,**({"title":title} if title else {})}
+def RANK(pos, name, title=None, others=None): return {"type":"rank","pos":pos,"name":name,**({"title":title} if title else {}),**({"others":others} if others else {})}
 def RATIO(n, k, title=None): return {"type":"ratio","n":n,"k":k,**({"title":title} if title else {})}
 def SPLIT(top, bottom, badge=None): return {"type":"split","top":top,"bottom":bottom,**({"badge":badge} if badge else {})}
 def TAPE(text): return {"type":"tape","text":text}

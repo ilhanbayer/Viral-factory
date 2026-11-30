@@ -404,6 +404,13 @@ def draw_podium(img, show, t, dur, W, H, u):
         if h > 60 * u:
             d.text((x, base - h + 55 * u), lab, font=ST.F(70 * u, 900), fill=(20, 20, 22, 255) if i == 1 else (120, 118, 118, 255),
                    anchor="mm")
+        # 30 Kas: kürsüde 2. ve 3. de adlandırılır (boş kürsü anlamsız görünüyordu)
+        others = show.get("others") or []
+        nm = {0: others[0] if len(others) > 0 else None, 2: others[1] if len(others) > 1 else None}.get(i)
+        if nm and t > 0.5:
+            a2 = ST.cl((t - 0.5) / 0.3)
+            f2 = _fit(d, ST.up(nm), 34 * u, bw * 1.05, 800)
+            d.text((x, base + 50 * u), ST.up(nm), font=f2, fill=(200, 198, 196, int(255 * a2)), anchor="mm")
     d.rectangle((0, base, W, base + 12 * u), fill=(16, 16, 18, 255))
     if t > 0.8:
         a = ST.cl((t - 0.8) / 0.25)
@@ -442,6 +449,9 @@ def draw_rank(img, show, t, dur, W, H, u):
             d.rounded_rectangle((150 * u, y - 36 * u, 150 * u + (W - 260 * u) * ST.eo(b), y + 36 * u), radius=int(6 * u),
                                 fill=PAL["teal"] + (255,))
             d.text((175 * u, y), ST.up(show.get("name", "")), font=ST.F(50 * u, 900), fill=(16, 30, 30, 255), anchor="lm")
+        elif (show.get("others") or {}).get(str(i)):
+            # 30 Kas: sıralamadaki diğer satırlar gerçek adlarla (boş gri çubuk yerine)
+            d.text((175 * u, y), ST.up(show["others"][str(i)]), font=ST.F(44 * u, 800), fill=(150, 148, 148, int(255 * a)), anchor="lm")
         else:
             ln = (260 + (i * 97) % 300) * u
             d.rounded_rectangle((150 * u, y - 24 * u, 150 * u + ln, y + 24 * u), radius=int(6 * u), fill=(58, 56, 58, int(255 * a)))

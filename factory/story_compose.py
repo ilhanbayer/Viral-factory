@@ -499,9 +499,12 @@ def _vivid_pick(query, cache, n=5):
     # (ör. "Pamukkale aerial view" gevşeyince "Ancient necropolis.jpg" geliyordu)
     keys = [w.lower() for w in query.split() if len(w) >= 5 and w.lower() not in GENERIC_WORDS]
     if keys:
-        rel = [t for t in titles if any(k[:6] in t.lower() for k in keys)]
-        if rel:
-            titles = rel
+        # 30 Kas: en çok anahtar kelimeyi içeren adlar öne alınır (yalnız yer adı tutan alakasız
+        # kareler — ör. 'Hagia Sophia runic inscription' aramasında mum fotoğrafı — elenir)
+        sc = {t: sum(1 for k in keys if k[:6] in t.lower()) for t in titles}
+        best = max(sc.values()) if sc else 0
+        if best > 0:
+            titles = [t for t in titles if sc[t] == best]
     titles = titles[: n + 3]
     cands = []
     for tt in titles:
