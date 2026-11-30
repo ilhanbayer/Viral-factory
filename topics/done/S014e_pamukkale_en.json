@@ -162,7 +162,7 @@
      "say": "There used to be *hotels* right on top of Pamukkale.",
      "show": {
       "type": "photo",
-      "search": "Pamukkale aerial view",
+      "search": "Pamukkale hot springs travertine",
       "label": "PAMUKKALE · DENİZLİ",
       "extra": 2
      },
@@ -201,12 +201,10 @@
     {
      "say": "Reportedly, people even rode *motorbikes* across the terraces.",
      "show": {
-      "type": "photo",
-      "search": "Pamukkale travertines",
-      "label": "MOTORBIKES ON THE POOLS",
-      "extra": 2,
-      "ai": "a 1980s motorbike riding across the white travertine pools of Pamukkale, splashing water, faded color photograph",
-      "ai_first": true
+      "type": "split",
+      "top": "MOTORBIKES",
+      "bottom": "BARE FEET",
+      "badge": "1980s VS TODAY"
      }
     },
     {

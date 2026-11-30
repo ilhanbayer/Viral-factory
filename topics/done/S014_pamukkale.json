@@ -163,7 +163,7 @@
      "say": "Bir zamanlar Pamukkale'nin *tam üstünde* oteller vardı.",
      "show": {
       "type": "photo",
-      "search": "Pamukkale aerial view",
+      "search": "Pamukkale hot springs travertine",
       "label": "PAMUKKALE · DENİZLİ",
       "extra": 2
      },
@@ -202,12 +202,10 @@
     {
      "say": "Anlatılana göre insanlar teraslarda *motosikletle* bile geziyordu.",
      "show": {
-      "type": "photo",
-      "search": "Pamukkale travertines",
-      "label": "TERASLARDA MOTOSİKLET",
-      "extra": 2,
-      "ai": "a 1980s motorbike riding across the white travertine pools of Pamukkale, splashing water, faded color photograph",
-      "ai_first": true
+      "type": "split",
+      "top": "MOTOSİKLET",
+      "bottom": "ÇIPLAK AYAK",
+      "badge": "1980 VS BUGÜN"
      }
     },
     {
