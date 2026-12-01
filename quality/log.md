@@ -215,3 +215,11 @@ Kuyruk (kullanıcının seçtiği konular): S008 Tarsus'un Gizemli Kazısı (5 b
 - S015/S015e düzeltildi (anlamsız kürsü/sıralama → DOC kartları, hattat ve ziyaretçi aramaları, B5 kancası) ve yeniden üretim tetiklendi.
 - Kuyruk: **S017 Efes'in Sırları (TR, 5 bölüm) + S017e Secrets of Ephesus (EN)** yazıldı (Kaynak: UNESCO, World History Encyclopedia, Britannica; denize uzaklık 6-8 km kaynak farkıyla verildi, ayak izi 'iddia', Yedi Uyurlar 'efsaneye göre').
 - Paylaşım: EN S011e B3 yüklendi (tooynfQ9xfo). Zapier Kasım bütçesi 45/45 doldu. Metricool Aralık IG+TT hakkı (20) 1-10 Ara için dolu; S014 TR ve S015 TR bu yüzden bekliyor.
+
+## 2026-12-01 — Günlük çalışma: S016 Nemrut (video-27) ve S015 Ayasofya (video-28) kalite kontrolü
+- Hepsi 1080x1920; TR 38,3-44,5 sn, EN 37,4-41,4 sn; ses −14,0…−14,2 LUFS; siyah kare 0, 2,5 sn'den uzun donma 0. EN karelerinde Türkçe yazı yok.
+- **S016 Nemrut** (a/b/c/d/e): B1 9,0 · B2 9,0 · **B3 8,6** (kanca "aslan kabartması" yerine bir baş heykeli geldi; "EN ESKİ HOROSKOPLARDAN" sıralaması boş gri çubuklarla) · B4 9,0 (Karl Sester AI silueti, Goell 1947 fotoğrafı) · B5 9,0. EN aynı yapı.
+- **S015 Ayasofya** (video-28): B1 9,0 · B2 9,1 · **B3 8,8** (kanca "rün yazısı" araması yine mum fotoğrafı) · **B4 8,9** (kanca "terleyen sütun" yerine dış cephe) · B5 9,0. EN aynı yapı → sıralı yayın gereği dizi bekliyor.
+- İyileştirme (bugün): (1) **Sıralama infografiği**: diğer adlar verilmemişse boş gri çubuklu liste yerine dönen ışınlı büyük "#1" madalyası + ad rozeti (yerel önizlemeyle doğrulandı). (2) **Kanca alaka ağırlığı**: aday adlarının yarısından fazlasında geçen kelimeler (yer adı: hagia, sophia) 1, nadir konu kelimeleri (runic, weeping) 3 puan; kancada `ai=` tanımlıysa ve hiçbir aday konu kelimesini taşımıyorsa doğrudan AI temsili görsele geçiliyor (sentetik testle doğrulandı).
+- Senaryo: S016 B3 kanca ve "hilal" sahnesi AI temsili aslan kabartması (ai_first), boş sıralama → bölünmüş ekran; S015 B3/B4 kancalarına AI yedeği. S015/S015e kuyruğa geri kondu, ek üretim tetiklendi (S016 düzeltmesi de kuyrukta).
+- Paylaşım: EN Tarsus Part 4 (GTiPxmAQwyE), TR Derinkuyu B5 (FZJ1qcrlgt4) Zapier ile yüklendi. Metricool bugün 19:00 S011 B1 (IG+TT). Zapier Aralık: 4/45.

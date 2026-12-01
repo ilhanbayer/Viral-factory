@@ -3,6 +3,10 @@
   "2026-11": {
    "uploads": 45,
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
+  },
+  "2026-12": {
+   "uploads": 4,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel"
   }
  },
  "uploaded": {
@@ -442,7 +446,8 @@
    "yatay-S012e_troy_en": "4dhtgtYug8I",
    "video-13-S011e_tarsus_en_part1": "my1HVGMbvzU",
    "video-13-S011e_tarsus_en_part2": "s9gs0OxLRjg",
-   "video-13-S011e_tarsus_en_part3": "tooynfQ9xfo"
+   "video-13-S011e_tarsus_en_part3": "tooynfQ9xfo",
+   "video-13-S011e_tarsus_en_part4": "GTiPxmAQwyE"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -473,6 +478,11 @@
    "subscribers": 0,
    "views": 1376,
    "videos": 15
+  },
+  "stats_2026-12-01": {
+   "subscribers": 0,
+   "views": 1453,
+   "videos": 16
   }
  },
  "tr_channel": {
@@ -503,15 +513,20 @@
    "yatay-S009_gobeklitepe_dizi": "qNdj1fBgN78",
    "video-12-S010_derinkuyu_urgup_part2": "Fc-wTYjw5qY",
    "video-12-S010_derinkuyu_urgup_part3": "rIQRL1SfEJk",
-   "video-12-S010_derinkuyu_urgup_part4": "46gqU5KmDzM"
+   "video-12-S010_derinkuyu_urgup_part4": "46gqU5KmDzM",
+   "video-12-S010_derinkuyu_urgup_part5": "FZJ1qcrlgt4"
   },
   "zapier_pending": [
-   "video-12-S010_derinkuyu_urgup_part5 (throttled 29 Kas)",
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part1..6 (YouTube, sırayla)",
    "yatay-S010_derinkuyu_urgup (uzun)",
    "S012 Truva B1-B5 + yatay",
    "S013 Yerebatan B1-B5 + yatay"
-  ]
+  ],
+  "stats_2026-12-01": {
+   "subscribers": 53,
+   "views": 36803,
+   "videos": 70
+  }
  },
  "note_yon": "26 Kas: kullanıcı isteği — Shorts dikey, normal videolar gerçek yatay (yatay.yml). Eski birlestir.yml çıktıları (Tarsus TR vK2BinGNMCM, Göbekli Tepe EN VHKSKHNlxus) dikey görünümlü yayınlandı.",
  "note_metricool_limit": "29 Kas: Metricool ÜCRETSİZ plan ayda yalnız 20 gönderi yayınlıyor ve çok ağlı gönderi AĞ BAŞINA sayılıyor (help.metricool.com). Kasım limiti 28 Kas 13:00'ten sonra doldu: 28 Kas 17:00/20:30 ve 29 Kas 13:00/17:00 gönderileri 3 ağda da HATA verdi. Yeni düzen: Metricool yalnız Instagram+TikTok (günde 1, 19:00) — 1-10 Ara: S011 B1-B6, S012 B1-B4 (20 hak). S012 B5 ve S013 B1-B5 (11-16 Ara) ile 20/21 Ara uzun videolar TASLAK (limit dolduğu için). YouTube TR artık Zapier TR bağlantısıyla (ayda ~45 çağrı) sırayla yükleniyor. Kalıcı çözüm: Buffer bağlayıcısı (ücretsiz: 3 kanal, kanal başına 10 sıradaki gönderi, aylık sınır yok) önerildi; ya da YT_CLIENT_ID/SECRET/REFRESH_TOKEN GitHub gizli anahtarları eklenirse yt-yukle.yml günde ~6 TR Shorts'u ücretsiz zamanlar.",
@@ -544,7 +559,8 @@
   ]
  },
  "quality_ok_unpublished": {
-  "S014_pamukkale (video-26)": "TR 9,0-9,1 / EN 9,0 — onaylı; Metricool Aralık hakkı dolu (IG+TT 20/20), YouTube TR Zapier sırasında",
-  "S015_ayasofya (video-24)": "B3 8,8 · B4 8,8 · B5 8,7 → yeniden üretimde (30 Kas)"
+  "S014_pamukkale (video-26)": "TR 9,0-9,1 / EN 9,0 — onaylı; dağıtım sırası bekliyor",
+  "S016_nemrut (video-27)": "B1 9,0 · B2 9,0 · B3 8,6 · B4 9,0 · B5 9,0 — B3 düzeltildi, yeniden üretimde",
+  "S015_ayasofya (video-28)": "B1 9,0 · B2 9,1 · B3 8,8 · B4 8,9 · B5 9,0 — B3/B4 kanca düzeltmesi, yeniden üretimde (1 Ara)"
  }
 }
