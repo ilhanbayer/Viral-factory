@@ -296,7 +296,9 @@
       "type": "photo",
       "search": "Lion horoscope Nemrut",
       "label": "ASLAN KABARTMASI",
-      "extra": 2
+      "extra": 2,
+      "ai": "weathered ancient sandstone relief stele of a striding lion in Commagene style, its body carved with many small eight-pointed stars, a crescent moon below its neck and three large stars above its back, standing on a mountaintop terrace at golden hour, documentary photograph",
+      "ai_first": true
      },
      "sfx": "hit"
     },
@@ -323,9 +325,11 @@
      "say": "Göğsündeki hilal ise *Ay'ı* gösteriyor.",
      "show": {
       "type": "photo",
-      "search": "Lion horoscope Nemrut",
+      "search": "Mount Nemrut heads",
       "label": "HİLAL · AY",
-      "extra": 2
+      "extra": 2,
+      "ai": "close-up of a weathered ancient sandstone relief showing a large carved crescent moon beneath a lion's neck, small eight-pointed stars carved around it, Commagene style, soft daylight, documentary photograph",
+      "ai_first": true
      }
     },
     {
@@ -343,10 +347,10 @@
     {
      "say": "Bu yüzden *bilinen en eski* horoskoplardan biri sayılıyor.",
      "show": {
-      "type": "rank",
-      "pos": "1",
-      "name": "NEMRUT",
-      "title": "EN ESKİ HOROSKOPLARDAN"
+      "type": "split",
+      "top": "EN ESKİ",
+      "bottom": "HOROSKOP",
+      "badge": "NEMRUT"
      }
     },
     {
@@ -405,11 +409,11 @@
      "BURÇ HARİTASI"
     ],
     "red": 1,
-    "photo_search": "Lion horoscope Nemrut"
+    "photo_search": "Mount Nemrut west terrace"
    },
    "broll": [
-    "Lion horoscope Nemrut",
     "Mount Nemrut west terrace",
+    "Mount Nemrut heads",
     "Mount Nemrut",
     "Mount Nemrut sunset"
    ],
