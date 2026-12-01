@@ -310,7 +310,8 @@
       "type": "photo",
       "search": "Hagia Sophia runic inscription",
       "label": "RÜN YAZISI",
-      "extra": 2
+      "extra": 2,
+      "ai": "close-up of faint medieval Norse runic letters scratched into the polished marble parapet of the upper gallery of Hagia Sophia, warm dim light from arched windows, documentary photograph"
      },
      "sfx": "hit"
     },
@@ -458,7 +459,8 @@
       "type": "photo",
       "search": "Hagia Sophia weeping column",
       "label": "TERLEYEN SÜTUN",
-      "extra": 2
+      "extra": 2,
+      "ai": "a marble column inside Hagia Sophia with a bronze-plated lower section and a worn hole where visitors put their thumb, people touching it, warm interior light, documentary photograph"
      },
      "sfx": "hit"
     },

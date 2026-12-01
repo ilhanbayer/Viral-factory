@@ -489,7 +489,7 @@ GENERIC_WORDS = {"aerial", "view", "ancient", "ruins", "photo", "image", "panora
                  "inside", "outside", "night", "statue", "museum", "detail", "turkey", "türkiye"}
 
 
-def _vivid_pick(query, cache, n=5):
+def _vivid_pick(query, cache, n=5, require_subject=False):
     """Kanca fotoğrafı: aramanın ilk n uygun sonucundan en çarpıcı olanı seç; seçilmeyenler havuza açık kalır."""
     try:
         titles = [t for t in _commons_search(query) if t not in USED_TITLES]
@@ -501,10 +501,20 @@ def _vivid_pick(query, cache, n=5):
     if keys:
         # 30 Kas: en çok anahtar kelimeyi içeren adlar öne alınır (yalnız yer adı tutan alakasız
         # kareler — ör. 'Hagia Sophia runic inscription' aramasında mum fotoğrafı — elenir)
-        sc = {t: sum(1 for k in keys if k[:6] in t.lower()) for t in titles}
+        # 1 Ara: sonuçların yarıdan fazlasında geçen kelimeler (yer adı: 'hagia', 'sophia') düşük,
+        # nadir geçen konu kelimeleri ('runic', 'weeping') yüksek ağırlık alır; böylece yalnız yer adını
+        # tutan mum/dış cephe kareleri konu kelimesini taşıyan karelerin önüne geçemez.
+        freq = {k: sum(1 for t in titles if k[:6] in t.lower()) for k in keys}
+        common = {k for k in keys if titles and freq[k] > len(titles) / 2}
+        wt = {k: (1 if k in common else 3) for k in keys}
+        sc = {t: sum(wt[k] for k in keys if k[:6] in t.lower()) for t in titles}
         best = max(sc.values()) if sc else 0
         if best > 0:
             titles = [t for t in titles if sc[t] == best]
+        subj = [k for k in keys if k not in common]
+        if require_subject and subj and not any(k[:6] in t.lower() for t in titles for k in subj):
+            print(f"  [kanca] '{query}': konu kelimesi ({', '.join(subj)}) hiçbir adayda yok → AI temsili görsele geçiliyor")
+            return None, None
     titles = titles[: n + 3]
     cands = []
     for tt in titles:
@@ -541,7 +551,9 @@ def fetch_photos(beats, cache):
             if _ai_photo(sh, cache):
                 continue
         if not url and sh.get("hook") and sh.get("search") and not sh.get("commons"):
-            url, credit = _vivid_pick(sh["search"], cache)   # 29 Kas: kancada en canlı/renkli aday
+            url, credit = _vivid_pick(sh["search"], cache, require_subject=bool(sh.get("ai")))   # 29 Kas: kancada en canlı/renkli aday
+            if not url and sh.get("ai") and not sh.get("_ai_tried") and _ai_photo(sh, cache):
+                continue
         if not url and (sh.get("commons") or sh.get("search")):
             url, credit = commons_lookup(sh.get("commons"), sh.get("search"))
             if not url and sh.get("commons") and sh.get("search"):
