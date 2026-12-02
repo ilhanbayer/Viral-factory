@@ -37,7 +37,7 @@ dict(title="Ayasofya'da Viking Yazısı Var ⚔️ Bölüm 3 #shorts",desc="Ayas
  thumb={"lines":["VİKİNG","YAZISI"],"red":1,"photo_search":"Hagia Sophia runic inscription"},
  broll=["Hagia Sophia upper gallery","Hagia Sophia runic inscription","Hagia Sophia interior","Viking ship"],
  beats=[
- ("Ayasofya'nın mermerinde bir *Viking* adı kazılı.",P("Hagia Sophia runic inscription","RÜN YAZISI"),"hit"),
+ ("Ayasofya'nın mermerinde bir *Viking* adı kazılı.",P("Halvdan runic inscription Hagia Sophia","RÜN YAZISI",ai="close-up of faint Old Norse runic letters scratched into a worn white marble parapet in the upper gallery of Hagia Sophia, Byzantine mosaics and arches softly blurred in background, warm window light, documentary photograph"),"hit"),
  ("Üst galerideki korkuluğa *rün harfleriyle* yazılmış.",P("Hagia Sophia upper gallery","ÜST GALERİ")),
  ("Okunabilen kısım bir isim: *Halvdan*.",TAPE("HALVDAN")),
  ("Uzmanlara göre yazı yaklaşık *9. yüzyıldan* kalma.",DOC("TARİHLEME","RÜN YAZISI","1.100","YILLIK",sub="9. YÜZYIL · TAHMİNİ")),

@@ -34,7 +34,7 @@ def load_bd(path, W, H):
         return _CACHE[key]
     out = None
     try:
-        im = Image.open(path).convert("RGB")
+        im = ST.autolevel(Image.open(path).convert("RGB"))
         k = 1.25
         sc = max(W * k / im.width, H * k / im.height)
         im = im.resize((int(im.width * sc) + 2, int(im.height * sc) + 2), Image.LANCZOS)
@@ -61,7 +61,7 @@ def load_full(path, W, H):
         return _CACHE[key]
     out = None
     try:
-        im = Image.open(path).convert("RGB")
+        im = ST.autolevel(Image.open(path).convert("RGB"))
         k = 1.25
         sc = max(W * k / im.width, H * k / im.height)
         im = im.resize((int(im.width * sc) + 2, int(im.height * sc) + 2), Image.LANCZOS)

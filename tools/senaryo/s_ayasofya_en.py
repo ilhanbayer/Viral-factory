@@ -38,7 +38,7 @@ dict(title="Vikings Left Graffiti in Hagia Sophia ⚔️ Part 3 #shorts",desc="A
  thumb={"lines":["VIKING","GRAFFITI"],"red":1,"photo_search":"Hagia Sophia runic inscription"},
  broll=["Hagia Sophia upper gallery","Hagia Sophia runic inscription","Hagia Sophia interior","Viking ship"],
  beats=[
- ("A *Viking's* name is carved into Hagia Sophia's marble.",P("Hagia Sophia runic inscription","RUNIC GRAFFITI"),"hit"),
+ ("A *Viking's* name is carved into Hagia Sophia's marble.",P("Halvdan runic inscription Hagia Sophia","RUNIC GRAFFITI",ai="close-up of faint Old Norse runic letters scratched into a worn white marble parapet in the upper gallery of Hagia Sophia, Byzantine mosaics and arches softly blurred in background, warm window light, documentary photograph"),"hit"),
  ("It's scratched in *runes* on a parapet in the upper gallery.",P("Hagia Sophia upper gallery","UPPER GALLERY")),
  ("The part we can read is a name: *Halfdan*.",TAPE("HALFDAN")),
  ("Experts date it to around the *9th century*.",DOC("DATING","RUNIC INSCRIPTION","1,100","YEARS OLD",sub="9TH CENTURY · ESTIMATED")),

@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 4,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel"
+   "uploads": 7,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1"
   }
  },
  "uploaded": {
@@ -447,7 +447,8 @@
    "video-13-S011e_tarsus_en_part1": "my1HVGMbvzU",
    "video-13-S011e_tarsus_en_part2": "s9gs0OxLRjg",
    "video-13-S011e_tarsus_en_part3": "tooynfQ9xfo",
-   "video-13-S011e_tarsus_en_part4": "GTiPxmAQwyE"
+   "video-13-S011e_tarsus_en_part4": "GTiPxmAQwyE",
+   "video-13-S011e_tarsus_en_part5": "Xp1ybgtucYE"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -483,6 +484,11 @@
    "subscribers": 0,
    "views": 1453,
    "videos": 16
+  },
+  "stats_2026-12-02": {
+   "subscribers": 0,
+   "views": 1528,
+   "videos": 17
   }
  },
  "tr_channel": {
@@ -514,10 +520,11 @@
    "video-12-S010_derinkuyu_urgup_part2": "Fc-wTYjw5qY",
    "video-12-S010_derinkuyu_urgup_part3": "rIQRL1SfEJk",
    "video-12-S010_derinkuyu_urgup_part4": "46gqU5KmDzM",
-   "video-12-S010_derinkuyu_urgup_part5": "FZJ1qcrlgt4"
+   "video-12-S010_derinkuyu_urgup_part5": "FZJ1qcrlgt4",
+   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part1": "3NnNsskT0rA"
   },
   "zapier_pending": [
-   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part1..6 (YouTube, sırayla)",
+   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part2..6 (YouTube, sırayla)",
    "yatay-S010_derinkuyu_urgup (uzun)",
    "S012 Truva B1-B5 + yatay",
    "S013 Yerebatan B1-B5 + yatay"

@@ -714,6 +714,28 @@ def transition(fr, kind, t, seed):
     return cv2.blur(fr, (int(25 * k) | 1, int(25 * k) | 1))
 
 
+def autolevel(im):
+    """2 Ara: solgun/puslu (düşük kontrastlı) fotoğrafları düzelt. Parlaklığın %1-%99 aralığı dar ise
+    (ör. sisli, üstten flaşlı, soluk taranmış kareler) aralık ~[10,245]'e gerilir; kazanç en fazla 1,9x.
+    Zaten kontrastlı fotoğraflara dokunulmaz. PIL Image alır/verir."""
+    try:
+        a = np.asarray(im).astype(np.float32)
+        lum = a @ np.array([0.299, 0.587, 0.114], np.float32)
+        lo, hi = np.percentile(lum[::4, ::4], [1, 99])
+        rng = hi - lo
+        if rng >= 175 or rng < 8:
+            return im
+        gain = min(1.9, 235.0 / rng)
+        mid_src = (lo + hi) / 2
+        a = (a - mid_src) * gain + 127.5
+        # hafif doygunluk artışı (soluk kareler genelde renksizdir)
+        g = a.mean(-1, keepdims=True)
+        a = g + (a - g) * 1.12
+        return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    except Exception:
+        return im
+
+
 _photo_cache = {}
 
 
@@ -723,7 +745,7 @@ def load_photo(path):
     im = None
     if path and os.path.exists(path):
         try:
-            im = Image.open(path).convert("RGB")
+            im = autolevel(Image.open(path).convert("RGB"))
         except Exception:
             im = None
     _photo_cache[path] = im
