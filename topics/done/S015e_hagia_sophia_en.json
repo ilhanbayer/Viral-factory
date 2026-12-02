@@ -306,10 +306,10 @@
      "say": "A *Viking's* name is carved into Hagia Sophia's marble.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia runic inscription",
+      "search": "Halvdan runic inscription Hagia Sophia",
       "label": "RUNIC GRAFFITI",
       "extra": 2,
-      "ai": "close-up of faint medieval Norse runic letters scratched into the polished marble parapet of the upper gallery of Hagia Sophia, warm dim light from arched windows, documentary photograph"
+      "ai": "close-up of faint Old Norse runic letters scratched into a worn white marble parapet in the upper gallery of Hagia Sophia, Byzantine mosaics and arches softly blurred in background, warm window light, documentary photograph"
      },
      "sfx": "hit"
     },
@@ -456,8 +456,7 @@
       "type": "photo",
       "search": "Hagia Sophia weeping column",
       "label": "THE WEEPING COLUMN",
-      "extra": 2,
-      "ai": "a marble column inside Hagia Sophia with a bronze-plated lower section and a worn hole where visitors put their thumb, people touching it, warm interior light, documentary photograph"
+      "extra": 2
      },
      "sfx": "hit"
     },
