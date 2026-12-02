@@ -4,9 +4,9 @@
 
 **243 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** Dizi: Efes'in Sırları → Series: Secrets of Ephesus (EN)
+**Sıradaki konular:** Dizi: Ayasofya'nın Sırları → Series: Secrets of Hagia Sophia (EN) → Dizi: Nemrut Dağı'nın Sırları → Series: Secrets of Mount Nemrut (EN) → Dizi: Efes'in Sırları → Series: Secrets of Ephesus (EN)
 
-Zapier yükleme çağrısı (toplam): 49 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 52 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|
