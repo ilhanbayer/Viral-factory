@@ -1,0 +1,742 @@
+{
+ "id": "S015_ayasofya",
+ "format": "story",
+ "title": "Dizi: Ayasofya'nın Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Hagia Sophia",
+  "Istanbul",
+  "Sultanahmet"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "İstanbul'daki bu dev yapı sadece *5 yılda* bitirildi.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia exterior",
+      "label": "AYASOFYA · İSTANBUL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yıl 532: İstanbul'da *Nika İsyanı* çıktı, eski kilise yandı.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia",
+      "label": "NİKA İSYANI · 532",
+      "extra": 2,
+      "ai": "burning Byzantine basilica in Constantinople at night during the Nika riots of 532, crowds in tunics, smoke and flames, cinematic documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "İmparator *Justinianus* yerine eşi benzeri olmayan bir yapı istedi.",
+     "show": {
+      "type": "photo",
+      "search": "Justinian mosaic Ravenna",
+      "label": "JUSTİNİANUS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "İşi iki bilgin üstlendi: *Trallesli Anthemius* ve Miletli İsidoros.",
+     "show": {
+      "type": "split",
+      "top": "ANTHEMİUS",
+      "bottom": "İSİDOROS",
+      "badge": "MİMARLAR"
+     }
+    },
+    {
+     "say": "Binlerce işçi çalıştı ve yapı *537'de* açıldı.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "AYASOFYA",
+      "value": "5",
+      "unit": "YIL",
+      "year": "537",
+      "sub": "532 - 537 · BİZANS"
+     }
+    },
+    {
+     "say": "Kubbesi yerden yaklaşık *55 metre* yükseklikte.",
+     "show": {
+      "type": "building",
+      "kind": "mosque",
+      "label": "55 METRE",
+      "tag": "KUBBE"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Kubbenin çapı ise yaklaşık *31 metre*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia dome",
+      "label": "31 METRE ÇAP",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Yaklaşık *bin yıl* boyunca dünyanın en büyük kilisesi oldu.",
+     "show": {
+      "type": "doc",
+      "org": "REKOR",
+      "row": "EN BÜYÜK KİLİSE",
+      "value": "1.000",
+      "unit": "YIL",
+      "sub": "537 - 1520 · YAKLAŞIK"
+     }
+    },
+    {
+     "say": "Bu rekoru ancak 1520'de *Sevilla Katedrali* geçti.",
+     "show": {
+      "type": "photo",
+      "search": "Seville Cathedral",
+      "label": "SEVİLLA · 1520",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 2'de: Bu dev kubbe bir gün *çöktü*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "KUBBE",
+       "ÇÖKTÜ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "SADECE",
+     "5 YILDA"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia"
+   },
+   "broll": [
+    "Hagia Sophia",
+    "Hagia Sophia interior",
+    "Hagia Sophia dome",
+    "Sultanahmet Square"
+   ],
+   "publish": {
+    "title": "Ayasofya Sadece 5 Yılda Yapıldı 🕌 Bölüm 1 #shorts",
+    "description": "Ayasofya 532-537 yılları arasında Bizans İmparatoru Justinianus döneminde, yaklaşık 5 yılda yapıldı; yaklaşık bin yıl dünyanın en büyük kilisesiydi.\n\nKaynak: UNESCO, Britannica, The Met.\n\nDizi: Ayasofya'nın Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#ayasofya",
+     "#istanbul",
+     "#sultanahmet",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Ayasofya'nın ilk kubbesi sadece *21 yıl* dayanabildi.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia dome",
+      "label": "AYASOFYA KUBBESİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "557'de İstanbul'u büyük *depremler* salladı.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Ayasofya"
+       }
+      ],
+      "focus": "İstanbul",
+      "zoom": 3,
+      "title": "557",
+      "sub": "büyük depremler"
+     }
+    },
+    {
+     "say": "558'de kubbenin bir kısmı *çöktü*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia interior",
+      "label": "KUBBE ÇÖKTÜ · 558",
+      "extra": 2,
+      "ai": "partially collapsed giant Byzantine dome inside Hagia Sophia in 558, rubble and dust on marble floor, shafts of light through the broken dome, workers looking up, documentary reenactment",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yeni kubbeyi *Genç İsidoros* yaptı ve 6 metre kadar daha yükseltti.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "YENİ KUBBE",
+      "value": "562",
+      "unit": "YILI",
+      "sub": "DAHA YÜKSEK · DAHA SAĞLAM"
+     }
+    },
+    {
+     "say": "Kubbenin dibinde *40 pencere* var.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia dome windows",
+      "label": "40 PENCERE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Işık bu pencerelerden girince kubbe havada *asılı* gibi görünür.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia dome light",
+      "label": "HAVADA ASILI GİBİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Yüzyıllar sonra *Mimar Sinan* da Ayasofya'yı güçlendirdi.",
+     "show": {
+      "type": "photo",
+      "search": "Mimar Sinan statue",
+      "label": "MİMAR SİNAN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dışarıdaki kalın *payandalar*, yapının yükünü taşıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia buttresses",
+      "label": "PAYANDALAR",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Yani bugün gördüğün Ayasofya, birçok *depremden* sağ çıktı.",
+     "show": {
+      "type": "building",
+      "kind": "mosque",
+      "label": "DEPREMLERE DAYANDI",
+      "tag": "1.500 YIL"
+     }
+    },
+    {
+     "say": "Bölüm 3'te: Ayasofya'nın içinde *Viking* yazısı!",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "VİKİNG",
+       "YAZISI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KUBBE",
+     "ÇÖKTÜ"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia dome"
+   },
+   "broll": [
+    "Hagia Sophia dome",
+    "Hagia Sophia buttresses",
+    "Hagia Sophia interior",
+    "Hagia Sophia exterior"
+   ],
+   "publish": {
+    "title": "Ayasofya'nın Kubbesi Bir Gün Çöktü 💥 Bölüm 2 #shorts",
+    "description": "558'deki depremlerden sonra Ayasofya'nın ilk kubbesi çöktü; daha yüksek yeniden yapıldı. Mimar Sinan da yapıyı payandalarla güçlendirdi.\n\nKaynak: UNESCO, Britannica, The Met.\n\nDizi: Ayasofya'nın Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#ayasofya",
+     "#istanbul",
+     "#sultanahmet",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Ayasofya'nın mermerinde bir *Viking* adı kazılı.",
+     "show": {
+      "type": "photo",
+      "search": "Halvdan runic inscription Hagia Sophia",
+      "label": "RÜN YAZISI",
+      "extra": 2,
+      "ai": "close-up of faint Old Norse runic letters scratched into a worn white marble parapet in the upper gallery of Hagia Sophia, Byzantine mosaics and arches softly blurred in background, warm window light, documentary photograph"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Üst galerideki korkuluğa *rün harfleriyle* yazılmış.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia upper gallery",
+      "label": "ÜST GALERİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Okunabilen kısım bir isim: *Halvdan*.",
+     "show": {
+      "type": "tape",
+      "text": "HALVDAN"
+     }
+    },
+    {
+     "say": "Uzmanlara göre yazı yaklaşık *9. yüzyıldan* kalma.",
+     "show": {
+      "type": "doc",
+      "org": "TARİHLEME",
+      "row": "RÜN YAZISI",
+      "value": "1.100",
+      "unit": "YILLIK",
+      "sub": "9. YÜZYIL · TAHMİNİ"
+     }
+    },
+    {
+     "say": "Peki bir Viking İstanbul'da ne arıyordu?",
+     "show": {
+      "type": "qmark",
+      "word": "NE ARIYORDU?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "İskandinavlar nehirler ve Karadeniz yoluyla *İstanbul'a* kadar iniyordu.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Miklagard"
+       }
+      ],
+      "view": "wide",
+      "title": "MİKLAGARD",
+      "sub": "Vikinglerin İstanbul'a verdiği ad"
+     }
+    },
+    {
+     "say": "Bizans imparatorunun en güvendiği askerler *Varang Muhafızları* idi.",
+     "show": {
+      "type": "photo",
+      "search": "Varangian Guard",
+      "label": "VARANG MUHAFIZLARI",
+      "extra": 2,
+      "ai": "Varangian Guard soldiers with large axes and round shields standing in a Byzantine marble hall in Constantinople, 11th century, documentary reenactment, natural light",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Anlatılana göre uzun ayinlerde canı sıkılan biri adını *kazıdı*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia gallery marble",
+      "label": "SIKILAN BİR ASKER?",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Galeride ikinci bir rün yazısı daha *bulundu*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia gallery",
+      "label": "İKİNCİ YAZI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sen tarihi bir yerde *iz* bırakanlara ne dersin? Yorumlara yaz.",
+     "show": {
+      "type": "split",
+      "top": "TARİH",
+      "bottom": "VANDALLIK",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Bölüm 4'te: Ayasofya'nın *dilek sütunu*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "DİLEK",
+       "SÜTUNU"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "VİKİNG",
+     "YAZISI"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia runic inscription"
+   },
+   "broll": [
+    "Hagia Sophia upper gallery",
+    "Hagia Sophia runic inscription",
+    "Hagia Sophia interior",
+    "Viking ship"
+   ],
+   "publish": {
+    "title": "Ayasofya'da Viking Yazısı Var ⚔️ Bölüm 3 #shorts",
+    "description": "Ayasofya'nın üst galerisindeki mermer korkuluğa kazınmış 9. yüzyıldan kalma rün yazısı: 'Halvdan'. Bizans imparatorunun Varang Muhafızları.\n\nKaynak: UNESCO, Britannica, The Met.\n\nDizi: Ayasofya'nın Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#ayasofya",
+     "#istanbul",
+     "#sultanahmet",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Ayasofya'da parmağını sokup *dilek* tuttuğun bir sütun var.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia weeping column",
+      "label": "TERLEYEN SÜTUN",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Sütunun bronz kaplamasında başparmak büyüklüğünde bir *delik* var.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia column of Saint Gregory",
+      "label": "DİLEK DELİĞİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Efsaneye göre sütun hep *nemlidir* ve şifa verir.",
+     "show": {
+      "type": "tape",
+      "text": "EFSANE"
+     }
+    },
+    {
+     "say": "Bilim ise nemi taşın *suyu çekmesine* bağlıyor.",
+     "show": {
+      "type": "split",
+      "top": "ŞİFA",
+      "bottom": "NEM",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Bir başka sır: içerideki dev mermer *küpler*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia marble urn",
+      "label": "MERMER KÜP",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bu küpler antik *Bergama'dan* getirildi.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İzmir",
+        "label": "Bergama"
+       },
+       {
+        "at": "İstanbul",
+        "label": "Ayasofya"
+       }
+      ],
+      "view": "west",
+      "title": "BERGAMA → İSTANBUL"
+     }
+    },
+    {
+     "say": "16. yüzyılda Sultan *III. Murad* döneminde buraya kondu.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "BERGAMA KÜPLERİ",
+      "value": "2",
+      "unit": "KÜP",
+      "sub": "III. MURAD DÖNEMİ"
+     }
+    },
+    {
+     "say": "Duvarlardaki yuvarlak *hat levhaları* da bir rekor.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia calligraphy",
+      "label": "HAT LEVHALARI",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Çapları yaklaşık *7,5 metre*; İslam dünyasının en büyükleri arasında.",
+     "show": {
+      "type": "doc",
+      "org": "HAT LEVHALARI",
+      "row": "LEVHA ÇAPI",
+      "value": "7,5",
+      "unit": "METRE",
+      "sub": "8 DEV LEVHA"
+     }
+    },
+    {
+     "say": "Bunları 1800'lerde hattat *Kazasker Mustafa İzzet Efendi* yazdı.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia calligraphy roundel",
+      "label": "KAZASKER MUSTAFA İZZET HATTI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 5'te: Ayasofya'nın *kaç kez* kimlik değiştirdiği.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "1.500 YILLIK",
+       "HİKÂYE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "DİLEK",
+     "SÜTUNU"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia weeping column"
+   },
+   "broll": [
+    "Hagia Sophia interior",
+    "Hagia Sophia calligraphy",
+    "Hagia Sophia marble urn",
+    "Hagia Sophia weeping column"
+   ],
+   "publish": {
+    "title": "Ayasofya'nın Dilek Sütunu ve Dev Levhalar 🙏 Bölüm 4 #shorts",
+    "description": "Ayasofya'daki 'Terleyen Sütun' efsanesi, Bergama'dan getirilen mermer küpler ve İslam dünyasının en büyük hat levhaları.\n\nKaynak: UNESCO, Britannica, The Met.\n\nDizi: Ayasofya'nın Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#ayasofya",
+     "#istanbul",
+     "#sultanahmet",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Ayasofya 1.500 yılda *dört kez* kimlik değiştirdi.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia Mosque exterior",
+      "label": "AYASOFYA · 1.500 YIL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "537'de Bizans'ın en önemli *kilisesi* olarak açıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia mosaic",
+      "label": "BİZANS MOZAİKLERİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "1453'te Fatih Sultan Mehmet İstanbul'u alınca *camiye* çevrildi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "İSTANBUL'UN FETHİ",
+      "value": "1453",
+      "unit": "YILI",
+      "sub": "AYASOFYA CAMİİ"
+     }
+    },
+    {
+     "say": "Sonraki yüzyıllarda dışına dört *minare* eklendi.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia minaret",
+      "label": "DÖRT MİNARE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "1934'te Bakanlar Kurulu kararıyla *müzeye* dönüştürüldü.",
+     "show": {
+      "type": "sign",
+      "text": "AYASOFYA MÜZESİ",
+      "style": "brown",
+      "tag": "1934"
+     }
+    },
+    {
+     "say": "Sıva altındaki eski *mozaikler* yeniden gün yüzüne çıktı.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia Deesis mosaic",
+      "label": "DEESİS MOZAİĞİ",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "1985'te İstanbul'un tarihi alanlarıyla birlikte *UNESCO* listesine girdi.",
+     "show": {
+      "type": "doc",
+      "org": "UNESCO",
+      "row": "İSTANBUL'UN TARİHİ ALANLARI",
+      "value": "1985",
+      "unit": "YILI",
+      "sub": "DÜNYA MİRASI"
+     }
+    },
+    {
+     "say": "2020'de yeniden *camiye* çevrildi ve ibadete açıldı.",
+     "show": {
+      "type": "sign",
+      "text": "AYASOFYA-İ KEBİR CAMİİ",
+      "style": "green",
+      "tag": "2020"
+     }
+    },
+    {
+     "say": "Bugün de her yıl *milyonlarca* ziyaretçi geliyor.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia visitors",
+      "label": "MİLYONLARCA ZİYARETÇİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dizinin sonu! Sen Ayasofya'ya gittin mi? *Yorumlara yaz*.",
+     "show": {
+      "type": "split",
+      "top": "GİTTİM",
+      "bottom": "GİTMEDİM",
+      "badge": "AYASOFYA"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "1.500 YILDA",
+     "4 KİMLİK"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia"
+   },
+   "broll": [
+    "Hagia Sophia",
+    "Hagia Sophia mosaic",
+    "Hagia Sophia minaret",
+    "Hagia Sophia visitors"
+   ],
+   "publish": {
+    "title": "Ayasofya 1.500 Yılda Kaç Kez Değişti? 🕰️ Bölüm 5 #shorts",
+    "description": "Ayasofya'nın kilise, cami, müze ve yeniden cami olarak 1.500 yıllık hikâyesi: 537, 1453, 1934 ve 2020. 1985'ten beri UNESCO Dünya Mirası (İstanbul'un Tarihi Alanları).\n\nKaynak: UNESCO, Britannica, The Met.\n\nDizi: Ayasofya'nın Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#ayasofya",
+     "#istanbul",
+     "#sultanahmet",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}
