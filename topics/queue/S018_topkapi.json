@@ -1,0 +1,759 @@
+{
+ "id": "S018_topkapi",
+ "format": "story",
+ "title": "Dizi: Topkapı Sarayı'nın Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Topkapi Palace",
+  "Istanbul",
+  "Sultanahmet"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Üç kıtaya yayılan bir imparatorluk *400 yıl* tek bir saraydan yönetildi.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace aerial Bosphorus",
+      "label": "TOPKAPI SARAYI · İSTANBUL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Burası İstanbul Sarayburnu'ndaki *Topkapı Sarayı*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Topkapı Sarayı"
+       }
+      ],
+      "focus": "İstanbul",
+      "zoom": 2.6
+     }
+    },
+    {
+     "say": "Yapımına Fatih Sultan Mehmet döneminde *1459'da* başlandı.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "SARAYIN TEMELİ",
+      "value": "1459",
+      "unit": "YILI",
+      "sub": "FATİH SULTAN MEHMET"
+     }
+    },
+    {
+     "say": "İlk adı aslında *Yeni Saray* idi.",
+     "show": {
+      "type": "tape",
+      "text": "YENİ SARAY"
+     }
+    },
+    {
+     "say": "Topkapı adı, sonradan sahildeki *top kapısından* geldi.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace seaside walls cannon gate",
+      "label": "TOP KAPISI",
+      "extra": 2,
+      "ai": "Ottoman sea walls of Istanbul with a large stone gate and bronze cannons facing the Bosphorus, 18th century, sailing ships in background, documentary reenactment, morning light"
+     }
+    },
+    {
+     "say": "Saray iç içe *dört avludan* oluşuyor.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace courtyard",
+      "label": "DÖRT AVLU",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Her kapıdan geçtikçe padişaha *yaklaşıyordun*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Gate of Salutation",
+      "label": "BABÜSSELAM KAPISI",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "1856'da padişah *Dolmabahçe Sarayı'na* taşındı.",
+     "show": {
+      "type": "photo",
+      "search": "Dolmabahce Palace",
+      "label": "DOLMABAHÇE · 1856",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Topkapı 1924'te *müzeye* dönüştürüldü.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "TOPKAPI SARAYI MÜZESİ",
+      "value": "1924",
+      "unit": "YILI",
+      "sub": "CUMHURİYET'İN İLK MÜZESİ"
+     }
+    },
+    {
+     "say": "Bugün de UNESCO Dünya Mirası olan İstanbul'un *tarihi alanları* içinde.",
+     "show": {
+      "type": "sign",
+      "text": "TOPKAPI SARAYI",
+      "style": "brown",
+      "tag": "UNESCO · 1985"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: üç *kaşığa* takas edildiği söylenen dev elmas.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "KAŞIKÇI",
+       "ELMASI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "400 YIL",
+     "BU SARAYDAN"
+    ],
+    "red": 1,
+    "photo_search": "Topkapi Palace aerial"
+   },
+   "broll": [
+    "Topkapi Palace",
+    "Topkapi Palace courtyard",
+    "Topkapi Palace Gate of Salutation",
+    "Topkapi Palace Bosphorus"
+   ],
+   "publish": {
+    "title": "Osmanlı 400 Yıl Bu Saraydan Yönetildi 👑 Bölüm 1 #shorts",
+    "description": "Topkapı Sarayı'nın yapımına Fatih Sultan Mehmet döneminde 1459'da başlandı; padişahlar yaklaşık 400 yıl burada yaşadı, 1856'da Dolmabahçe'ye taşındı. Saray 1924'te müze oldu; 1985'ten beri UNESCO Dünya Mirası (İstanbul'un Tarihi Alanları).\n\nKaynak: UNESCO, Britannica, TDV İslâm Ansiklopedisi, Topkapı Sarayı Müzesi.\n\nDizi: Topkapı Sarayı'nın Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#topkapısarayı",
+     "#istanbul",
+     "#osmanlı",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Dünyanın en ünlü elmaslarından biri, anlatılana göre *üç kaşığa* takas edildi.",
+     "show": {
+      "type": "photo",
+      "search": "Spoonmaker's Diamond",
+      "label": "KAŞIKÇI ELMASI",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Topkapı'nın *Hazine Dairesi'nde* duruyor.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Imperial Treasury",
+      "label": "HAZİNE DAİRESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Ağırlığı tam *86 karat*.",
+     "show": {
+      "type": "doc",
+      "org": "ÖLÇÜM",
+      "row": "KAŞIKÇI ELMASI",
+      "value": "86",
+      "unit": "KARAT",
+      "sub": "ARMUT BİÇİMLİ"
+     }
+    },
+    {
+     "say": "Çevresini *49 pırlanta* sarıyor.",
+     "show": {
+      "type": "split",
+      "top": "86 KARAT",
+      "bottom": "49 PIRLANTA",
+      "badge": "TEK TAŞ"
+     }
+    },
+    {
+     "say": "Efsaneye göre bir *balıkçı* bu taşı çöplükte buldu.",
+     "show": {
+      "type": "photo",
+      "search": "Istanbul fisherman",
+      "label": "BALIKÇI EFSANESİ",
+      "extra": 2,
+      "ai": "poor Ottoman fisherman in 17th century Istanbul holding up a large rough shining stone found on a rubbish heap near the Golden Horn, curious face, simple clothes, documentary reenactment, soft morning light",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Cam parçası sanıp bir *kaşıkçıya* üç kaşık karşılığında verdi.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman wooden spoons",
+      "label": "ÜÇ KAŞIK",
+      "extra": 2,
+      "ai": "three carved wooden Ottoman spoons on a craftsman's workbench in an old Istanbul bazaar workshop, warm light, documentary photograph",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Elmasın adı bu yüzden *Kaşıkçı* olarak kaldı.",
+     "show": {
+      "type": "tape",
+      "text": "EFSANE"
+     }
+    },
+    {
+     "say": "Aynı odada bir de *Topkapı Hançeri* var.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi dagger",
+      "label": "TOPKAPI HANÇERİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Kabzasında *üç dev zümrüt* bulunuyor.",
+     "show": {
+      "type": "doc",
+      "org": "ÖLÇÜM",
+      "row": "TOPKAPI HANÇERİ",
+      "value": "3",
+      "unit": "ZÜMRÜT",
+      "sub": "1747"
+     }
+    },
+    {
+     "say": "İran hükümdarı *Nadir Şah'a* hediye gidiyordu; şah öldürülünce hançer geri döndü.",
+     "show": {
+      "type": "photo",
+      "search": "Nader Shah portrait",
+      "label": "NADİR ŞAH",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 3'te: zehri *renk değiştirerek* gösterdiği söylenen tabaklar.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "ZEHİR",
+       "AVCISI TABAKLAR"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "3 KAŞIĞA",
+     "ELMAS"
+    ],
+    "red": 1,
+    "photo_search": "Spoonmaker's Diamond"
+   },
+   "broll": [
+    "Topkapi Palace treasury",
+    "Topkapi Palace",
+    "Topkapi dagger",
+    "Topkapi Palace Imperial Treasury"
+   ],
+   "publish": {
+    "title": "Üç Kaşığa Takas Edilen Dev Elmas 💎 Bölüm 2 #shorts",
+    "description": "Topkapı Sarayı Hazine Dairesi'ndeki Kaşıkçı Elması 86 karat ve çevresinde 49 pırlanta var; adının bir balıkçı ile kaşıkçı efsanesinden geldiği anlatılır. Aynı dairedeki Topkapı Hançeri'nde üç büyük zümrüt var.\n\nKaynak: UNESCO, Britannica, TDV İslâm Ansiklopedisi, Topkapı Sarayı Müzesi.\n\nDizi: Topkapı Sarayı'nın Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#topkapısarayı",
+     "#istanbul",
+     "#osmanlı",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Padişahın tabaklarının *zehri* gösterdiğine inanılıyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi celadon porcelain",
+      "label": "SELADON TABAK",
+      "extra": 2,
+      "ai": "pale green Chinese celadon porcelain dish displayed in a glass case in Topkapi Palace museum, soft spotlight, documentary photograph"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Bunlar Çin'den gelen yeşil *seladon* porselenlerdi.",
+     "show": {
+      "type": "photo",
+      "search": "Chinese celadon dish",
+      "label": "ÇİN SELADONU",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Efsaneye göre yemek zehirliyse tabak *renk değiştirirdi*.",
+     "show": {
+      "type": "split",
+      "top": "YEŞİL",
+      "bottom": "ZEHİR?",
+      "badge": "EFSANE"
+     }
+    },
+    {
+     "say": "Bilim ise bunu bir *efsane* olarak görüyor.",
+     "show": {
+      "type": "tape",
+      "text": "EFSANE"
+     }
+    },
+    {
+     "say": "Saraydaki Çin porseleni koleksiyonu yaklaşık *10.700* parça.",
+     "show": {
+      "type": "doc",
+      "org": "ENVANTER",
+      "row": "ÇİN PORSELENİ",
+      "value": "10.700",
+      "unit": "PARÇA",
+      "sub": "YAKLAŞIK"
+     }
+    },
+    {
+     "say": "Çin dışındaki en büyük koleksiyonlardan *biri*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace porcelain collection",
+      "label": "PORSELEN KOLEKSİYONU",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bu tabaklar sarayın dev *mutfaklarında* kullanıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace kitchens",
+      "label": "SARAY MUTFAKLARI",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Mutfakların çatısında sıra sıra *bacalar* var.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace kitchen chimneys",
+      "label": "MUTFAK BACALARI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Anlatılana göre burada yüzlerce aşçı çalıştı ve günde *binlerce* kişiye yemek çıktı.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman palace cooks",
+      "label": "SARAY AŞÇILARI",
+      "extra": 2,
+      "ai": "hundreds of Ottoman palace cooks in white aprons and tall hats working at huge copper cauldrons in a domed stone kitchen with smoke and steam, 16th century, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Tatlılar için ayrı bir *Helvahane* bile vardı.",
+     "show": {
+      "type": "place",
+      "name": "HELVAHANE",
+      "sub": "TATLI MUTFAĞI"
+     }
+    },
+    {
+     "say": "Bölüm 4'te: padişahın divanı *gizlice* dinlediği pencere.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "GİZLİ",
+       "PENCERE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "ZEHRİ",
+     "GÖSTEREN TABAK"
+    ],
+    "red": 1,
+    "photo_search": "Topkapi Palace celadon"
+   },
+   "broll": [
+    "Topkapi Palace kitchens",
+    "Topkapi Palace porcelain",
+    "Topkapi Palace chimneys",
+    "Chinese celadon dish"
+   ],
+   "publish": {
+    "title": "Bu Tabaklar Zehri Gösterirmiş 🍽️ Bölüm 3 #shorts",
+    "description": "Topkapı Sarayı mutfaklarında yüzlerce aşçı çalıştı; anlatılana göre günde binlerce kişiye yemek çıkardı. Saraydaki yaklaşık 10.700 parçalık Çin porseleni koleksiyonu Çin dışındaki en büyüklerden biri; seladon tabakların zehri gösterdiği bir efsanedir.\n\nKaynak: UNESCO, Britannica, TDV İslâm Ansiklopedisi, Topkapı Sarayı Müzesi.\n\nDizi: Topkapı Sarayı'nın Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#topkapısarayı",
+     "#istanbul",
+     "#osmanlı",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Vezirler konuşurken padişah onları *gizlice* dinleyebiliyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Imperial Council hall",
+      "label": "DİVAN-I HÜMAYUN",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Devlet işleri *Divan-ı Hümayun'da* görüşülürdü.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Kubbealti",
+      "label": "KUBBEALTI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Duvarın üstünde *kafesli* bir pencere var.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Imperial Council window grille",
+      "label": "KAFESLİ PENCERE",
+      "extra": 2,
+      "ai": "ornate gilded latticed window high on the wall of a domed Ottoman council chamber, viziers seated on low sofas below, 16th century, documentary reenactment, warm light"
+     }
+    },
+    {
+     "say": "Anlatılana göre padişah bu pencerenin *arkasından* toplantıyı izlerdi.",
+     "show": {
+      "type": "split",
+      "top": "VEZİRLER",
+      "bottom": "PADİŞAH",
+      "badge": "DİNLİYOR"
+     }
+    },
+    {
+     "say": "Vezirler padişahın orada olup olmadığını *bilemezdi*.",
+     "show": {
+      "type": "qmark",
+      "word": "ORADA MI?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Divanın hemen yanında *Adalet Kulesi* yükseliyor.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Tower of Justice",
+      "label": "ADALET KULESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sarayın en *yüksek* noktası; adaletin sembolü.",
+     "show": {
+      "type": "building",
+      "kind": "tower",
+      "label": "ADALET KULESİ",
+      "tag": "SARAYIN EN YÜKSEK YAPISI"
+     }
+    },
+    {
+     "say": "Kulenin arkasında sarayın en gizli bölümü *Harem* başlıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Harem",
+      "label": "HAREM",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Harem'de *300'den* fazla oda olduğu biliniyor.",
+     "show": {
+      "type": "doc",
+      "org": "ENVANTER",
+      "row": "HAREM ODALARI",
+      "value": "300+",
+      "unit": "ODA",
+      "sub": "KOĞUŞ · HAMAM · DAİRE"
+     }
+    },
+    {
+     "say": "Duvarları binlerce *İznik çinisiyle* kaplı.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Harem Iznik tiles",
+      "label": "İZNİK ÇİNİLERİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 5'te: sarayın en *kutsal* odası.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "KUTSAL",
+       "EMANETLER"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "GİZLİ",
+     "PENCERE"
+    ],
+    "red": 1,
+    "photo_search": "Topkapi Palace Imperial Council"
+   },
+   "broll": [
+    "Topkapi Palace Imperial Council",
+    "Topkapi Palace Tower of Justice",
+    "Topkapi Palace Harem",
+    "Topkapi Palace tiles"
+   ],
+   "publish": {
+    "title": "Padişah Toplantıları Gizlice Dinledi 👂 Bölüm 4 #shorts",
+    "description": "Topkapı Sarayı'ndaki Divan-ı Hümayun'da vezirler devlet işlerini görüşürken padişahın kafesli bir pencereden gizlice dinleyebildiği anlatılır. Adalet Kulesi sarayın en yüksek noktası; Harem'de 300'den fazla oda bulunuyor.\n\nKaynak: UNESCO, Britannica, TDV İslâm Ansiklopedisi, Topkapı Sarayı Müzesi.\n\nDizi: Topkapı Sarayı'nın Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#topkapısarayı",
+     "#istanbul",
+     "#osmanlı",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Topkapı'da Kur'an'ın neredeyse hiç *susmadığı* bir oda var.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Privy Chamber Holy Relics",
+      "label": "KUTSAL EMANETLER DAİRESİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Burası *Kutsal Emanetler* dairesi.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Chamber of the Holy Relics",
+      "label": "HAS ODA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Emanetler *1517'de* Mısır seferinden sonra İstanbul'a getirildi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "MISIR SEFERİ",
+      "value": "1517",
+      "unit": "YILI",
+      "sub": "YAVUZ SULTAN SELİM"
+     }
+    },
+    {
+     "say": "Kutsal emanetler *Kahire'den* İstanbul'a taşındı.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         31.24,
+         30.04
+        ],
+        "label": "Kahire"
+       },
+       {
+        "at": "İstanbul",
+        "label": "İstanbul"
+       }
+      ],
+      "view": "wide",
+      "title": "KAHİRE → İSTANBUL"
+     }
+    },
+    {
+     "say": "En önemlisi Hz. Muhammed'e ait olduğu kabul edilen *Hırka-i Saadet*.",
+     "show": {
+      "type": "tape",
+      "text": "HIRKA-İ SAADET"
+     }
+    },
+    {
+     "say": "Bu odada Kur'an okunması *geleneği* bugün de sürüyor.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Holy Relics room",
+      "label": "KUR'AN OKUNUYOR",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Dördüncü avluda ise sarayın en güzel köşklerinden biri var: *Bağdat Köşkü*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Baghdad Kiosk",
+      "label": "BAĞDAT KÖŞKÜ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "IV. Murad bunu *1639'da* Bağdat seferinin anısına yaptırdı.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "BAĞDAT KÖŞKÜ",
+      "value": "1639",
+      "unit": "YILI",
+      "sub": "IV. MURAD"
+     }
+    },
+    {
+     "say": "İçi İznik çinileri ve *sedef kakmalı* kapılarla süslü.",
+     "show": {
+      "type": "photo",
+      "search": "Baghdad Kiosk interior tiles",
+      "label": "SEDEF VE ÇİNİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Pencerelerinden *Haliç* ve Boğaz görünüyor.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace view Golden Horn",
+      "label": "HALİÇ MANZARASI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dizinin sonu! Topkapı'da seni en çok ne etkiledi? *Yorumlara yaz*.",
+     "show": {
+      "type": "split",
+      "top": "ELMAS",
+      "bottom": "HAREM",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "EN KUTSAL",
+     "ODA"
+    ],
+    "red": 1,
+    "photo_search": "Topkapi Palace Privy Chamber"
+   },
+   "broll": [
+    "Topkapi Palace Baghdad Kiosk",
+    "Topkapi Palace fourth courtyard",
+    "Topkapi Palace interior",
+    "Topkapi Palace view Golden Horn"
+   ],
+   "publish": {
+    "title": "Topkapı'nın En Kutsal Odası 🕌 Bölüm 5 #shorts",
+    "description": "Kutsal Emanetler, Yavuz Sultan Selim'in 1517'deki Mısır seferinden sonra İstanbul'a getirildi ve Topkapı Sarayı'nın Has Oda'sında korunuyor. Dördüncü avludaki Bağdat Köşkü 1639'da IV. Murad'ın Bağdat seferinin anısına yapıldı.\n\nKaynak: UNESCO, Britannica, TDV İslâm Ansiklopedisi, Topkapı Sarayı Müzesi.\n\nDizi: Topkapı Sarayı'nın Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#topkapısarayı",
+     "#istanbul",
+     "#osmanlı",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,758 @@
+{
+ "id": "S018e_topkapi_en",
+ "format": "story",
+ "title": "Series: Secrets of Topkapı Palace (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Topkapi Palace",
+  "Istanbul",
+  "Sultanahmet"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "An empire spanning three continents was ruled from one palace for *400 years*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace aerial Bosphorus",
+      "label": "TOPKAPI PALACE · ISTANBUL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "This is *Topkapı Palace*, on Istanbul's Seraglio Point.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Topkapı Palace"
+       }
+      ],
+      "focus": "İstanbul",
+      "zoom": 2.6
+     }
+    },
+    {
+     "say": "Sultan Mehmed the Second began building it in *1459*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "PALACE FOUNDED",
+      "value": "1459",
+      "unit": "YEAR",
+      "sub": "SULTAN MEHMED II"
+     }
+    },
+    {
+     "say": "Its original name was simply the *New Palace*.",
+     "show": {
+      "type": "tape",
+      "text": "THE NEW PALACE"
+     }
+    },
+    {
+     "say": "The name Topkapı, meaning *Cannon Gate*, came later from a seaside gate.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace seaside walls cannon gate",
+      "label": "CANNON GATE",
+      "extra": 2,
+      "ai": "Ottoman sea walls of Istanbul with a large stone gate and bronze cannons facing the Bosphorus, 18th century, sailing ships in background, documentary reenactment, morning light"
+     }
+    },
+    {
+     "say": "The palace is built around *four courtyards*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace courtyard",
+      "label": "FOUR COURTYARDS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Every gate you passed brought you *closer* to the sultan.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Gate of Salutation",
+      "label": "GATE OF SALUTATION",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "In 1856 the sultan moved to *Dolmabahçe Palace*.",
+     "show": {
+      "type": "photo",
+      "search": "Dolmabahce Palace",
+      "label": "DOLMABAHÇE · 1856",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Topkapı became a *museum* in 1924.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "TOPKAPI PALACE MUSEUM",
+      "value": "1924",
+      "unit": "YEAR",
+      "sub": "TURKISH REPUBLIC"
+     }
+    },
+    {
+     "say": "Today it's part of a *UNESCO* World Heritage Site.",
+     "show": {
+      "type": "sign",
+      "text": "TOPKAPI PALACE",
+      "style": "brown",
+      "tag": "UNESCO · 1985"
+     }
+    },
+    {
+     "say": "Part 2: a giant diamond reportedly traded for *three spoons*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "THE SPOONMAKER'S",
+       "DIAMOND"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "400 YEARS",
+     "ONE PALACE"
+    ],
+    "red": 1,
+    "photo_search": "Topkapi Palace aerial"
+   },
+   "broll": [
+    "Topkapi Palace",
+    "Topkapi Palace courtyard",
+    "Topkapi Palace Gate of Salutation",
+    "Topkapi Palace Bosphorus"
+   ],
+   "publish": {
+    "title": "An Empire Ruled From Here for 400 Years 👑 Part 1 #shorts",
+    "description": "Construction of Topkapı Palace began in 1459 under Sultan Mehmed II; Ottoman sultans lived here for about 400 years until moving to Dolmabahçe in 1856. It became a museum in 1924 and is part of UNESCO's Historic Areas of Istanbul (1985).\n\nSources: UNESCO, Britannica, TDV Encyclopedia of Islam, Topkapı Palace Museum.\n\nSeries: Secrets of Topkapı Palace — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#topkapi",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "One of the world's most famous diamonds was reportedly traded for *three spoons*.",
+     "show": {
+      "type": "photo",
+      "search": "Spoonmaker's Diamond",
+      "label": "THE SPOONMAKER'S DIAMOND",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It sits in Topkapı's *Imperial Treasury*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Imperial Treasury",
+      "label": "IMPERIAL TREASURY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "It weighs *86 carats*.",
+     "show": {
+      "type": "doc",
+      "org": "MEASURE",
+      "row": "SPOONMAKER'S DIAMOND",
+      "value": "86",
+      "unit": "CARATS",
+      "sub": "PEAR-SHAPED"
+     }
+    },
+    {
+     "say": "And it's surrounded by *49 diamonds*.",
+     "show": {
+      "type": "split",
+      "top": "86 CARATS",
+      "bottom": "49 DIAMONDS",
+      "badge": "ONE STONE"
+     }
+    },
+    {
+     "say": "According to legend, a *fisherman* found it on a rubbish heap.",
+     "show": {
+      "type": "photo",
+      "search": "Istanbul fisherman",
+      "label": "THE FISHERMAN LEGEND",
+      "extra": 2,
+      "ai": "poor Ottoman fisherman in 17th century Istanbul holding up a large rough shining stone found on a rubbish heap near the Golden Horn, curious face, simple clothes, documentary reenactment, soft morning light",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Thinking it was glass, he gave it to a *spoonmaker* for three spoons.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman wooden spoons",
+      "label": "THREE SPOONS",
+      "extra": 2,
+      "ai": "three carved wooden Ottoman spoons on a craftsman's workbench in an old Istanbul bazaar workshop, warm light, documentary photograph",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "That's how it got the name *Spoonmaker's* Diamond.",
+     "show": {
+      "type": "tape",
+      "text": "LEGEND"
+     }
+    },
+    {
+     "say": "The same treasury holds the *Topkapı Dagger*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi dagger",
+      "label": "THE TOPKAPI DAGGER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Its hilt carries *three huge emeralds*.",
+     "show": {
+      "type": "doc",
+      "org": "MEASURE",
+      "row": "TOPKAPI DAGGER",
+      "value": "3",
+      "unit": "EMERALDS",
+      "sub": "1747"
+     }
+    },
+    {
+     "say": "It was a gift for *Nader Shah* of Persia, but he was killed and the dagger came back.",
+     "show": {
+      "type": "photo",
+      "search": "Nader Shah portrait",
+      "label": "NADER SHAH",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 3: plates said to reveal *poison* by changing color.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "THE POISON",
+       "PLATES"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "TRADED FOR",
+     "3 SPOONS"
+    ],
+    "red": 1,
+    "photo_search": "Spoonmaker's Diamond"
+   },
+   "broll": [
+    "Topkapi Palace treasury",
+    "Topkapi Palace",
+    "Topkapi dagger",
+    "Topkapi Palace Imperial Treasury"
+   ],
+   "publish": {
+    "title": "A Giant Diamond Traded for 3 Spoons? 💎 Part 2 #shorts",
+    "description": "The Spoonmaker's Diamond in Topkapı Palace's Imperial Treasury weighs 86 carats and is ringed by 49 diamonds; legend says a fisherman traded it for three spoons. The Topkapı Dagger in the same treasury carries three large emeralds.\n\nSources: UNESCO, Britannica, TDV Encyclopedia of Islam, Topkapı Palace Museum.\n\nSeries: Secrets of Topkapı Palace — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#topkapi",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "The sultan's plates were believed to detect *poison*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi celadon porcelain",
+      "label": "CELADON PLATE",
+      "extra": 2,
+      "ai": "pale green Chinese celadon porcelain dish displayed in a glass case in Topkapi Palace museum, soft spotlight, documentary photograph"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "They were green Chinese *celadon* porcelain.",
+     "show": {
+      "type": "photo",
+      "search": "Chinese celadon dish",
+      "label": "CHINESE CELADON",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Legend said the plate would *change color* if the food was poisoned.",
+     "show": {
+      "type": "split",
+      "top": "GREEN",
+      "bottom": "POISON?",
+      "badge": "LEGEND"
+     }
+    },
+    {
+     "say": "Science says it's just a *legend*.",
+     "show": {
+      "type": "tape",
+      "text": "LEGEND"
+     }
+    },
+    {
+     "say": "The palace holds about *10,700* pieces of Chinese porcelain.",
+     "show": {
+      "type": "doc",
+      "org": "INVENTORY",
+      "row": "CHINESE PORCELAIN",
+      "value": "10,700",
+      "unit": "PIECES",
+      "sub": "APPROXIMATE"
+     }
+    },
+    {
+     "say": "One of the largest collections *outside China*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace porcelain collection",
+      "label": "PORCELAIN COLLECTION",
+      "extra": 2
+     }
+    },
+    {
+     "say": "These plates served the palace's giant *kitchens*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace kitchens",
+      "label": "PALACE KITCHENS",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Rows of *chimneys* still line the kitchen roofs.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace kitchen chimneys",
+      "label": "KITCHEN CHIMNEYS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Reportedly, hundreds of cooks fed *thousands* of people a day.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman palace cooks",
+      "label": "PALACE COOKS",
+      "extra": 2,
+      "ai": "hundreds of Ottoman palace cooks in white aprons and tall hats working at huge copper cauldrons in a domed stone kitchen with smoke and steam, 16th century, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "There was even a separate kitchen just for *sweets*.",
+     "show": {
+      "type": "place",
+      "name": "HELVAHANE",
+      "sub": "THE SWEETS KITCHEN"
+     }
+    },
+    {
+     "say": "Part 4: the *secret window* where the sultan listened in.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "THE SECRET",
+       "WINDOW"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "PLATES THAT",
+     "DETECT POISON"
+    ],
+    "red": 1,
+    "photo_search": "Topkapi Palace celadon"
+   },
+   "broll": [
+    "Topkapi Palace kitchens",
+    "Topkapi Palace porcelain",
+    "Topkapi Palace chimneys",
+    "Chinese celadon dish"
+   ],
+   "publish": {
+    "title": "These Plates Could Reveal Poison? 🍽️ Part 3 #shorts",
+    "description": "Topkapı Palace kitchens employed hundreds of cooks and reportedly fed thousands of people a day. The palace's Chinese porcelain collection of about 10,700 pieces is one of the largest outside China; the idea that celadon reveals poison is a legend.\n\nSources: UNESCO, Britannica, TDV Encyclopedia of Islam, Topkapı Palace Museum.\n\nSeries: Secrets of Topkapı Palace — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#topkapi",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "While his ministers talked, the sultan could *secretly* listen in.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Imperial Council hall",
+      "label": "THE IMPERIAL COUNCIL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "State affairs were debated in the *Imperial Council* chamber.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Kubbealti",
+      "label": "THE COUNCIL CHAMBER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "High on the wall there's a *latticed window*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Imperial Council window grille",
+      "label": "THE LATTICED WINDOW",
+      "extra": 2,
+      "ai": "ornate gilded latticed window high on the wall of a domed Ottoman council chamber, viziers seated on low sofas below, 16th century, documentary reenactment, warm light"
+     }
+    },
+    {
+     "say": "Reportedly, the sultan watched the meetings from *behind* it.",
+     "show": {
+      "type": "split",
+      "top": "VIZIERS",
+      "bottom": "SULTAN",
+      "badge": "LISTENING"
+     }
+    },
+    {
+     "say": "The viziers never knew if he was *there*.",
+     "show": {
+      "type": "qmark",
+      "word": "IS HE THERE?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Right next to it rises the *Tower of Justice*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Tower of Justice",
+      "label": "TOWER OF JUSTICE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "It's the palace's *tallest* point, a symbol of justice.",
+     "show": {
+      "type": "building",
+      "kind": "tower",
+      "label": "TOWER OF JUSTICE",
+      "tag": "TALLEST STRUCTURE"
+     }
+    },
+    {
+     "say": "Behind it begins the palace's most private section: the *Harem*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Harem",
+      "label": "THE HAREM",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The Harem has more than *300* rooms.",
+     "show": {
+      "type": "doc",
+      "org": "INVENTORY",
+      "row": "HAREM ROOMS",
+      "value": "300+",
+      "unit": "ROOMS",
+      "sub": "DORMS · BATHS · APARTMENTS"
+     }
+    },
+    {
+     "say": "Its walls are covered with thousands of *İznik tiles*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Harem Iznik tiles",
+      "label": "İZNİK TILES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 5: the palace's most *sacred* room.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "THE HOLY",
+       "RELICS"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THE SECRET",
+     "WINDOW"
+    ],
+    "red": 1,
+    "photo_search": "Topkapi Palace Imperial Council"
+   },
+   "broll": [
+    "Topkapi Palace Imperial Council",
+    "Topkapi Palace Tower of Justice",
+    "Topkapi Palace Harem",
+    "Topkapi Palace tiles"
+   ],
+   "publish": {
+    "title": "The Sultan Spied on His Own Viziers 👂 Part 4 #shorts",
+    "description": "In Topkapı Palace's Imperial Council chamber, the sultan reportedly listened to his viziers from behind a latticed window. The Tower of Justice is the palace's tallest structure; the Harem has more than 300 rooms.\n\nSources: UNESCO, Britannica, TDV Encyclopedia of Islam, Topkapı Palace Museum.\n\nSeries: Secrets of Topkapı Palace — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#topkapi",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Topkapı has a room where the Quran is almost *never silent*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Privy Chamber Holy Relics",
+      "label": "CHAMBER OF THE HOLY RELICS",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "This is the *Holy Relics* chamber.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Chamber of the Holy Relics",
+      "label": "THE PRIVY CHAMBER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The relics arrived after the Egyptian campaign of *1517*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "EGYPTIAN CAMPAIGN",
+      "value": "1517",
+      "unit": "YEAR",
+      "sub": "SULTAN SELIM I"
+     }
+    },
+    {
+     "say": "They were carried from *Cairo* to Istanbul.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         31.24,
+         30.04
+        ],
+        "label": "Cairo"
+       },
+       {
+        "at": "İstanbul",
+        "label": "Istanbul"
+       }
+      ],
+      "view": "wide",
+      "title": "CAIRO → ISTANBUL"
+     }
+    },
+    {
+     "say": "The most revered is the *Holy Mantle*, attributed to the Prophet Muhammad.",
+     "show": {
+      "type": "tape",
+      "text": "THE HOLY MANTLE"
+     }
+    },
+    {
+     "say": "The tradition of reciting the Quran here *continues* today.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Holy Relics room",
+      "label": "QURAN RECITATION",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "In the fourth courtyard stands one of its finest pavilions: the *Baghdad Kiosk*.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace Baghdad Kiosk",
+      "label": "BAGHDAD KIOSK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sultan Murad the Fourth built it in *1639*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "BAGHDAD KIOSK",
+      "value": "1639",
+      "unit": "YEAR",
+      "sub": "SULTAN MURAD IV"
+     }
+    },
+    {
+     "say": "Inside: İznik tiles and doors inlaid with *mother-of-pearl*.",
+     "show": {
+      "type": "photo",
+      "search": "Baghdad Kiosk interior tiles",
+      "label": "TILES & MOTHER-OF-PEARL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Its windows look out over the *Golden Horn* and the Bosphorus.",
+     "show": {
+      "type": "photo",
+      "search": "Topkapi Palace view Golden Horn",
+      "label": "GOLDEN HORN VIEW",
+      "extra": 2
+     }
+    },
+    {
+     "say": "That's the series! What impressed you most at Topkapı? *Comment below*.",
+     "show": {
+      "type": "split",
+      "top": "DIAMOND",
+      "bottom": "HAREM",
+      "badge": "YOUR PICK?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THE MOST",
+     "SACRED ROOM"
+    ],
+    "red": 1,
+    "photo_search": "Topkapi Palace Privy Chamber"
+   },
+   "broll": [
+    "Topkapi Palace Baghdad Kiosk",
+    "Topkapi Palace fourth courtyard",
+    "Topkapi Palace interior",
+    "Topkapi Palace view Golden Horn"
+   ],
+   "publish": {
+    "title": "Topkapı's Most Sacred Room 🕌 Part 5 #shorts",
+    "description": "The Holy Relics were brought to Istanbul after Sultan Selim I's Egyptian campaign of 1517 and are kept in Topkapı Palace's Privy Chamber. The Baghdad Kiosk in the fourth courtyard was built in 1639 by Murad IV to commemorate his Baghdad campaign.\n\nSources: UNESCO, Britannica, TDV Encyclopedia of Islam, Topkapı Palace Museum.\n\nSeries: Secrets of Topkapı Palace — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#topkapi",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}
