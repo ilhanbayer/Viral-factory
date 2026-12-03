@@ -53,7 +53,7 @@ dict(title="Ayasofya'nın Dilek Sütunu ve Dev Levhalar 🙏 Bölüm 4 #shorts",
  thumb={"lines":["DİLEK","SÜTUNU"],"red":1,"photo_search":"Hagia Sophia weeping column"},
  broll=["Hagia Sophia interior","Hagia Sophia calligraphy","Hagia Sophia marble urn","Hagia Sophia weeping column"],
  beats=[
- ("Ayasofya'da parmağını sokup *dilek* tuttuğun bir sütun var.",P("Hagia Sophia weeping column","TERLEYEN SÜTUN"),"hit"),
+ ("Ayasofya'da parmağını sokup *dilek* tuttuğun bir sütun var.",P("Hagia Sophia weeping column","TERLEYEN SÜTUN",ai="close-up of an ancient marble column inside Hagia Sophia wrapped in worn bronze plating with a small thumb-sized hole polished smooth by visitors, a visitor's hand with thumb in the hole, Byzantine arches softly blurred behind, warm window light, documentary photograph"),"hit"),
  ("Sütunun bronz kaplamasında başparmak büyüklüğünde bir *delik* var.",P("Hagia Sophia column of Saint Gregory","DİLEK DELİĞİ")),
  ("Efsaneye göre sütun hep *nemlidir* ve şifa verir.",TAPE("EFSANE")),
  ("Bilim ise nemi taşın *suyu çekmesine* bağlıyor.",SPLIT("ŞİFA","NEM","SENCE?")),

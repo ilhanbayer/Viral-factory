@@ -1,0 +1,742 @@
+{
+ "id": "S015e_hagia_sophia_en",
+ "format": "story",
+ "title": "Series: Secrets of Hagia Sophia (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Hagia Sophia",
+  "Istanbul",
+  "Sultanahmet"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "This giant building in Istanbul was finished in just *5 years*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia exterior",
+      "label": "HAGIA SOPHIA · ISTANBUL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The year is 532. The *Nika riots* burn the old church to the ground.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia",
+      "label": "NIKA RIOTS · 532",
+      "extra": 2,
+      "ai": "burning Byzantine basilica in Constantinople at night during the Nika riots of 532, crowds in tunics, smoke and flames, cinematic documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Emperor *Justinian* wants something the world has never seen.",
+     "show": {
+      "type": "photo",
+      "search": "Justinian mosaic Ravenna",
+      "label": "EMPEROR JUSTINIAN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Two scholars take the job: *Anthemius* of Tralles and Isidore of Miletus.",
+     "show": {
+      "type": "split",
+      "top": "ANTHEMIUS",
+      "bottom": "ISIDORE",
+      "badge": "THE ARCHITECTS"
+     }
+    },
+    {
+     "say": "Thousands of workers later, it opens in *537*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "HAGIA SOPHIA",
+      "value": "5",
+      "unit": "YEARS",
+      "year": "537",
+      "sub": "532 - 537 · BYZANTINE"
+     }
+    },
+    {
+     "say": "Its dome rises about *55 meters* above the floor.",
+     "show": {
+      "type": "building",
+      "kind": "mosque",
+      "label": "55 METERS",
+      "tag": "THE DOME"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "And it's about *31 meters* across.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia dome",
+      "label": "31 METERS WIDE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "For nearly *a thousand years*, it was the largest church on Earth.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "LARGEST CHURCH",
+      "value": "1,000",
+      "unit": "YEARS",
+      "sub": "537 - 1520 · APPROX."
+     }
+    },
+    {
+     "say": "Only in 1520 did *Seville Cathedral* take the record.",
+     "show": {
+      "type": "photo",
+      "search": "Seville Cathedral",
+      "label": "SEVILLE · 1520",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Part 2: this giant dome *collapsed*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "THE DOME",
+       "FELL"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "BUILT IN",
+     "5 YEARS"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia"
+   },
+   "broll": [
+    "Hagia Sophia",
+    "Hagia Sophia interior",
+    "Hagia Sophia dome",
+    "Sultanahmet Square"
+   ],
+   "publish": {
+    "title": "Hagia Sophia Was Built in Just 5 Years 🕌 Part 1 #shorts",
+    "description": "Hagia Sophia in Istanbul was built in about five years (532-537) under Byzantine emperor Justinian, and was the world's largest church for nearly a thousand years.\n\nSources: UNESCO, Britannica, The Met.\n\nSeries: Secrets of Hagia Sophia — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#hagiasophia",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Hagia Sophia's first dome lasted only *21 years*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia dome",
+      "label": "THE ORIGINAL DOME",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "In 557, powerful *earthquakes* shook the city.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Hagia Sophia"
+       }
+      ],
+      "focus": "İstanbul",
+      "zoom": 3,
+      "title": "557",
+      "sub": "major earthquakes"
+     }
+    },
+    {
+     "say": "In 558, part of the dome *came crashing down*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia interior",
+      "label": "THE COLLAPSE · 558",
+      "extra": 2,
+      "ai": "partially collapsed giant Byzantine dome inside Hagia Sophia in 558, rubble and dust on marble floor, shafts of light through the broken dome, workers looking up, documentary reenactment",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*Isidore the Younger* rebuilt it, about 6 meters higher.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "NEW DOME",
+      "value": "562",
+      "unit": "YEAR",
+      "sub": "HIGHER · STRONGER"
+     }
+    },
+    {
+     "say": "At its base, there are *40 windows*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia dome windows",
+      "label": "40 WINDOWS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "When light pours in, the dome seems to *float*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia dome light",
+      "label": "FLOATING DOME",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Centuries later, Ottoman architect *Mimar Sinan* reinforced it.",
+     "show": {
+      "type": "photo",
+      "search": "Mimar Sinan statue",
+      "label": "MIMAR SINAN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Those massive *buttresses* outside carry the weight.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia buttresses",
+      "label": "THE BUTTRESSES",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The building you see today survived *countless* earthquakes.",
+     "show": {
+      "type": "building",
+      "kind": "mosque",
+      "label": "STILL STANDING",
+      "tag": "1,500 YEARS"
+     }
+    },
+    {
+     "say": "In Part 3: *Viking* graffiti inside Hagia Sophia!",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "VIKING",
+       "GRAFFITI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THE DOME",
+     "FELL"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia dome"
+   },
+   "broll": [
+    "Hagia Sophia dome",
+    "Hagia Sophia buttresses",
+    "Hagia Sophia interior",
+    "Hagia Sophia exterior"
+   ],
+   "publish": {
+    "title": "The Day Hagia Sophia's Dome Collapsed 💥 Part 2 #shorts",
+    "description": "After the earthquakes of 557, Hagia Sophia's first dome collapsed in 558 and was rebuilt higher. Centuries later, the Ottoman architect Mimar Sinan reinforced it with buttresses.\n\nSources: UNESCO, Britannica, The Met.\n\nSeries: Secrets of Hagia Sophia — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#hagiasophia",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "A *Viking's* name is carved into Hagia Sophia's marble.",
+     "show": {
+      "type": "photo",
+      "search": "Halvdan runic inscription Hagia Sophia",
+      "label": "RUNIC GRAFFITI",
+      "extra": 2,
+      "ai": "close-up of faint Old Norse runic letters scratched into a worn white marble parapet in the upper gallery of Hagia Sophia, Byzantine mosaics and arches softly blurred in background, warm window light, documentary photograph"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It's scratched in *runes* on a parapet in the upper gallery.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia upper gallery",
+      "label": "UPPER GALLERY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The part we can read is a name: *Halfdan*.",
+     "show": {
+      "type": "tape",
+      "text": "HALFDAN"
+     }
+    },
+    {
+     "say": "Experts date it to around the *9th century*.",
+     "show": {
+      "type": "doc",
+      "org": "DATING",
+      "row": "RUNIC INSCRIPTION",
+      "value": "1,100",
+      "unit": "YEARS OLD",
+      "sub": "9TH CENTURY · ESTIMATED"
+     }
+    },
+    {
+     "say": "So what was a Viking doing in Istanbul?",
+     "show": {
+      "type": "qmark",
+      "word": "WHY HERE?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Norsemen sailed down rivers and the Black Sea all the way to *Constantinople*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Miklagard"
+       }
+      ],
+      "view": "wide",
+      "title": "MIKLAGARD",
+      "sub": "the Vikings' name for Istanbul"
+     }
+    },
+    {
+     "say": "The emperor's most trusted soldiers were the *Varangian Guard*.",
+     "show": {
+      "type": "photo",
+      "search": "Varangian Guard",
+      "label": "VARANGIAN GUARD",
+      "extra": 2,
+      "ai": "Varangian Guard soldiers with large axes and round shields standing in a Byzantine marble hall in Constantinople, 11th century, documentary reenactment, natural light",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Reportedly, a bored guard during a long service *carved* his name.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia gallery marble",
+      "label": "A BORED GUARD?",
+      "extra": 2
+     }
+    },
+    {
+     "say": "A second runic inscription was later *found* in the gallery.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia gallery",
+      "label": "A SECOND INSCRIPTION",
+      "extra": 2
+     }
+    },
+    {
+     "say": "History or vandalism? *Comment* what you think.",
+     "show": {
+      "type": "split",
+      "top": "HISTORY",
+      "bottom": "VANDALISM",
+      "badge": "YOUR CALL"
+     }
+    },
+    {
+     "say": "In Part 4: Hagia Sophia's *wishing column*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "THE WISHING",
+       "COLUMN"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "VIKING",
+     "GRAFFITI"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia runic inscription"
+   },
+   "broll": [
+    "Hagia Sophia upper gallery",
+    "Hagia Sophia runic inscription",
+    "Hagia Sophia interior",
+    "Viking ship"
+   ],
+   "publish": {
+    "title": "Vikings Left Graffiti in Hagia Sophia ⚔️ Part 3 #shorts",
+    "description": "A 9th-century runic inscription carved into a marble parapet in Hagia Sophia's upper gallery reads 'Halfdan'. The story of the Varangian Guard in Constantinople.\n\nSources: UNESCO, Britannica, The Met.\n\nSeries: Secrets of Hagia Sophia — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#hagiasophia",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "In Hagia Sophia, there's a column where people put a thumb in and *make a wish*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia weeping column",
+      "label": "THE WEEPING COLUMN",
+      "extra": 2,
+      "ai": "close-up of an ancient marble column inside Hagia Sophia wrapped in worn bronze plating with a small thumb-sized hole polished smooth by visitors, a visitor's hand with thumb in the hole, Byzantine arches softly blurred behind, warm window light, documentary photograph"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Its bronze cover has a *thumb-sized hole*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia column of Saint Gregory",
+      "label": "THE WISHING HOLE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Legend says the column is always *damp* and can heal.",
+     "show": {
+      "type": "tape",
+      "text": "LEGEND"
+     }
+    },
+    {
+     "say": "Science says the stone simply *soaks up* moisture.",
+     "show": {
+      "type": "split",
+      "top": "MIRACLE",
+      "bottom": "MOISTURE",
+      "badge": "YOUR CALL"
+     }
+    },
+    {
+     "say": "Another secret: two giant *marble urns* inside.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia marble urn",
+      "label": "MARBLE URN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "They were brought from the ancient city of *Pergamon*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İzmir",
+        "label": "Pergamon"
+       },
+       {
+        "at": "İstanbul",
+        "label": "Hagia Sophia"
+       }
+      ],
+      "view": "west",
+      "title": "PERGAMON → ISTANBUL"
+     }
+    },
+    {
+     "say": "They were placed here under Sultan *Murad III* in the 1500s.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "PERGAMON URNS",
+      "value": "2",
+      "unit": "URNS",
+      "sub": "REIGN OF MURAD III"
+     }
+    },
+    {
+     "say": "The huge round *calligraphy panels* are record-breakers too.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia calligraphy",
+      "label": "CALLIGRAPHY PANELS",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Each is about *7.5 meters* wide, among the largest in the Islamic world.",
+     "show": {
+      "type": "doc",
+      "org": "CALLIGRAPHY",
+      "row": "PANEL DIAMETER",
+      "value": "7.5",
+      "unit": "METERS",
+      "sub": "8 GIANT ROUNDELS"
+     }
+    },
+    {
+     "say": "They were written in the 1800s by calligrapher *Kazasker Mustafa İzzet Efendi*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia calligraphy roundel",
+      "label": "KAZASKER MUSTAFA İZZET",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Part 5: how many times Hagia Sophia *changed* its identity.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "1,500 YEARS",
+       "ONE BUILDING"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THE WISHING",
+     "COLUMN"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia weeping column"
+   },
+   "broll": [
+    "Hagia Sophia interior",
+    "Hagia Sophia calligraphy",
+    "Hagia Sophia marble urn",
+    "Hagia Sophia weeping column"
+   ],
+   "publish": {
+    "title": "Hagia Sophia's Wishing Column & Giant Discs 🙏 Part 4 #shorts",
+    "description": "The legend of Hagia Sophia's 'Weeping Column', the marble urns brought from ancient Pergamon, and some of the largest calligraphy panels in the Islamic world.\n\nSources: UNESCO, Britannica, The Met.\n\nSeries: Secrets of Hagia Sophia — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#hagiasophia",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Hagia Sophia changed its identity *four times* in 1,500 years.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia Mosque exterior",
+      "label": "HAGIA SOPHIA · 1,500 YEARS",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "In 537, it opened as Byzantium's most important *church*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia mosaic",
+      "label": "BYZANTINE MOSAICS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In 1453, Sultan Mehmed the Conqueror took the city and made it a *mosque*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "CONQUEST OF ISTANBUL",
+      "value": "1453",
+      "unit": "YEAR",
+      "sub": "HAGIA SOPHIA MOSQUE"
+     }
+    },
+    {
+     "say": "Over the next centuries, four *minarets* were added.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia minaret",
+      "label": "FOUR MINARETS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In 1934, a government decree turned it into a *museum*.",
+     "show": {
+      "type": "sign",
+      "text": "HAGIA SOPHIA MUSEUM",
+      "style": "brown",
+      "tag": "1934"
+     }
+    },
+    {
+     "say": "Hidden Byzantine *mosaics* came back to light from under the plaster.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia Deesis mosaic",
+      "label": "DEESIS MOSAIC",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "In 1985, it joined *UNESCO's* list with Istanbul's historic areas.",
+     "show": {
+      "type": "doc",
+      "org": "UNESCO",
+      "row": "HISTORIC AREAS OF ISTANBUL",
+      "value": "1985",
+      "unit": "YEAR",
+      "sub": "WORLD HERITAGE"
+     }
+    },
+    {
+     "say": "In 2020, it became a *mosque* again and reopened for prayer.",
+     "show": {
+      "type": "sign",
+      "text": "HAGIA SOPHIA GRAND MOSQUE",
+      "style": "green",
+      "tag": "2020"
+     }
+    },
+    {
+     "say": "Today, *millions* of visitors still come every year.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia visitors",
+      "label": "MILLIONS OF VISITORS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Series finale! Have you been to Hagia Sophia? *Comment* below.",
+     "show": {
+      "type": "split",
+      "top": "I HAVE",
+      "bottom": "NOT YET",
+      "badge": "HAGIA SOPHIA"
+     }
+    },
+    {
+     "say": "*Follow* for the next hidden story.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "4 IDENTITIES",
+     "1,500 YEARS"
+    ],
+    "red": 1,
+    "photo_search": "Hagia Sophia"
+   },
+   "broll": [
+    "Hagia Sophia",
+    "Hagia Sophia mosaic",
+    "Hagia Sophia minaret",
+    "Hagia Sophia visitors"
+   ],
+   "publish": {
+    "title": "Hagia Sophia: 4 Identities in 1,500 Years 🕰️ Part 5 #shorts",
+    "description": "Church, mosque, museum and mosque again: Hagia Sophia's 1,500-year story in four dates — 537, 1453, 1934 and 2020. A UNESCO World Heritage Site since 1985 (Historic Areas of Istanbul).\n\nSources: UNESCO, Britannica, The Met.\n\nSeries: Secrets of Hagia Sophia — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#hagiasophia",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}

@@ -54,7 +54,7 @@ dict(title="Hagia Sophia's Wishing Column & Giant Discs 🙏 Part 4 #shorts",des
  thumb={"lines":["THE WISHING","COLUMN"],"red":1,"photo_search":"Hagia Sophia weeping column"},
  broll=["Hagia Sophia interior","Hagia Sophia calligraphy","Hagia Sophia marble urn","Hagia Sophia weeping column"],
  beats=[
- ("In Hagia Sophia, there's a column where people put a thumb in and *make a wish*.",P("Hagia Sophia weeping column","THE WEEPING COLUMN"),"hit"),
+ ("In Hagia Sophia, there's a column where people put a thumb in and *make a wish*.",P("Hagia Sophia weeping column","THE WEEPING COLUMN",ai="close-up of an ancient marble column inside Hagia Sophia wrapped in worn bronze plating with a small thumb-sized hole polished smooth by visitors, a visitor's hand with thumb in the hole, Byzantine arches softly blurred behind, warm window light, documentary photograph"),"hit"),
  ("Its bronze cover has a *thumb-sized hole*.",P("Hagia Sophia column of Saint Gregory","THE WISHING HOLE")),
  ("Legend says the column is always *damp* and can heal.",TAPE("LEGEND")),
  ("Science says the stone simply *soaks up* moisture.",SPLIT("MIRACLE","MOISTURE","YOUR CALL")),

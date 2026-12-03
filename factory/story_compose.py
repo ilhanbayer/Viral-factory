@@ -536,6 +536,43 @@ def _vivid_pick(query, cache, n=5, require_subject=False):
     return url, credit
 
 
+def _rank_titles(query, titles):
+    """Konu-alaka sıralaması: aramadaki nadir konu kelimelerini (3 puan) ve yer adlarını (1 puan) taşıyan
+    Commons dosya adlarını öne alır. Döner: (sıralı_adlar, konu_kelimesi_eksik_mi)."""
+    keys = [w.lower() for w in query.split() if len(w) >= 5 and w.lower() not in GENERIC_WORDS]
+    if not keys or not titles:
+        return titles, False
+    freq = {k: sum(1 for t in titles if k[:6] in t.lower()) for k in keys}
+    common = {k for k in keys if freq[k] > len(titles) / 2}
+    wt = {k: (1 if k in common else 3) for k in keys}
+    sc = {t: sum(wt[k] for k in keys if k[:6] in t.lower()) for t in titles}
+    ranked = sorted(titles, key=lambda t: -sc[t])   # kararlı sıralama: eşitlikte Commons sırası korunur
+    subj = [k for k in keys if k not in common]
+    missing = bool(subj) and not any(k[:6] in t.lower() for t in titles for k in subj)
+    return ranked, missing
+
+
+def _relevant_lookup(sh):
+    """3 Ara: kanca dışındaki 'ai=' yedekli foto sahneleri için alaka süzgeci. Commons sonuçlarının hiçbiri
+    konu kelimesini (ör. 'lion', 'crescent', 'weeping') taşımıyorsa alakasız kare yerine AI temsili görsel.
+    Döner: (url, credit) ya da ('AI', None) ya da (None, None)."""
+    q = sh["search"]
+    try:
+        titles = [t for t in _commons_search(q) if t not in USED_TITLES]
+    except Exception:
+        return None, None
+    ranked, missing = _rank_titles(q, titles)
+    if missing:
+        print(f"  [alaka] '{q}': konu kelimesi hiçbir Commons adayında yok → AI temsili")
+        return "AI", None
+    for tt in ranked[:8]:
+        url, credit = commons_lookup(title=tt)
+        if url:
+            USED_TITLES.add(tt)
+            return url, credit
+    return None, None
+
+
 def fetch_photos(beats, cache):
     """'photo' sahneleri: url, commons (dosya adı) ya da search (arama) ile telifsiz görsel indir.
     Bulunamazsa 'fallback_scene' varsa sahne canlandırmasına, yoksa ikona düşer."""
@@ -554,6 +591,12 @@ def fetch_photos(beats, cache):
             url, credit = _vivid_pick(sh["search"], cache, require_subject=bool(sh.get("ai")))   # 29 Kas: kancada en canlı/renkli aday
             if not url and sh.get("ai") and not sh.get("_ai_tried") and _ai_photo(sh, cache):
                 continue
+        if not url and sh.get("ai") and sh.get("search") and not sh.get("commons") and not sh.get("_ai_tried"):
+            url, credit = _relevant_lookup(sh)
+            if url == "AI":
+                url, credit = None, None
+                if _ai_photo(sh, cache):
+                    continue
         if not url and (sh.get("commons") or sh.get("search")):
             url, credit = commons_lookup(sh.get("commons"), sh.get("search"))
             if not url and sh.get("commons") and sh.get("search"):

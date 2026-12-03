@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 7,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1"
+   "uploads": 10,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2"
   }
  },
  "uploaded": {
@@ -448,7 +448,8 @@
    "video-13-S011e_tarsus_en_part2": "s9gs0OxLRjg",
    "video-13-S011e_tarsus_en_part3": "tooynfQ9xfo",
    "video-13-S011e_tarsus_en_part4": "GTiPxmAQwyE",
-   "video-13-S011e_tarsus_en_part5": "Xp1ybgtucYE"
+   "video-13-S011e_tarsus_en_part5": "Xp1ybgtucYE",
+   "video-14-S012e_troy_en_part1": "XzlSBUvWnp8"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -489,6 +490,11 @@
    "subscribers": 0,
    "views": 1528,
    "videos": 17
+  },
+  "stats_2026-12-03": {
+   "subscribers": 0,
+   "views": 1656,
+   "videos": 17
   }
  },
  "tr_channel": {
@@ -521,10 +527,11 @@
    "video-12-S010_derinkuyu_urgup_part3": "rIQRL1SfEJk",
    "video-12-S010_derinkuyu_urgup_part4": "46gqU5KmDzM",
    "video-12-S010_derinkuyu_urgup_part5": "FZJ1qcrlgt4",
-   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part1": "3NnNsskT0rA"
+   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part1": "3NnNsskT0rA",
+   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part2": "RpGdEKhe5FY"
   },
   "zapier_pending": [
-   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part2..6 (YouTube, sırayla)",
+   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part3..6 (YouTube, sırayla)",
    "yatay-S010_derinkuyu_urgup (uzun)",
    "S012 Truva B1-B5 + yatay",
    "S013 Yerebatan B1-B5 + yatay"
@@ -567,9 +574,8 @@
  },
  "quality_ok_unpublished": {
   "S014_pamukkale (video-26)": "TR 9,0-9,1 / EN 9,0 — onaylı; dağıtım sırası bekliyor",
-  "S016_nemrut (video-27)": "B1 9,0 · B2 9,0 · B3 8,6 · B4 9,0 · B5 9,0 — B3 düzeltildi, yeniden üretimde",
-  "S015_ayasofya (video-28)": "B1 9,0 · B2 9,1 · B3 8,8 · B4 8,9 · B5 9,0 — B3/B4 kanca düzeltmesi, yeniden üretimde (1 Ara)",
-  "S016_nemrut (video-29)": "B3 8,6 (düzeltme render edilmemişti) — 2 Ara yeniden kuyrukta",
-  "S015_ayasofya (video-31)": "B1 9,0 · B2 9,1 · B3 8,8 · B4 9,0 · B5 9,0 — B3 kanca Halvdan+AI, 2 Ara yeniden üretimde"
- }
+  "S016_nemrut (video-32)": "TR B1-B5 9,0 (B3 AI aslan kabartması kancası çalıştı) / EN 9,0 — ONAYLI; dağıtım sırası bekliyor",
+  "S015_ayasofya (video-32)": "B1 9,0 · B2 9,1 · B3 9,0 · B4 8,7 · B5 9,0 — B1-B3 ONAYLI; B4 kanca (terleyen sütun → dış cephe) AI yedeğiyle 3 Ara yeniden üretimde"
+ },
+ "note_zapier_pace": "Aralık: kalan ~35 çağrı / 28 gün. Öncelik TR YouTube (YPP'ye en yakın kanal) günde 1; EN find_channel+yükleme gün aşırı 2'şer."
 }
