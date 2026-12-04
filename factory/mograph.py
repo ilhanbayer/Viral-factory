@@ -25,6 +25,8 @@ from . import story as ST
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TYPES = {"map", "sign", "doc", "podium", "rank", "ratio", "split", "tape", "building", "qmark"}
+# 4 Ara: zemininde en yakın fotoğrafın çift tonlu hareketli dokusu gösterilen kart türleri
+PHOTO_BG = {"split", "qmark", "sign", "tape"}
 
 PAL = dict(navy=(20, 27, 44), char=(30, 28, 30), brown=(52, 38, 30), ochre=(196, 148, 72), red=(168, 46, 38),
            teal=(38, 160, 150), cream=(238, 228, 204), yellow=(244, 178, 44), blue=(28, 78, 178), white=(246, 244, 238),
@@ -516,7 +518,7 @@ def draw_split(img, show, t, dur, W, H, u):
     a = ST.eo(t / 0.35)
     tilt = H * 0.06
     mid = H * 0.45
-    d.polygon([(-50, mid + tilt), (W + 50, mid - tilt), (W + 50, H + 50), (-50, H + 50)], fill=PAL["red"] + (255,))
+    d.polygon([(-50, mid + tilt), (W + 50, mid - tilt), (W + 50, H + 50), (-50, H + 50)], fill=PAL["red"] + (200,))
     for txt, y, col in ((show.get("top", ""), H * 0.26, PAL["white"]), (show.get("bottom", ""), H * 0.60, PAL["white"])):
         f = _fit(d, ST.up(txt), 110 * u, W * 0.9, 900)
         d.text((W / 2 + (1 - a) * (W if y < mid else -W), y), ST.up(txt), font=f, fill=col + (255,), anchor="mm")

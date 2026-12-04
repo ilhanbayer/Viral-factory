@@ -1,0 +1,762 @@
+{
+ "id": "S019e_turkish_coffee_en",
+ "format": "story",
+ "title": "Series: Secrets of Turkish Coffee (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Turkish coffee",
+  "Istanbul",
+  "coffee beans"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "One of the world's favorite drinks arrived in Istanbul with *two merchants*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cup foam",
+      "label": "TURKISH COFFEE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Coffee's true homeland is Ethiopia and *Yemen*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         44.2,
+         15.35
+        ],
+        "label": "Yemen"
+       },
+       {
+        "at": "İstanbul",
+        "label": "Istanbul"
+       }
+      ],
+      "view": "wide",
+      "title": "YEMEN → ISTANBUL"
+     }
+    },
+    {
+     "say": "Reportedly, a governor of Yemen, *Özdemir Pasha*, brought it to the Ottoman court.",
+     "show": {
+      "type": "photo",
+      "search": "Coffea arabica plant berries",
+      "label": "THE COFFEE PLANT",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Around *1555*, Hakam from Aleppo and Shams from Damascus arrived.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "FIRST COFFEEHOUSE",
+      "value": "1555",
+      "unit": "YEAR",
+      "sub": "PEÇEVİ'S HISTORY"
+     }
+    },
+    {
+     "say": "In Tahtakale they opened the city's *first coffeehouse*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman coffeehouse painting",
+      "label": "FIRST COFFEEHOUSE",
+      "extra": 2,
+      "ai": "16th century Ottoman coffeehouse in Istanbul, men in kaftans and turbans sitting on low cushioned benches drinking coffee from small cups, copper pots on a hearth, warm lamp light, documentary reenactment",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The neighborhood is still Istanbul's *coffee district*.",
+     "show": {
+      "type": "photo",
+      "search": "Tahtakale Istanbul street",
+      "label": "TAHTAKALE · EMİNÖNÜ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The coffee is foamed slowly in a small pot called a *cezve*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cezve",
+      "label": "THE CEZVE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "It's never filtered: the *grounds* settle in the cup.",
+     "show": {
+      "type": "split",
+      "top": "UNFILTERED",
+      "bottom": "GROUNDS",
+      "badge": "THE DIFFERENCE"
+     }
+    },
+    {
+     "say": "In *2013* this tradition joined UNESCO's heritage list.",
+     "show": {
+      "type": "sign",
+      "text": "TURKISH COFFEE",
+      "style": "brown",
+      "tag": "UNESCO · 2013"
+     }
+    },
+    {
+     "say": "The date was *December 5th*, now World Turkish Coffee Day.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "WORLD TURKISH COFFEE DAY",
+      "value": "5",
+      "unit": "DECEMBER",
+      "sub": "UNESCO · 2013"
+     }
+    },
+    {
+     "say": "In Part 2: when drinking coffee was *banned*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "THE COFFEE",
+       "BAN"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "FIRST CAFÉ",
+     "1555"
+    ],
+    "red": 1,
+    "photo_search": "Turkish coffee cup"
+   },
+   "broll": [
+    "Turkish coffee",
+    "Turkish coffee cup",
+    "coffee beans roasted",
+    "Tahtakale Istanbul"
+   ],
+   "publish": {
+    "title": "How Coffee Reached Istanbul ☕ Part 1 #shorts",
+    "description": "According to the Ottoman historian Peçevi, Istanbul's first coffeehouse opened around 1554-55 in Tahtakale, run by Hakam from Aleppo and Shams from Damascus. Turkish coffee culture and tradition was added to UNESCO's Intangible Cultural Heritage list on 5 December 2013.\n\nSources: UNESCO, Türkiye Ministry of Culture and Tourism, Britannica, Peçevi's History.\n\nSeries: Secrets of Turkish Coffee — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishcoffee",
+     "#coffee",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "There was a time when drinking coffee in Istanbul was *forbidden*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman coffee house engraving",
+      "label": "THE COFFEEHOUSE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Coffeehouses quickly became the city's *social hubs*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman coffeehouse painting men",
+      "label": "GATHERING PLACE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "People who couldn't read came here to *hear the news*.",
+     "show": {
+      "type": "photo",
+      "search": "meddah storyteller Ottoman",
+      "label": "THE STORYTELLER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "They were nicknamed *schools of wisdom*.",
+     "show": {
+      "type": "tape",
+      "text": "SCHOOLS OF WISDOM"
+     }
+    },
+    {
+     "say": "But to the palace, they were nests of *gossip and rebellion*.",
+     "show": {
+      "type": "split",
+      "top": "CHAT",
+      "bottom": "REVOLT?",
+      "badge": "THE PALACE'S VIEW"
+     }
+    },
+    {
+     "say": "In *1633*, Sultan Murad the Fourth shut them down.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "COFFEEHOUSE BAN",
+      "value": "1633",
+      "unit": "YEAR",
+      "sub": "SULTAN MURAD IV"
+     }
+    },
+    {
+     "say": "Murad was known as one of the *harshest* sultans.",
+     "show": {
+      "type": "photo",
+      "search": "Murad IV portrait",
+      "label": "SULTAN MURAD IV",
+      "extra": 2
+     }
+    },
+    {
+     "say": "According to legend, he walked the streets at night *in disguise*.",
+     "show": {
+      "type": "photo",
+      "search": "Istanbul night disguise sultan",
+      "label": "NIGHT PATROL",
+      "extra": 2,
+      "ai": "Ottoman sultan disguised in a plain dark cloak walking through a narrow lantern-lit Istanbul street at night in the 1630s, shuttered coffeehouse in background, documentary reenactment, moody light",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The punishment was said to be *severe*.",
+     "show": {
+      "type": "qmark",
+      "word": "THE PENALTY?"
+     }
+    },
+    {
+     "say": "But the ban didn't last: the coffeehouses *reopened*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee pot copper",
+      "label": "COFFEE RETURNS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Part 3: the English word you use daily that comes from *Turkish*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "A HIDDEN",
+       "WORD"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "COFFEE",
+     "BANNED!"
+    ],
+    "red": 1,
+    "photo_search": "Murad IV portrait"
+   },
+   "broll": [
+    "Ottoman coffeehouse",
+    "Murad IV",
+    "Istanbul old engraving",
+    "Turkish coffee pot"
+   ],
+   "publish": {
+    "title": "The Sultan Who Banned Coffee ⛔ Part 2 #shorts",
+    "description": "Sultan Murad IV closed Istanbul's coffeehouses in 1633; according to legend he patrolled the streets at night in disguise to enforce the ban. Coffeehouses were called 'schools of wisdom' as centers of news, poetry and conversation.\n\nSources: UNESCO, Türkiye Ministry of Culture and Tourism, Britannica, Peçevi's History.\n\nSeries: Secrets of Turkish Coffee — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishcoffee",
+     "#coffee",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "You say a *Turkish word* every single morning.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cup foam",
+      "label": "TURKISH COFFEE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Coffee comes from the Turkish *kahve*.",
+     "show": {
+      "type": "split",
+      "top": "KAHVE",
+      "bottom": "COFFEE",
+      "badge": "SAME WORD"
+     }
+    },
+    {
+     "say": "Which comes from the Arabic *qahwa*.",
+     "show": {
+      "type": "doc",
+      "org": "DICTIONARY",
+      "row": "COFFEE",
+      "value": "QAHWA",
+      "unit": "→",
+      "sub": "ARABIC → TURKISH → ITALIAN"
+     }
+    },
+    {
+     "say": "It traveled into *Italian* and Dutch.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Kahve"
+       },
+       {
+        "at": [
+         12.33,
+         45.44
+        ],
+        "label": "Caffè"
+       },
+       {
+        "at": [
+         4.9,
+         52.37
+        ],
+        "label": "Koffie"
+       }
+      ],
+      "view": "wide",
+      "title": "A WORD'S JOURNEY"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "And from there into *English*.",
+     "show": {
+      "type": "photo",
+      "search": "coffee cup Europe old cafe",
+      "label": "EUROPE'S COFFEE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Turkish, breakfast is *kahvaltı*: literally 'before coffee'.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish breakfast table",
+      "label": "TURKISH BREAKFAST",
+      "extra": 2
+     }
+    },
+    {
+     "say": "A light meal so you don't drink coffee on an *empty stomach*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish breakfast cheese olives",
+      "label": "BEFORE COFFEE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Even the color brown is *kahverengi*: coffee-colored.",
+     "show": {
+      "type": "photo",
+      "search": "roasted coffee beans",
+      "label": "COFFEE + COLOR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "A proverb says one cup of coffee earns *forty years* of friendship.",
+     "show": {
+      "type": "tape",
+      "text": "40 YEARS"
+     }
+    },
+    {
+     "say": "It's always served with a glass of *water*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee with water and Turkish delight",
+      "label": "WATER & TURKISH DELIGHT",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Part 4: why some grooms get *salty* coffee.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "SALTY",
+       "COFFEE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "COFFEE =",
+     "KAHVE"
+    ],
+    "red": 1,
+    "photo_search": "Turkish breakfast"
+   },
+   "broll": [
+    "Turkish breakfast",
+    "Turkish coffee",
+    "roasted coffee beans",
+    "Turkish delight"
+   ],
+   "publish": {
+    "title": "The Word 'Coffee' Is Turkish ☕ Part 3 #shorts",
+    "description": "The English word 'coffee' entered via Dutch 'koffie' and Italian 'caffè' from Turkish 'kahve', which comes from Arabic 'qahwa'. In Turkish, 'breakfast' (kahvaltı) literally means 'before coffee', and the color brown is 'kahverengi', coffee-colored.\n\nSources: UNESCO, Türkiye Ministry of Culture and Tourism, Britannica, Peçevi's History.\n\nSeries: Secrets of Turkish Coffee — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishcoffee",
+     "#coffee",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "In Türkiye, some grooms are served *salty* coffee.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee serving tray",
+      "label": "PROPOSAL COFFEE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "At a marriage proposal visit, the bride-to-be *makes the coffee*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee making cezve stove",
+      "label": "BREWING IN A CEZVE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sometimes she jokingly adds *salt* to the groom's cup.",
+     "show": {
+      "type": "photo",
+      "search": "salt spoon Turkish coffee",
+      "label": "THE SALTY CUP",
+      "extra": 2,
+      "ai": "a small Turkish coffee cup on a silver tray with a tiny spoon of salt being added by a smiling young woman in a cozy Turkish living room, warm light, documentary photograph, everyone fully clothed",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "If he drinks it *without a grimace*, he passes the test.",
+     "show": {
+      "type": "split",
+      "top": "PATIENCE",
+      "bottom": "LOVE",
+      "badge": "THE TEST"
+     }
+    },
+    {
+     "say": "It's a playful *tradition*, not done everywhere.",
+     "show": {
+      "type": "tape",
+      "text": "TRADITION"
+     }
+    },
+    {
+     "say": "The most loved part of the coffee is the *foam*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee foam close",
+      "label": "THE FOAM",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Serving coffee without foam was considered *embarrassing*.",
+     "show": {
+      "type": "qmark",
+      "word": "NO FOAM?"
+     }
+    },
+    {
+     "say": "When finished, the cup is turned *upside down*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cup upside down saucer",
+      "label": "CUP TURNED OVER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Reading the shapes in the grounds is called *coffee fortune telling*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee fortune telling cup grounds",
+      "label": "READING THE GROUNDS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "UNESCO calls Turkish coffee a symbol of *hospitality and friendship*.",
+     "show": {
+      "type": "sign",
+      "text": "TURKISH COFFEE",
+      "style": "brown",
+      "tag": "HOSPITALITY · FRIENDSHIP"
+     }
+    },
+    {
+     "say": "In Part 5: did the Ottoman army bring coffee to *Vienna*?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "THE SACKS",
+       "OF VIENNA"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "SALTY",
+     "COFFEE"
+    ],
+    "red": 1,
+    "photo_search": "Turkish coffee serving tray"
+   },
+   "broll": [
+    "Turkish coffee serving",
+    "Turkish coffee cup",
+    "Turkish coffee fortune",
+    "Turkish delight"
+   ],
+   "publish": {
+    "title": "Why Grooms Get Salty Coffee 🧂 Part 4 #shorts",
+    "description": "In a traditional Turkish marriage proposal visit, the bride-to-be makes the coffee; in some places she jokingly adds salt to the groom's cup, and he is expected to drink it without a grimace. Reading the coffee grounds (kahve falı) is also part of the culture; UNESCO describes Turkish coffee as a symbol of hospitality and friendship.\n\nSources: UNESCO, Türkiye Ministry of Culture and Tourism, Britannica, Peçevi's History.\n\nSeries: Secrets of Turkish Coffee — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishcoffee",
+     "#coffee",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Vienna's famous café culture may have begun in an *Ottoman army camp*.",
+     "show": {
+      "type": "photo",
+      "search": "Vienna coffee house interior",
+      "label": "VIENNESE CAFÉ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "In *1683*, the Ottoman army retreated from Vienna.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "SIEGE OF VIENNA",
+      "value": "1683",
+      "unit": "YEAR",
+      "sub": "SECOND SIEGE"
+     }
+    },
+    {
+     "say": "Reportedly, they left behind *sacks of coffee*.",
+     "show": {
+      "type": "photo",
+      "search": "coffee sacks",
+      "label": "SACKS OF COFFEE",
+      "extra": 2,
+      "ai": "old burlap sacks of green coffee beans left in an abandoned 17th century Ottoman army camp with tents near Vienna, morning mist, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Legend says *Kolschitzky* used them to open a coffeehouse.",
+     "show": {
+      "type": "photo",
+      "search": "Kolschitzky monument Vienna",
+      "label": "KOLSCHITZKY STATUE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Historians call the story *disputed*.",
+     "show": {
+      "type": "tape",
+      "text": "LEGEND"
+     }
+    },
+    {
+     "say": "Back in Istanbul, coffee entered a new era in *1871*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "PACKAGED COFFEE",
+      "value": "1871",
+      "unit": "YEAR",
+      "sub": "TAHTAKALE"
+     }
+    },
+    {
+     "say": "*Mehmet Efendi* started roasting, grinding and selling it ready to brew.",
+     "show": {
+      "type": "photo",
+      "search": "Kurukahveci Mehmet Efendi Tahtakale",
+      "label": "KURUKAHVECİ MEHMET EFENDİ",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Lines still form at his shop *every day*.",
+     "show": {
+      "type": "photo",
+      "search": "Kurukahveci Mehmet Efendi queue Eminonu",
+      "label": "TAHTAKALE TODAY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "A tiny cup, but a drink worth *forty years* of friendship.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cup copper tray",
+      "label": "TURKISH COFFEE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "That's the series! How do you take yours: *plain or sweet*? Comment below.",
+     "show": {
+      "type": "split",
+      "top": "PLAIN",
+      "bottom": "SWEET",
+      "badge": "YOUR PICK?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "VIENNA'S",
+     "COFFEE"
+    ],
+    "red": 1,
+    "photo_search": "Kolschitzky monument Vienna"
+   },
+   "broll": [
+    "Vienna coffee house",
+    "Battle of Vienna 1683",
+    "Turkish coffee",
+    "Kurukahveci Mehmet Efendi"
+   ],
+   "publish": {
+    "title": "Did Vienna Get Coffee From the Ottomans? 🏰 Part 5 #shorts",
+    "description": "After the Ottoman siege of Vienna in 1683, legend says sacks of coffee left in the abandoned camp let Kolschitzky open one of Vienna's first coffeehouses; historians consider the story disputed. In Istanbul, Kurukahveci Mehmet Efendi began selling roasted, ground coffee in 1871.\n\nSources: UNESCO, Türkiye Ministry of Culture and Tourism, Britannica, Peçevi's History.\n\nSeries: Secrets of Turkish Coffee — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishcoffee",
+     "#coffee",
+     "#istanbul",
+     "#ottoman",
+     "#history",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}

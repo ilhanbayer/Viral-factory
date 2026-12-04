@@ -201,8 +201,17 @@ def render_chunk(args):
             t = k / FPS
             gt = s["start"] + t
             is_mg = show.get("type") in MG.TYPES
-            if is_mg:   # hareketli infografik: düz renkli dokulu zemin, b-roll yok
+            if is_mg:   # hareketli infografik: düz renkli dokulu zemin
                 fr = MG.background(MG.bg_kind(show), W, H).copy()
+                # 4 Ara: düz renk kartlar (bölünmüş ekran, soru işareti, tabela, şerit) arka arkaya gelince
+                # ekran 5+ sn fotoğrafsız kalıyordu. Zemine en yakın gerçek fotoğrafın hareketli, çift tonlu
+                # (kartın kendi rengiyle boyanmış) dokusu eklenir: renk kimliği korunur, gerçek görüntü görünür.
+                if show.get("type") in MG.PHOTO_BG and s.get("bd"):
+                    pbd = BR.load_full(s["bd"], W, H)
+                    if pbd is not None:
+                        pf = BR.shot_frame(pbd, W, H, t, D, s["i"] * 7 + 3)
+                        lum = cv2.cvtColor(pf, cv2.COLOR_RGB2GRAY).astype(np.float32)[..., None] / 255
+                        fr = np.clip(fr.astype(np.float32) * (0.42 + 0.95 * lum), 0, 255).astype(np.uint8)
             else:
                 fr = atm.apply(bg, gt, ST.C["glow"])
             cs = None if is_mg else BR.current_shot(s, t)

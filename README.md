@@ -4,9 +4,9 @@
 
 **293 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** Dizi: Topkapı Sarayı'nın Sırları → Series: Secrets of Topkapı Palace (EN)
+**Sıradaki konular:** Dizi: Topkapı Sarayı'nın Sırları → Series: Secrets of Topkapı Palace (EN) → Dizi: Türk Kahvesinin Sırları → Series: Secrets of Turkish Coffee (EN)
 
-Zapier yükleme çağrısı (toplam): 55 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 56 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|
