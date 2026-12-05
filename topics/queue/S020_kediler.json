@@ -1,0 +1,759 @@
+{
+ "id": "S020_kediler",
+ "format": "story",
+ "title": "Dizi: Türkiye'nin Ünlü Kedileri",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Istanbul street cat",
+  "Van cat",
+  "Turkish Angora"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Dünyada kedileriyle ünlü tek bir şehir varsa, o *İstanbul*.",
+     "show": {
+      "type": "photo",
+      "search": "Istanbul street cat",
+      "label": "İSTANBUL · SOKAK KEDİSİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Kedi burada sahipsiz değil, *mahallenin kedisi*.",
+     "show": {
+      "type": "photo",
+      "search": "cat Istanbul street sleeping",
+      "label": "MAHALLENİN KEDİSİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Esnaf mama koyar, komşular *kap* bırakır.",
+     "show": {
+      "type": "photo",
+      "search": "cat food bowl Istanbul street",
+      "label": "MAMA KABI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Kapı önlerinde küçük *kedi evleri* bile var.",
+     "show": {
+      "type": "photo",
+      "search": "cat house Istanbul street",
+      "label": "KEDİ EVİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*2016'da* bu kediler için bir belgesel çekildi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "BELGESEL: KEDİ",
+      "value": "2016",
+      "unit": "YILI",
+      "sub": "YÖNETMEN: CEYDA TORUN"
+     }
+    },
+    {
+     "say": "Ekip *35 kedi* seçti, 19'unu çekti.",
+     "show": {
+      "type": "doc",
+      "org": "ENVANTER",
+      "row": "SEÇİLEN KEDİ",
+      "value": "35",
+      "unit": "KEDİ",
+      "sub": "19 ÇEKİLDİ"
+     }
+    },
+    {
+     "say": "Filmde yalnızca *7 kedi* kaldı: Sarı, Duman, Bengü...",
+     "show": {
+      "type": "split",
+      "top": "35 ADAY",
+      "bottom": "7 YILDIZ",
+      "badge": "FİNAL"
+     }
+    },
+    {
+     "say": "Film *2017'de* Amerika'da sinemalara çıktı.",
+     "show": {
+      "type": "sign",
+      "text": "KEDİ",
+      "style": "blue",
+      "tag": "ABD SİNEMALARI · 2017"
+     }
+    },
+    {
+     "say": "Bir kedi belgeseli *5 milyon doları* aştı.",
+     "show": {
+      "type": "doc",
+      "org": "HASILAT",
+      "row": "KEDİ (2016)",
+      "value": "5",
+      "unit": "MİLYON $",
+      "sub": "DÜNYA GENELİ"
+     }
+    },
+    {
+     "say": "Galata'dan Kadıköy'e kediler şehrin *turistik yüzü* oldu.",
+     "show": {
+      "type": "photo",
+      "search": "cat Galata Tower",
+      "label": "GALATA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 2'de: bir *ABD başkanının* sevdiği Ayasofya kedisi.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "AYASOFYA'NIN",
+       "KEDİSİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KEDİLER",
+     "ŞEHRİ"
+    ],
+    "red": 1,
+    "photo_search": "Istanbul street cat"
+   },
+   "broll": [
+    "Istanbul street cat",
+    "cat Istanbul",
+    "cats Kadikoy",
+    "cat Galata"
+   ],
+   "publish": {
+    "title": "İstanbul'un Kedileri Film Yıldızı Oldu 🐈 Bölüm 1 #shorts",
+    "description": "Ceyda Torun'un 2016 yapımı 'Kedi' belgeseli İstanbul sokaklarındaki 7 kediyi anlattı; ekip 35 kediyi inceledi, 19'unu çekti. Film 2017'de ABD sinemalarında gösterildi ve dünya genelinde 5 milyon doları aşan hasılat yaptı.\n\nKaynak: Kültür ve Turizm Bakanlığı (Van Kedisi), Wikipedia (Kedi belgeseli, Gli, Tombili), Daily Sabah, Hürriyet Daily News.\n\nDizi: Türkiye'nin Ünlü Kedileri — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kedi",
+     "#istanbul",
+     "#vankedisi",
+     "#ankarakedisi",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "1.500 yıllık Ayasofya'nın en ünlü sakini bir *kediydi*.",
+     "show": {
+      "type": "photo",
+      "search": "Gli cat Hagia Sophia",
+      "label": "GLİ · AYASOFYA",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Adı *Gli*; yaklaşık 2004'te Ayasofya'da doğdu.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "DOĞUM YERİ: AYASOFYA",
+      "value": "2004",
+      "unit": "YILI",
+      "sub": "YAKLAŞIK"
+     }
+    },
+    {
+     "say": "Bütün hayatını bu *kubbenin* altında geçirdi.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia interior dome",
+      "label": "AYASOFYA KUBBESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Ziyaretçiler onu görmek için *sıraya* girerdi.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia visitors interior",
+      "label": "ZİYARETÇİLER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*2009'da* ABD Başkanı Obama Ayasofya'yı gezdi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "RESMİ ZİYARET",
+      "value": "2009",
+      "unit": "YILI",
+      "sub": "ABD BAŞKANI"
+     }
+    },
+    {
+     "say": "Ve gezinin en çok konuşulan anı: *Gli'yi sevmesi*.",
+     "show": {
+      "type": "split",
+      "top": "BAŞKAN",
+      "bottom": "KEDİ",
+      "badge": "O AN"
+     }
+    },
+    {
+     "say": "Gli bir anda *internet yıldızı* oldu.",
+     "show": {
+      "type": "photo",
+      "search": "Gli cat",
+      "label": "İNTERNET YILDIZI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sosyal medyada *binlerce* takipçisi vardı.",
+     "show": {
+      "type": "photo",
+      "search": "cat Hagia Sophia",
+      "label": "SOSYAL MEDYA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*7 Kasım 2020'de* 16 yaşında öldü.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "GLİ",
+      "value": "16",
+      "unit": "YAŞINDA",
+      "sub": "7 KASIM 2020"
+     }
+    },
+    {
+     "say": "Ve Ayasofya'nın *bahçesine* gömüldü.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia garden",
+      "label": "AYASOFYA BAHÇESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 3'te: *heykeli* dikilen İstanbul kedisi.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "HEYKELİ",
+       "OLAN KEDİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "AYASOFYA'NIN",
+     "KEDİSİ"
+    ],
+    "red": 1,
+    "photo_search": "Gli cat Hagia Sophia"
+   },
+   "broll": [
+    "Hagia Sophia interior",
+    "Gli cat",
+    "Hagia Sophia",
+    "cat Hagia Sophia"
+   ],
+   "publish": {
+    "title": "Ayasofya'nın Ünlü Kedisi Gli 🕌 Bölüm 2 #shorts",
+    "description": "Gli yaklaşık 2004'te Ayasofya'da doğdu ve tüm hayatını orada geçirdi. 2009'da ABD Başkanı Barack Obama ziyaretinde onu sevdi. Gli 7 Kasım 2020'de 16 yaşında öldü ve Ayasofya'nın bahçesine gömüldü.\n\nKaynak: Kültür ve Turizm Bakanlığı (Van Kedisi), Wikipedia (Kedi belgeseli, Gli, Tombili), Daily Sabah, Hürriyet Daily News.\n\nDizi: Türkiye'nin Ünlü Kedileri — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kedi",
+     "#istanbul",
+     "#vankedisi",
+     "#ankarakedisi",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "İstanbul'da bir kediye *heykel* dikildi.",
+     "show": {
+      "type": "photo",
+      "search": "Tombili statue Kadikoy",
+      "label": "TOMBİLİ HEYKELİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Adı *Tombili*; Kadıköy'ün Ziverbey semtinde yaşardı.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Kadıköy"
+       }
+      ],
+      "focus": "İstanbul",
+      "zoom": 2.6
+     }
+    },
+    {
+     "say": "Kaldırıma yaslanıp *insan gibi* oturduğu fotoğrafla ünlendi.",
+     "show": {
+      "type": "photo",
+      "search": "Tombili cat",
+      "label": "TOMBİLİ",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Bu poz dünyada *internet şakası* oldu.",
+     "show": {
+      "type": "photo",
+      "search": "cat sitting relaxed street",
+      "label": "ÜNLÜ POZ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*Ağustos 2016'da* Tombili hayatını kaybetti.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "TOMBİLİ",
+      "value": "2016",
+      "unit": "AĞUSTOS",
+      "sub": "KADIKÖY"
+     }
+    },
+    {
+     "say": "Mahalleli heykel için *17.000 imza* topladı.",
+     "show": {
+      "type": "doc",
+      "org": "DİLEKÇE",
+      "row": "İMZA SAYISI",
+      "value": "17.000",
+      "unit": "İMZA",
+      "sub": "KADIKÖY"
+     }
+    },
+    {
+     "say": "Heykeltıraş *Seval Şahin* ünlü pozu bronza döktü.",
+     "show": {
+      "type": "photo",
+      "search": "Tombili statue",
+      "label": "SEVAL ŞAHİN'İN ESERİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Açılış *4 Ekim*: Dünya Hayvanlar Günü.",
+     "show": {
+      "type": "sign",
+      "text": "TOMBİLİ",
+      "style": "blue",
+      "tag": "4 EKİM 2016"
+     }
+    },
+    {
+     "say": "Bir ay sonra heykel *çalındı*!",
+     "show": {
+      "type": "tape",
+      "text": "ÇALINDI"
+     }
+    },
+    {
+     "say": "Ama sadece *iki gün* sonra yerine geri getirildi.",
+     "show": {
+      "type": "split",
+      "top": "8 KASIM",
+      "bottom": "10 KASIM",
+      "badge": "GERİ DÖNDÜ"
+     }
+    },
+    {
+     "say": "Bölüm 4'te: *yüzmeyi* seven Türk kedisi.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "YÜZEN",
+       "KEDİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "HEYKELİ",
+     "DİKİLDİ"
+    ],
+    "red": 1,
+    "photo_search": "Tombili statue Kadikoy"
+   },
+   "broll": [
+    "Tombili statue",
+    "Kadikoy",
+    "Kadikoy street",
+    "cat sitting street"
+   ],
+   "publish": {
+    "title": "Heykeli Dikilen Kedi: Tombili 🗿 Bölüm 3 #shorts",
+    "description": "Kadıköy'ün kedisi Tombili, kaldırıma yaslanıp oturduğu fotoğrafla dünyaca ünlü oldu. Ağustos 2016'da ölünce 17.000 imzalı bir dilekçe toplandı; heykeltıraş Seval Şahin'in yaptığı heykel 4 Ekim 2016'da Dünya Hayvanlar Günü'nde açıldı. Heykel Kasım 2016'da çalındı, iki gün sonra geri getirildi.\n\nKaynak: Kültür ve Turizm Bakanlığı (Van Kedisi), Wikipedia (Kedi belgeseli, Gli, Tombili), Daily Sabah, Hürriyet Daily News.\n\nDizi: Türkiye'nin Ünlü Kedileri — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kedi",
+     "#istanbul",
+     "#vankedisi",
+     "#ankarakedisi",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Kediler sudan kaçar, ama bu kedi *yüzmeye* bayılır.",
+     "show": {
+      "type": "photo",
+      "search": "Van cat odd eyes",
+      "label": "VAN KEDİSİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Bu, Türkiye'nin doğusundaki *Van kedisi*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Van",
+        "label": "Van"
+       }
+      ],
+      "focus": "Van",
+      "zoom": 2.4
+     }
+    },
+    {
+     "say": "Bembeyaz tüyleri ve *iki farklı renk* gözüyle tanınır.",
+     "show": {
+      "type": "photo",
+      "search": "Van cat heterochromia",
+      "label": "İKİ RENKLİ GÖZ",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Gözler üç tip: iki mavi, iki kehribar ya da *biri mavi biri kehribar*.",
+     "show": {
+      "type": "split",
+      "top": "MAVİ",
+      "bottom": "KEHRİBAR",
+      "badge": "TEK KEDİDE"
+     }
+    },
+    {
+     "say": "Bakanlığa göre suyla oynayan *tek kedi türü*.",
+     "show": {
+      "type": "rank",
+      "pos": 1,
+      "name": "VAN KEDİSİ",
+      "title": "SUYU SEVEN KEDİ"
+     }
+    },
+    {
+     "say": "Anlatılana göre *Van Gölü* kıyısında yüzerek avlanırdı.",
+     "show": {
+      "type": "photo",
+      "search": "Lake Van shore",
+      "label": "VAN GÖLÜ",
+      "extra": 2,
+      "ai": "a white long-haired Turkish Van cat swimming in shallow clear water at the rocky shore of Lake Van, mountains in background, morning light, wildlife documentary photograph",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Ama saf Van kedilerinin sayısı *azaldı*.",
+     "show": {
+      "type": "qmark",
+      "word": "AZALIYOR"
+     }
+    },
+    {
+     "say": "Van'daki üniversitede bir *Van Kedisi Evi* kuruldu.",
+     "show": {
+      "type": "photo",
+      "search": "Van cat house university",
+      "label": "VAN KEDİSİ EVİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Burada kedilere *havuz* bile yapıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Van cat swimming",
+      "label": "KEDİ HAVUZU",
+      "extra": 2,
+      "ai": "a white Turkish Van cat with one blue and one amber eye paddling happily in a small blue swimming pool at a cat sanctuary, splashes, bright daylight, documentary photograph",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Van'ın simgesi o kadar güçlü ki şehirde *kedi heykeli* var.",
+     "show": {
+      "type": "photo",
+      "search": "Van cat statue",
+      "label": "VAN · KEDİ HEYKELİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 5'te: Avrupa saraylarını fetheden *Ankara kedisi*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "ANKARA",
+       "KEDİSİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Son bölüm için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "YÜZEN",
+     "KEDİ"
+    ],
+    "red": 1,
+    "photo_search": "Van cat odd eyes"
+   },
+   "broll": [
+    "Van cat",
+    "Turkish Van cat",
+    "Lake Van",
+    "Van cat white"
+   ],
+   "publish": {
+    "title": "Yüzmeyi Seven Kedi: Van Kedisi 🏊 Bölüm 4 #shorts",
+    "description": "Kültür ve Turizm Bakanlığı'na göre Van kedisi suyla oynamayı ve yüzmeyi seven bir türdür. Gözleri üç tiptir: iki mavi, iki kehribar ya da biri mavi biri kehribar. Van Yüzüncü Yıl Üniversitesi'ndeki Van Kedisi Evi türü korumak için üretim yapıyor; kediler için havuz bile yapıldı.\n\nKaynak: Kültür ve Turizm Bakanlığı (Van Kedisi), Wikipedia (Kedi belgeseli, Gli, Tombili), Daily Sabah, Hürriyet Daily News.\n\nDizi: Türkiye'nin Ünlü Kedileri — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kedi",
+     "#istanbul",
+     "#vankedisi",
+     "#ankarakedisi",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Avrupa saraylarının *gözdesi* bir Türk kedisiydi.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish Angora cat",
+      "label": "ANKARA KEDİSİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Adı da memleketinden: *Ankara kedisi*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Ankara",
+        "label": "Ankara"
+       }
+      ],
+      "focus": "Ankara",
+      "zoom": 2.4
+     }
+    },
+    {
+     "say": "Uzun, *ipek gibi* tüyleri var; çoğu bembeyaz.",
+     "show": {
+      "type": "photo",
+      "search": "Angora cat white long hair",
+      "label": "İPEKSİ TÜY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Anlatılana göre *1600'lerde* gezginler onu Avrupa'ya götürdü.",
+     "show": {
+      "type": "photo",
+      "search": "17th century traveler white cat",
+      "label": "AVRUPA'YA YOLCULUK",
+      "extra": 2,
+      "ai": "a 17th century European traveler in a feathered hat and cloak holding a white long-haired Angora cat aboard a wooden sailing ship, warm sunset, documentary reenactment",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Fransa'da ve İtalya'da *soyluların* evlerine girdi.",
+     "show": {
+      "type": "photo",
+      "search": "aristocrat white cat painting",
+      "label": "SOYLU EVLERİ",
+      "extra": 2,
+      "ai": "an elegant 18th century French salon with a white long-haired Angora cat resting on a silk cushion beside a harpsichord, candle light, oil painting style documentary still",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Uzun süre *uzun tüylü kedinin* ta kendisi sayıldı.",
+     "show": {
+      "type": "rank",
+      "pos": 1,
+      "name": "ANKARA KEDİSİ",
+      "title": "AVRUPA'NIN GÖZDESİ"
+     }
+    },
+    {
+     "say": "Ama saf soy *azalınca* koruma başladı.",
+     "show": {
+      "type": "qmark",
+      "word": "SAF SOY?"
+     }
+    },
+    {
+     "say": "*Ankara Hayvanat Bahçesi* bu kedileri koruyarak üretiyor.",
+     "show": {
+      "type": "photo",
+      "search": "Ankara Zoo",
+      "label": "ANKARA HAYVANAT BAHÇESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Yani İstanbul'un sokak kedisi, Van'ın yüzücüsü, Ankara'nın *prensesi*.",
+     "show": {
+      "type": "split",
+      "top": "VAN",
+      "bottom": "ANKARA",
+      "badge": "HANGİSİ?"
+     }
+    },
+    {
+     "say": "Bu topraklar gerçekten bir *kedi memleketi*.",
+     "show": {
+      "type": "photo",
+      "search": "Istanbul cat sleeping",
+      "label": "KEDİ MEMLEKETİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dizinin sonu! Sen hangisini seversin: *Van mı, Ankara mı*? Yorumlara yaz.",
+     "show": {
+      "type": "split",
+      "top": "VAN KEDİSİ",
+      "bottom": "ANKARA KEDİSİ",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "ANKARA",
+     "KEDİSİ"
+    ],
+    "red": 1,
+    "photo_search": "Turkish Angora cat"
+   },
+   "broll": [
+    "Turkish Angora",
+    "Angora cat white",
+    "Ankara",
+    "white cat"
+   ],
+   "publish": {
+    "title": "Avrupa'yı Fetheden Ankara Kedisi 👑 Bölüm 5 #shorts",
+    "description": "Ankara kedisi (Turkish Angora) uzun ipeksi tüylü, çoğu zaman beyaz bir Türk kedisidir. Anlatılana göre 17. yüzyılda gezginler aracılığıyla Avrupa'ya götürüldü ve soylu evlerinde moda oldu. Ankara Hayvanat Bahçesi türü korumak için uzun yıllardır üretim yapıyor.\n\nKaynak: Kültür ve Turizm Bakanlığı (Van Kedisi), Wikipedia (Kedi belgeseli, Gli, Tombili), Daily Sabah, Hürriyet Daily News.\n\nDizi: Türkiye'nin Ünlü Kedileri — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kedi",
+     "#istanbul",
+     "#vankedisi",
+     "#ankarakedisi",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}
