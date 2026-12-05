@@ -29,7 +29,7 @@ dict(title="A Giant Diamond Traded for 3 Spoons? 💎 Part 2 #shorts",desc="The 
  ("It weighs *86 carats*.",DOC("MEASURE","SPOONMAKER'S DIAMOND","86","CARATS",sub="PEAR-SHAPED")),
  ("And it's surrounded by *49 diamonds*.",SPLIT("86 CARATS","49 DIAMONDS","ONE STONE")),
  ("According to legend, a *fisherman* found it on a rubbish heap.",P("Istanbul fisherman","THE FISHERMAN LEGEND",ai="poor Ottoman fisherman in 17th century Istanbul holding up a large rough shining stone found on a rubbish heap near the Golden Horn, curious face, simple clothes, documentary reenactment, soft morning light",ai_first=True)),
- ("Thinking it was glass, he gave it to a *spoonmaker* for three spoons.",P("Ottoman wooden spoons","THREE SPOONS",ai="three carved wooden Ottoman spoons on a craftsman's workbench in an old Istanbul bazaar workshop, warm light, documentary photograph",ai_first=True),"riser"),
+ ("Thinking it was glass, he gave it to a *spoonmaker* for three spoons.",P("Ottoman wooden spoons","THREE SPOONS",ai="extreme close-up still life of exactly three hand-carved wooden spoons lying side by side on a worn wooden workbench with wood shavings, old Istanbul spoonmaker workshop, warm window light, product-style documentary photograph, no people, no hands, no faces",ai_first=True),"riser"),
  ("That's how it got the name *Spoonmaker's* Diamond.",TAPE("LEGEND")),
  ("The same treasury holds the *Topkapı Dagger*.",P("Topkapi dagger","THE TOPKAPI DAGGER")),
  ("Its hilt carries *three huge emeralds*.",DOC("MEASURE","TOPKAPI DAGGER","3","EMERALDS",sub="1747")),

@@ -80,7 +80,33 @@ def S(size):
 LANG = "tr"   # "tr" | "en" | "de" ...: büyük harf kuralı ve ekran yazıları
 
 
+# 5 Ara: Roboto'da olmayan ok glifleri kutu (tofu) olarak çıkıyordu (ör. harita başlığı "KAHİRE → İSTANBUL")
+_GLYPH_FIX = {"→": "›", "←": "‹", "➜": "›", "▶": "›", "►": "›", "⇒": "›", "↔": "‹›"}
+
+
+def glyphsafe(s):
+    for a, b in _GLYPH_FIX.items():
+        s = s.replace(a, b)
+    return s
+
+
+try:   # tüm çizimlerde (DOC sayaçları, etiketler, alt yazılar) ok glifini güvenli karaktere çevir
+    from PIL import ImageDraw as _IDm
+    if not getattr(_IDm.ImageDraw.text, "_glyphsafe", False):
+        _orig_text = _IDm.ImageDraw.text
+
+        def _safe_text(self, xy, text, *a, **k):
+            if isinstance(text, str):
+                text = glyphsafe(text)
+            return _orig_text(self, xy, text, *a, **k)
+        _safe_text._glyphsafe = True
+        _IDm.ImageDraw.text = _safe_text
+except Exception:
+    pass
+
+
 def up(s):
+    s = glyphsafe(s)
     if LANG != "tr":
         return s.upper()
     return s.replace("i", "İ").replace("ı", "I").upper()

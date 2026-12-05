@@ -43,7 +43,7 @@ dict(title="Kahvaltı Kelimesinin Sırrı 🍳 Bölüm 3 #shorts",desc="'Kahvalt
  ("Kahvaltı, aslında *kahve altı* demek.",SPLIT("KAHVE","ALTI","KAHVALTI")),
  ("Yani kahveden *önce* mideye bir şeyler koymak.",P("Turkish breakfast cheese olives","KAHVE ALTI")),
  ("Bir rengin adı da kahveden geliyor: *kahverengi*.",P("roasted coffee beans","KAHVE + RENK")),
- ("İngilizce *coffee* kelimesi de Türkçe kahveden türedi.",DOC("SÖZLÜK","COFFEE","KAHVE","→",sub="ARAPÇA → TÜRKÇE → İTALYANCA")),
+ ("İngilizce *coffee* kelimesi de Türkçe kahveden türedi.",DOC("SÖZLÜK","COFFEE","KAHVE","KÖKÜ",sub="ARAPÇA → TÜRKÇE → İTALYANCA")),
  ("Kelime Türkçeden *İtalyancaya* ve Felemenkçeye geçti.",MAP(pins=[{"at":"İstanbul","label":"Kahve"},{"at":[12.33,45.44],"label":"Caffè"},{"at":[4.9,52.37],"label":"Koffie"}],view="wide",title="KELİMENİN YOLCULUĞU"),"riser"),
  ("Oradan da İngilizceye ulaştı.",P("coffee cup Europe old cafe","AVRUPA KAHVESİ")),
  ("Bir de ünlü söz var: bir fincan kahvenin *kırk yıl* hatırı var.",TAPE("40 YIL HATIR")),

@@ -252,7 +252,7 @@ def draw_map(img, show, t, dur, W, H, u):
 def _title(d, show, t, W, H, u):
     if show.get("title"):
         a = ST.cl((t - 0.1) / 0.25)
-        f = _fit(d, ST.up(show["title"]), 120 * u, W * 0.86, 900)
+        f = _fit(d, ST.up(show["title"]), 120 * u, W * 0.74, 900)   # 5 Ara: zoom darbesinde kenardan taşmasın
         y = H * 0.12 + (1 - ST.eb(a)) * 40 * u
         d.text((W / 2, y), ST.up(show["title"]), font=f, fill=PAL["yellow"] + (int(255 * a),), anchor="mm")
         if show.get("sub"):

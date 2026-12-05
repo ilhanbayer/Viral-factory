@@ -28,7 +28,7 @@ dict(title="Üç Kaşığa Takas Edilen Dev Elmas 💎 Bölüm 2 #shorts",desc="
  ("Ağırlığı tam *86 karat*.",DOC("ÖLÇÜM","KAŞIKÇI ELMASI","86","KARAT",sub="ARMUT BİÇİMLİ")),
  ("Çevresini *49 pırlanta* sarıyor.",SPLIT("86 KARAT","49 PIRLANTA","TEK TAŞ")),
  ("Efsaneye göre bir *balıkçı* bu taşı çöplükte buldu.",P("Istanbul fisherman","BALIKÇI EFSANESİ",ai="poor Ottoman fisherman in 17th century Istanbul holding up a large rough shining stone found on a rubbish heap near the Golden Horn, curious face, simple clothes, documentary reenactment, soft morning light",ai_first=True)),
- ("Cam parçası sanıp bir *kaşıkçıya* üç kaşık karşılığında verdi.",P("Ottoman wooden spoons","ÜÇ KAŞIK",ai="three carved wooden Ottoman spoons on a craftsman's workbench in an old Istanbul bazaar workshop, warm light, documentary photograph",ai_first=True),"riser"),
+ ("Cam parçası sanıp bir *kaşıkçıya* üç kaşık karşılığında verdi.",P("Ottoman wooden spoons","ÜÇ KAŞIK",ai="extreme close-up still life of exactly three hand-carved wooden spoons lying side by side on a worn wooden workbench with wood shavings, old Istanbul spoonmaker workshop, warm window light, product-style documentary photograph, no people, no hands, no faces",ai_first=True),"riser"),
  ("Elmasın adı bu yüzden *Kaşıkçı* olarak kaldı.",TAPE("EFSANE")),
  ("Aynı odada bir de *Topkapı Hançeri* var.",P("Topkapi dagger","TOPKAPI HANÇERİ")),
  ("Kabzasında *üç dev zümrüt* bulunuyor.",DOC("ÖLÇÜM","TOPKAPI HANÇERİ","3","ZÜMRÜT",sub="1747")),

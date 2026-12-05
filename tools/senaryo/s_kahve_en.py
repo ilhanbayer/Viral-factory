@@ -42,7 +42,7 @@ dict(title="The Word 'Coffee' Is Turkish ☕ Part 3 #shorts",desc="The English w
  beats=[
  ("You say a *Turkish word* every single morning.",P("Turkish coffee cup foam","TURKISH COFFEE"),"hit"),
  ("Coffee comes from the Turkish *kahve*.",SPLIT("KAHVE","COFFEE","SAME WORD")),
- ("Which comes from the Arabic *qahwa*.",DOC("DICTIONARY","COFFEE","QAHWA","→",sub="ARABIC → TURKISH → ITALIAN")),
+ ("Which comes from the Arabic *qahwa*.",DOC("DICTIONARY","COFFEE","QAHWA","ROOT",sub="ARABIC → TURKISH → ITALIAN")),
  ("It traveled into *Italian* and Dutch.",MAP(pins=[{"at":"İstanbul","label":"Kahve"},{"at":[12.33,45.44],"label":"Caffè"},{"at":[4.9,52.37],"label":"Koffie"}],view="wide",title="A WORD'S JOURNEY"),"riser"),
  ("And from there into *English*.",P("coffee cup Europe old cafe","EUROPE'S COFFEE")),
  ("In Turkish, breakfast is *kahvaltı*: literally 'before coffee'.",P("Turkish breakfast table","TURKISH BREAKFAST")),
