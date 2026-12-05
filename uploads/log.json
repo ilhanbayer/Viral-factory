@@ -585,7 +585,8 @@
   "S016_nemrut (video-32)": "TR B1-B5 9,0 (B3 AI aslan kabartması kancası çalıştı) / EN 9,0 — ONAYLI; dağıtım sırası bekliyor",
   "S015_ayasofya (video-32/34)": "B1 9,0 · B2 9,1 · B3 9,0 · B4 9,0 (video-34: AI terleyen sütun kancası) · B5 9,0 — DİZİ ONAYLI (B4 video-34'ten)",
   "S017_efes (video-35)": "TR B1 9,0 · B2 9,1 · B3 9,0 · B4 9,0 · B5 9,0 / EN 9,0 — ONAYLI",
-  "S018_topkapi (video-36)": "B1 9,0 · B2 8,7 (kaşık AI'ı kadın figürü) · B3 9,0 · B4 9,0 · B5 8,6 (harita başlığında kutu glifi + taşma) → düzeltilip yeniden üretimde (5 Ara)"
+  "S018_topkapi (video-36)": "video-37 ile değiştirildi",
+  "S018_topkapi (video-37)": "TR/EN B1 9,0 · B2 9,0 (gerçek Osmanlı tahta kaşık fotoğrafı) · B3 9,0 · B4 9,0 · B5 9,0 (harita başlığı düzeldi) — ONAYLI; dağıtım sırası bekliyor"
  },
  "note_zapier_pace": "Aralık: 4 Ara sonrası 34 çağrı / 27 gün. TR YouTube günde 1 (gün aşırı), EN find_channel + 2 yükleme gün aşırı; bütçe yetmezse TR öncelikli.",
  "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor)."
