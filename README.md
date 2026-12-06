@@ -4,7 +4,7 @@
 
 **323 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** Dizi: Türkiye'nin Ünlü Kedileri → Series: Famous Cats of Türkiye (EN)
+**Sıradaki konular:** Dizi: Türk Kahvesinin Sırları → Series: Secrets of Turkish Coffee (EN) → Dizi: Türkiye'nin Ünlü Kedileri → Series: Famous Cats of Türkiye (EN)
 
 Zapier yükleme çağrısı (toplam): 59 · aylık sınır 45
 
