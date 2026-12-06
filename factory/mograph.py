@@ -160,11 +160,11 @@ def _fit_view(show, W, H):
     las = [p[1] for p in pts]
     cx = (min(los) + max(los)) / 2
     k = math.cos(math.radians((min(las) + max(las)) / 2))
-    span_lon = (max(los) - min(los)) * 1.35 + 4.0
+    span_lon = (max(los) - min(los)) * 1.5 + 5.0
     span_lat = (max(las) - min(las) + 2.0) * W * 1.04 / (0.42 * H * k)   # iğneler başlık ile alt yazı arasına sığsın
     span = max(span_lon, span_lat, x1 - x0)
     sc = W * 1.04 / (span * k)
-    cy = max(las) + 0.8 - 0.20 * H / sc      # en üst iğne başlığın altında (~%23 H) kalsın
+    cy = max(las) - 0.12 * H / sc      # en üst iğne ~%28 H: etiketi başlığın altında kalsın
     dy = (y1 - y0) / 2
     return cx - span / 2, cx + span / 2, cy - dy, cy + dy
 
