@@ -36,6 +36,13 @@
       "pins": [
        {
         "at": [
+         38.7,
+         9.0
+        ],
+        "label": "Ethiopia"
+       },
+       {
+        "at": [
          44.2,
          15.35
         ],
@@ -46,8 +53,15 @@
         "label": "Istanbul"
        }
       ],
+      "route": {
+       "from": [
+        44.2,
+        15.35
+       ],
+       "to": "İstanbul"
+      },
       "view": "wide",
-      "title": "YEMEN → ISTANBUL"
+      "title": "YEMEN › ISTANBUL"
      }
     },
     {
@@ -183,9 +197,11 @@
      "say": "There was a time when drinking coffee in Istanbul was *forbidden*.",
      "show": {
       "type": "photo",
-      "search": "Ottoman coffee house engraving",
-      "label": "THE COFFEEHOUSE",
-      "extra": 2
+      "search": "Ottoman coffeehouse closed ban",
+      "label": "COFFEEHOUSE BAN",
+      "extra": 2,
+      "ai": "1630s Istanbul coffeehouse at dusk, Ottoman guards closing and barring its wooden doors, small coffee cups and a copper pot left on the low tables inside, lantern light, documentary reenactment photograph",
+      "ai_first": true
      },
      "sfx": "hit"
     },
@@ -384,8 +400,8 @@
      "say": "And from there into *English*.",
      "show": {
       "type": "photo",
-      "search": "coffee cup Europe old cafe",
-      "label": "EUROPE'S COFFEE",
+      "search": "Caffè Florian Venice",
+      "label": "VENICE · CAFFÈ FLORIAN",
       "extra": 2
      }
     },
@@ -393,7 +409,7 @@
      "say": "In Turkish, breakfast is *kahvaltı*: literally 'before coffee'.",
      "show": {
       "type": "photo",
-      "search": "Turkish breakfast table",
+      "search": "Turkish breakfast cheese olives tomatoes",
       "label": "TURKISH BREAKFAST",
       "extra": 2
      }
@@ -402,9 +418,11 @@
      "say": "A light meal so you don't drink coffee on an *empty stomach*.",
      "show": {
       "type": "photo",
-      "search": "Turkish breakfast cheese olives",
+      "search": "Turkish breakfast spread",
       "label": "BEFORE COFFEE",
-      "extra": 2
+      "extra": 2,
+      "ai": "traditional Turkish breakfast spread on a wooden table: white cheese, olives, tomatoes, cucumbers, honey and kaymak, simit, tea glasses, and a small cup of Turkish coffee waiting at the side, morning light, food photography",
+      "ai_first": true
      }
     },
     {
@@ -486,9 +504,11 @@
      "say": "In Türkiye, some grooms are served *salty* coffee.",
      "show": {
       "type": "photo",
-      "search": "Turkish coffee serving tray",
-      "label": "PROPOSAL COFFEE",
-      "extra": 2
+      "search": "Turkish marriage proposal coffee",
+      "label": "PROPOSAL VISIT",
+      "extra": 2,
+      "ai": "traditional Turkish marriage proposal visit in a living room, a young woman in a modest dress carrying a silver tray of small Turkish coffee cups toward seated guests, warm lamp light, documentary photograph, faces softly out of focus",
+      "ai_first": true
      },
      "sfx": "hit"
     },
@@ -626,8 +646,8 @@
      "say": "Vienna's famous café culture may have begun in an *Ottoman army camp*.",
      "show": {
       "type": "photo",
-      "search": "Vienna coffee house interior",
-      "label": "VIENNESE CAFÉ",
+      "search": "Café Central Vienna interior",
+      "label": "VIENNA · CAFÉ CENTRAL",
       "extra": 2
      },
      "sfx": "hit"
@@ -650,7 +670,7 @@
       "search": "coffee sacks",
       "label": "SACKS OF COFFEE",
       "extra": 2,
-      "ai": "old burlap sacks of green coffee beans left in an abandoned 17th century Ottoman army camp with tents near Vienna, morning mist, documentary reenactment",
+      "ai": "close-up of a pile of old burlap sacks spilling green coffee beans onto the grass, a 17th century Ottoman army tent blurred in the background, morning mist, documentary photograph",
       "ai_first": true
      }
     },
@@ -695,8 +715,8 @@
      "say": "Lines still form at his shop *every day*.",
      "show": {
       "type": "photo",
-      "search": "Kurukahveci Mehmet Efendi queue Eminonu",
-      "label": "TAHTAKALE TODAY",
+      "search": "Spice Bazaar Istanbul Eminonu",
+      "label": "EMİNÖNÜ TODAY",
       "extra": 2
      }
     },

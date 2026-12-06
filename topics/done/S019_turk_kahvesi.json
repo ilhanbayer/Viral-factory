@@ -36,6 +36,13 @@
       "pins": [
        {
         "at": [
+         38.7,
+         9.0
+        ],
+        "label": "Etiyopya"
+       },
+       {
+        "at": [
          44.2,
          15.35
         ],
@@ -46,8 +53,15 @@
         "label": "İstanbul"
        }
       ],
+      "route": {
+       "from": [
+        44.2,
+        15.35
+       ],
+       "to": "İstanbul"
+      },
       "view": "wide",
-      "title": "YEMEN → İSTANBUL"
+      "title": "YEMEN › İSTANBUL"
      }
     },
     {
@@ -183,9 +197,11 @@
      "say": "Bir zamanlar İstanbul'da kahve içmek *yasaktı*.",
      "show": {
       "type": "photo",
-      "search": "Ottoman coffee house engraving",
-      "label": "KAHVEHANE",
-      "extra": 2
+      "search": "Ottoman coffeehouse closed ban",
+      "label": "KAHVEHANE YASAĞI",
+      "extra": 2,
+      "ai": "1630s Istanbul coffeehouse at dusk, Ottoman guards closing and barring its wooden doors, small coffee cups and a copper pot left on the low tables inside, lantern light, documentary reenactment photograph",
+      "ai_first": true
      },
      "sfx": "hit"
     },
@@ -325,7 +341,7 @@
      "say": "Her sabah söylediğin bir kelimenin içinde *kahve* saklı.",
      "show": {
       "type": "photo",
-      "search": "Turkish breakfast table",
+      "search": "Turkish breakfast cheese olives tomatoes",
       "label": "TÜRK KAHVALTISI",
       "extra": 2
      },
@@ -344,9 +360,11 @@
      "say": "Yani kahveden *önce* mideye bir şeyler koymak.",
      "show": {
       "type": "photo",
-      "search": "Turkish breakfast cheese olives",
+      "search": "Turkish breakfast spread",
       "label": "KAHVE ALTI",
-      "extra": 2
+      "extra": 2,
+      "ai": "traditional Turkish breakfast spread on a wooden table: white cheese, olives, tomatoes, cucumbers, honey and kaymak, simit, tea glasses, and a small cup of Turkish coffee waiting at the side, morning light, food photography",
+      "ai_first": true
      }
     },
     {
@@ -402,8 +420,8 @@
      "say": "Oradan da İngilizceye ulaştı.",
      "show": {
       "type": "photo",
-      "search": "coffee cup Europe old cafe",
-      "label": "AVRUPA KAHVESİ",
+      "search": "Caffè Florian Venice",
+      "label": "VENEDİK · CAFFÈ FLORIAN",
       "extra": 2
      }
     },
@@ -484,9 +502,11 @@
      "say": "Türkiye'de bazı damatlar kahveyi *tuzlu* içer.",
      "show": {
       "type": "photo",
-      "search": "Turkish coffee serving tray",
-      "label": "KIZ İSTEME KAHVESİ",
-      "extra": 2
+      "search": "Turkish marriage proposal coffee",
+      "label": "KIZ İSTEME",
+      "extra": 2,
+      "ai": "traditional Turkish marriage proposal visit in a living room, a young woman in a modest dress carrying a silver tray of small Turkish coffee cups toward seated guests, warm lamp light, documentary photograph, faces softly out of focus",
+      "ai_first": true
      },
      "sfx": "hit"
     },
@@ -624,8 +644,8 @@
      "say": "Ünlü Viyana kahvehanelerinin hikâyesi bir *Osmanlı ordugâhında* başlar.",
      "show": {
       "type": "photo",
-      "search": "Vienna coffee house interior",
-      "label": "VİYANA KAHVEHANESİ",
+      "search": "Café Central Vienna interior",
+      "label": "VİYANA · CAFÉ CENTRAL",
       "extra": 2
      },
      "sfx": "hit"
@@ -648,7 +668,7 @@
       "search": "coffee sacks",
       "label": "KAHVE ÇUVALLARI",
       "extra": 2,
-      "ai": "old burlap sacks of green coffee beans left in an abandoned 17th century Ottoman army camp with tents near Vienna, morning mist, documentary reenactment",
+      "ai": "close-up of a pile of old burlap sacks spilling green coffee beans onto the grass, a 17th century Ottoman army tent blurred in the background, morning mist, documentary photograph",
       "ai_first": true
      }
     },
@@ -693,8 +713,8 @@
      "say": "Önünde hâlâ her gün *kuyruk* oluşuyor.",
      "show": {
       "type": "photo",
-      "search": "Kurukahveci Mehmet Efendi queue Eminonu",
-      "label": "TAHTAKALE · BUGÜN",
+      "search": "Spice Bazaar Istanbul Eminonu",
+      "label": "EMİNÖNÜ · BUGÜN",
       "extra": 2
      }
     },
