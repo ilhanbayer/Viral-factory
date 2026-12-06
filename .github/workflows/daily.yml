@@ -28,6 +28,8 @@ jobs:
           cache: pip
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: pip install -r requirements.txt
+      - name: Harita ülke setini genişlet
+        run: python tools/geo_extend.py || true
       - name: Chatterbox ses modeli (MIT, ücretsiz)
         run: pip install --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts || true
       - uses: actions/cache@v4

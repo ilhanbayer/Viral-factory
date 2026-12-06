@@ -1,0 +1,776 @@
+{
+ "id": "S019_turk_kahvesi",
+ "format": "story",
+ "title": "Dizi: Türk Kahvesinin Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Turkish coffee",
+  "Istanbul",
+  "coffee beans"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Dünyanın en ünlü içeceklerinden biri İstanbul'a *iki tüccarla* geldi.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cup foam",
+      "label": "TÜRK KAHVESİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Kahvenin yurdu aslında Etiyopya ve *Yemen*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         38.7,
+         9.0
+        ],
+        "label": "Etiyopya"
+       },
+       {
+        "at": [
+         44.2,
+         15.35
+        ],
+        "label": "Yemen"
+       },
+       {
+        "at": "İstanbul",
+        "label": "İstanbul"
+       }
+      ],
+      "route": {
+       "from": [
+        44.2,
+        15.35
+       ],
+       "to": "İstanbul"
+      },
+      "view": "wide",
+      "title": "YEMEN › İSTANBUL"
+     }
+    },
+    {
+     "say": "Anlatılana göre saraya, Yemen valisi *Özdemir Paşa* tanıttı.",
+     "show": {
+      "type": "photo",
+      "search": "Coffea arabica plant berries",
+      "label": "KAHVE BİTKİSİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*1555* civarında Halepli Hakem ve Şamlı Şems İstanbul'a geldi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "İLK KAHVEHANE",
+      "value": "1555",
+      "unit": "YILI",
+      "sub": "PEÇEVİ TARİHİ"
+     }
+    },
+    {
+     "say": "Tahtakale'de şehrin *ilk kahvehanesini* açtılar.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman coffeehouse painting",
+      "label": "İLK KAHVEHANE",
+      "extra": 2,
+      "ai": "16th century Ottoman coffeehouse in Istanbul, men in kaftans and turbans sitting on low cushioned benches drinking coffee from small cups, copper pots on a hearth, warm lamp light, documentary reenactment",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Burası bugün de İstanbul'un *kahve çarşısı*.",
+     "show": {
+      "type": "photo",
+      "search": "Tahtakale Istanbul street",
+      "label": "TAHTAKALE · EMİNÖNÜ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Kahve önce *cezvede* köpürtülerek pişirildi.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cezve",
+      "label": "CEZVE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Fincanın dibine çöken *telvesiyle* içilen tek kahvelerden biri.",
+     "show": {
+      "type": "split",
+      "top": "SÜZÜLMEZ",
+      "bottom": "TELVE",
+      "badge": "FARK"
+     }
+    },
+    {
+     "say": "Bu kültür *2013'te* UNESCO listesine girdi.",
+     "show": {
+      "type": "sign",
+      "text": "TÜRK KAHVESİ",
+      "style": "brown",
+      "tag": "UNESCO · 2013"
+     }
+    },
+    {
+     "say": "Tarih *5 Aralık*: o yüzden bu gün Dünya Türk Kahvesi Günü.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "DÜNYA TÜRK KAHVESİ GÜNÜ",
+      "value": "5",
+      "unit": "ARALIK",
+      "sub": "UNESCO · 2013"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: kahve içmenin *yasak* olduğu günler.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "KAHVE",
+       "YASAĞI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "İLK KAHVEHANE",
+     "1555"
+    ],
+    "red": 1,
+    "photo_search": "Turkish coffee cup"
+   },
+   "broll": [
+    "Turkish coffee",
+    "Turkish coffee cup",
+    "coffee beans roasted",
+    "Tahtakale Istanbul"
+   ],
+   "publish": {
+    "title": "Kahve İstanbul'a Böyle Geldi ☕ Bölüm 1 #shorts",
+    "description": "Peçevi'nin anlattığına göre İstanbul'un ilk kahvehanesi 1554-55'te Halepli Hakem ve Şamlı Şems tarafından Tahtakale'de açıldı. Türk kahvesi kültürü ve geleneği 5 Aralık 2013'te UNESCO İnsanlığın Somut Olmayan Kültürel Mirası listesine girdi.\n\nKaynak: UNESCO, Kültür ve Turizm Bakanlığı (Türk Kahvesi Kültürü), Britannica, Peçevi Tarihi.\n\nDizi: Türk Kahvesinin Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türkkahvesi",
+     "#kahve",
+     "#osmanlı",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bir zamanlar İstanbul'da kahve içmek *yasaktı*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman coffeehouse closed ban",
+      "label": "KAHVEHANE YASAĞI",
+      "extra": 2,
+      "ai": "1630s Istanbul coffeehouse at dusk, Ottoman guards closing and barring its wooden doors, small coffee cups and a copper pot left on the low tables inside, lantern light, documentary reenactment photograph",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Kahvehaneler hızla şehrin *sohbet merkezi* oldu.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman coffeehouse painting men",
+      "label": "SOHBET MECLİSİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Okuma bilmeyenler haberleri burada *dinlerdi*.",
+     "show": {
+      "type": "photo",
+      "search": "meddah storyteller Ottoman",
+      "label": "MEDDAH",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bu yüzden kahvehanelere *mekteb-i irfan* denirdi.",
+     "show": {
+      "type": "tape",
+      "text": "KÜLTÜR OKULU"
+     }
+    },
+    {
+     "say": "Ama yönetime göre burası *dedikodu* yuvasıydı.",
+     "show": {
+      "type": "split",
+      "top": "SOHBET",
+      "bottom": "İSYAN?",
+      "badge": "SARAYA GÖRE"
+     }
+    },
+    {
+     "say": "*1633'te* IV. Murad kahvehaneleri kapattırdı.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "KAHVEHANE YASAĞI",
+      "value": "1633",
+      "unit": "YILI",
+      "sub": "IV. MURAD"
+     }
+    },
+    {
+     "say": "Murad, sert yönetimiyle bilinen bir *padişahtı*.",
+     "show": {
+      "type": "photo",
+      "search": "Murad IV portrait",
+      "label": "IV. MURAD",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Anlatılana göre geceleri *kılık değiştirip* sokakları denetledi.",
+     "show": {
+      "type": "photo",
+      "search": "Istanbul night disguise sultan",
+      "label": "GECE DENETİMİ",
+      "extra": 2,
+      "ai": "Ottoman sultan disguised in a plain dark cloak walking through a narrow lantern-lit Istanbul street at night in the 1630s, shuttered coffeehouse in background, documentary reenactment, moody light",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Cezanın çok ağır olduğu *söylenir*.",
+     "show": {
+      "type": "qmark",
+      "word": "CEZA?"
+     }
+    },
+    {
+     "say": "Ama yasak kalıcı olmadı; kahvehaneler yeniden *açıldı*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee pot copper",
+      "label": "KAHVE GERİ DÖNDÜ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 3'te: her sabah kullandığın kelimenin içinde *kahve* var.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "GİZLİ",
+       "KELİME"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KAHVE",
+     "YASAK!"
+    ],
+    "red": 1,
+    "photo_search": "Murad IV portrait"
+   },
+   "broll": [
+    "Ottoman coffeehouse",
+    "Murad IV",
+    "Istanbul old engraving",
+    "Turkish coffee pot"
+   ],
+   "publish": {
+    "title": "Kahve İçmek Yasaklandı ⛔ Bölüm 2 #shorts",
+    "description": "IV. Murad 1633'te İstanbul'daki kahvehaneleri kapattırdı; anlatılana göre geceleri kılık değiştirip yasağı kendisi denetledi. Kahvehaneler 'mekteb-i irfan' (kültür okulu) diye anılan, haber ve sohbet merkezleriydi.\n\nKaynak: UNESCO, Kültür ve Turizm Bakanlığı (Türk Kahvesi Kültürü), Britannica, Peçevi Tarihi.\n\nDizi: Türk Kahvesinin Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türkkahvesi",
+     "#kahve",
+     "#osmanlı",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Her sabah söylediğin bir kelimenin içinde *kahve* saklı.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish breakfast cheese olives tomatoes",
+      "label": "TÜRK KAHVALTISI",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Kahvaltı, aslında *kahve altı* demek.",
+     "show": {
+      "type": "split",
+      "top": "KAHVE",
+      "bottom": "ALTI",
+      "badge": "KAHVALTI"
+     }
+    },
+    {
+     "say": "Yani kahveden *önce* mideye bir şeyler koymak.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish breakfast spread",
+      "label": "KAHVE ALTI",
+      "extra": 2,
+      "ai": "traditional Turkish breakfast spread on a wooden table: white cheese, olives, tomatoes, cucumbers, honey and kaymak, simit, tea glasses, and a small cup of Turkish coffee waiting at the side, morning light, food photography",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Bir rengin adı da kahveden geliyor: *kahverengi*.",
+     "show": {
+      "type": "photo",
+      "search": "roasted coffee beans",
+      "label": "KAHVE + RENK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "İngilizce *coffee* kelimesi de Türkçe kahveden türedi.",
+     "show": {
+      "type": "doc",
+      "org": "SÖZLÜK",
+      "row": "COFFEE",
+      "value": "KAHVE",
+      "unit": "KÖKÜ",
+      "sub": "ARAPÇA → TÜRKÇE → İTALYANCA"
+     }
+    },
+    {
+     "say": "Kelime Türkçeden *İtalyancaya* ve Felemenkçeye geçti.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Kahve"
+       },
+       {
+        "at": [
+         12.33,
+         45.44
+        ],
+        "label": "Caffè"
+       },
+       {
+        "at": [
+         4.9,
+         52.37
+        ],
+        "label": "Koffie"
+       }
+      ],
+      "view": "wide",
+      "title": "KELİMENİN YOLCULUĞU"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Oradan da İngilizceye ulaştı.",
+     "show": {
+      "type": "photo",
+      "search": "Caffè Florian Venice",
+      "label": "VENEDİK · CAFFÈ FLORIAN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bir de ünlü söz var: bir fincan kahvenin *kırk yıl* hatırı var.",
+     "show": {
+      "type": "tape",
+      "text": "40 YIL HATIR"
+     }
+    },
+    {
+     "say": "Kahvenin yanında hep bir bardak *su* gelir.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee with water and Turkish delight",
+      "label": "SU VE LOKUM",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Ağzı temizlesin, kahvenin *tadı* tam alınsın diye.",
+     "show": {
+      "type": "qmark",
+      "word": "NEDEN SU?"
+     }
+    },
+    {
+     "say": "Bölüm 4'te: kız isteme masasında *tuzlu kahve*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "TUZLU",
+       "KAHVE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KAHVE",
+     "ALTI"
+    ],
+    "red": 1,
+    "photo_search": "Turkish breakfast"
+   },
+   "broll": [
+    "Turkish breakfast",
+    "Turkish coffee",
+    "simit",
+    "Turkish tea glass"
+   ],
+   "publish": {
+    "title": "Kahvaltı Kelimesinin Sırrı 🍳 Bölüm 3 #shorts",
+    "description": "'Kahvaltı' kelimesi 'kahve altı'ndan, yani kahveden önce yenen hafif yemekten gelir; 'kahverengi' de adını kahveden alır. İngilizce 'coffee' kelimesi İtalyanca/Felemenkçe üzerinden Türkçe 'kahve'den, o da Arapça 'kahve'den türemiştir.\n\nKaynak: UNESCO, Kültür ve Turizm Bakanlığı (Türk Kahvesi Kültürü), Britannica, Peçevi Tarihi.\n\nDizi: Türk Kahvesinin Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türkkahvesi",
+     "#kahve",
+     "#osmanlı",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Türkiye'de bazı damatlar kahveyi *tuzlu* içer.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish marriage proposal coffee",
+      "label": "KIZ İSTEME",
+      "extra": 2,
+      "ai": "traditional Turkish marriage proposal visit in a living room, a young woman in a modest dress carrying a silver tray of small Turkish coffee cups toward seated guests, warm lamp light, documentary photograph, faces softly out of focus",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Kız istemede kahveyi gelin adayı *pişirir*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee making cezve stove",
+      "label": "CEZVEDE KAHVE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bazen damadın fincanına şaka için *tuz* konur.",
+     "show": {
+      "type": "photo",
+      "search": "salt spoon Turkish coffee",
+      "label": "TUZLU FİNCAN",
+      "extra": 2,
+      "ai": "a small Turkish coffee cup on a silver tray with a tiny spoon of salt being added by a smiling young woman in a cozy Turkish living room, warm light, documentary photograph, everyone fully clothed",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Damat yüzünü *buruşturmadan* içerse sınavı geçer.",
+     "show": {
+      "type": "split",
+      "top": "SABIR",
+      "bottom": "SEVGİ",
+      "badge": "SINAV"
+     }
+    },
+    {
+     "say": "Bu bir *gelenek*, her yerde yapılmaz.",
+     "show": {
+      "type": "tape",
+      "text": "GELENEK"
+     }
+    },
+    {
+     "say": "Kahvenin en sevilen kısmı ise *köpüğü*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee foam close",
+      "label": "KÖPÜK",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Köpüksüz kahve, ikram edene *mahcubiyet* sayılırdı.",
+     "show": {
+      "type": "qmark",
+      "word": "KÖPÜK NEREDE?"
+     }
+    },
+    {
+     "say": "Bittiğinde fincan tabağa *kapatılır*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cup upside down saucer",
+      "label": "FİNCAN KAPATILDI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Telvenin şekillerine bakılan bu sohbete *kahve falı* denir.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee fortune telling cup grounds",
+      "label": "KAHVE FALI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "UNESCO da kahveyi *dostluk ve misafirlik* simgesi olarak tanımlıyor.",
+     "show": {
+      "type": "sign",
+      "text": "TÜRK KAHVESİ",
+      "style": "brown",
+      "tag": "DOSTLUK · MİSAFİRLİK"
+     }
+    },
+    {
+     "say": "Bölüm 5'te: Viyana'ya kahveyi *Osmanlı ordusu* mu götürdü?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "VİYANA'DAKİ",
+       "ÇUVALLAR"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "TUZLU",
+     "KAHVE"
+    ],
+    "red": 1,
+    "photo_search": "Turkish coffee serving tray"
+   },
+   "broll": [
+    "Turkish coffee serving",
+    "Turkish coffee cup",
+    "Turkish coffee fortune",
+    "Turkish delight"
+   ],
+   "publish": {
+    "title": "Damada Tuzlu Kahve Neden Verilir? 🧂 Bölüm 4 #shorts",
+    "description": "Kız istemede gelin adayının kahve yapması bir gelenek; bazı yörelerde damadın kahvesine şaka için tuz konur ve damadın yüzünü buruşturmadan içmesi beklenir. Kahve falı (telveye bakma) da Türk kahvesi kültürünün parçası sayılır; UNESCO metninde kahvenin misafirlik ve dostlukla bağı vurgulanır.\n\nKaynak: UNESCO, Kültür ve Turizm Bakanlığı (Türk Kahvesi Kültürü), Britannica, Peçevi Tarihi.\n\nDizi: Türk Kahvesinin Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türkkahvesi",
+     "#kahve",
+     "#osmanlı",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Ünlü Viyana kahvehanelerinin hikâyesi bir *Osmanlı ordugâhında* başlar.",
+     "show": {
+      "type": "photo",
+      "search": "Café Central Vienna interior",
+      "label": "VİYANA · CAFÉ CENTRAL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1683'te* Osmanlı ordusu Viyana önlerinden çekildi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "VİYANA KUŞATMASI",
+      "value": "1683",
+      "unit": "YILI",
+      "sub": "İKİNCİ KUŞATMA"
+     }
+    },
+    {
+     "say": "Anlatılana göre ordugâhta *kahve çuvalları* kaldı.",
+     "show": {
+      "type": "photo",
+      "search": "coffee sacks",
+      "label": "KAHVE ÇUVALLARI",
+      "extra": 2,
+      "ai": "close-up of a pile of old burlap sacks spilling green coffee beans onto the grass, a 17th century Ottoman army tent blurred in the background, morning mist, documentary photograph",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Efsaneye göre *Kolschitzky* bu çuvallarla bir kahvehane açtı.",
+     "show": {
+      "type": "photo",
+      "search": "Kolschitzky monument Vienna",
+      "label": "KOLSCHITZKY HEYKELİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Tarihçiler bu hikâyeyi *tartışmalı* buluyor.",
+     "show": {
+      "type": "tape",
+      "text": "EFSANE"
+     }
+    },
+    {
+     "say": "İstanbul'da ise kahve *1871'de* yeni bir döneme girdi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "PAKET KAHVE",
+      "value": "1871",
+      "unit": "YILI",
+      "sub": "TAHTAKALE"
+     }
+    },
+    {
+     "say": "Kurukahveci *Mehmet Efendi* kahveyi kavurup öğütüp satmaya başladı.",
+     "show": {
+      "type": "photo",
+      "search": "Kurukahveci Mehmet Efendi Tahtakale",
+      "label": "KURUKAHVECİ MEHMET EFENDİ",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Önünde hâlâ her gün *kuyruk* oluşuyor.",
+     "show": {
+      "type": "photo",
+      "search": "Spice Bazaar Istanbul Eminonu",
+      "label": "EMİNÖNÜ · BUGÜN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Fincanı küçük ama hatırı *kırk yıl* süren bir içecek.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish coffee cup copper tray",
+      "label": "TÜRK KAHVESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dizinin sonu! Sen kahveni nasıl içersin: *sade mi, şekerli mi*? Yorumlara yaz.",
+     "show": {
+      "type": "split",
+      "top": "SADE",
+      "bottom": "ŞEKERLİ",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "VİYANA'DA",
+     "KAHVE"
+    ],
+    "red": 1,
+    "photo_search": "Kolschitzky monument Vienna"
+   },
+   "broll": [
+    "Vienna coffee house",
+    "Battle of Vienna 1683",
+    "Turkish coffee",
+    "Kurukahveci Mehmet Efendi"
+   ],
+   "publish": {
+    "title": "Viyana Kahveyi Osmanlı'dan mı Öğrendi? 🏰 Bölüm 5 #shorts",
+    "description": "1683 Viyana Kuşatması'ndan sonra Osmanlı ordugâhında kalan kahve çuvallarıyla Viyana'nın ilk kahvehanesinin açıldığı anlatılır (Kolschitzky efsanesi; tarihçiler tartışmalı buluyor). İstanbul'da Kurukahveci Mehmet Efendi 1871'de kavrulmuş ve öğütülmüş kahveyi paket halinde satmaya başladı.\n\nKaynak: UNESCO, Kültür ve Turizm Bakanlığı (Türk Kahvesi Kültürü), Britannica, Peçevi Tarihi.\n\nDizi: Türk Kahvesinin Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türkkahvesi",
+     "#kahve",
+     "#osmanlı",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}

@@ -138,9 +138,40 @@ VIEWS = {"tr": (25.2, 45.3, 35.4, 42.6), "wide": (19.0, 46.0, 33.5, 44.5), "west
          "med": (10.0, 46.0, 28.0, 46.5)}
 
 
+def _fit_view(show, W, H):
+    """6 Ara: iğne/rota görünüm dışında kalıyorsa (ör. Yemen, Venedik, Amsterdam) haritayı hepsini
+    kapsayacak şekilde otomatik genişlet; içerideyse seçili görünüme dokunma."""
+    x0, x1, y0, y1 = VIEWS.get(show.get("view", "tr"), VIEWS["tr"])
+    pts = [lonlat(p.get("at")) for p in show.get("pins", []) if p.get("at") is not None]
+    rt = show.get("route")
+    if rt:
+        pts += [lonlat(rt["from"]), lonlat(rt["to"])]
+    pts += [lonlat(x) for x in show.get("x", [])]
+    if not pts:
+        return x0, x1, y0, y1
+    k0 = math.cos(math.radians((y0 + y1) / 2))
+    sc0 = W * 1.04 / ((x1 - x0) * k0)
+    half_h = H * 0.30 / sc0       # harita merkezinin üstünde/altında güvenle görünen enlem
+    cy0 = (y0 + y1) / 2
+    inside = all(x0 + 0.6 < lo < x1 - 0.6 and cy0 - half_h < la < cy0 + half_h * 1.2 for lo, la in pts)
+    if inside:
+        return x0, x1, y0, y1
+    los = [p[0] for p in pts]
+    las = [p[1] for p in pts]
+    cx = (min(los) + max(los)) / 2
+    k = math.cos(math.radians((min(las) + max(las)) / 2))
+    span_lon = (max(los) - min(los)) * 1.35 + 4.0
+    span_lat = (max(las) - min(las) + 2.0) * W * 1.04 / (0.42 * H * k)   # iğneler başlık ile alt yazı arasına sığsın
+    span = max(span_lon, span_lat, x1 - x0)
+    sc = W * 1.04 / (span * k)
+    cy = max(las) + 0.8 - 0.20 * H / sc      # en üst iğne başlığın altında (~%23 H) kalsın
+    dy = (y1 - y0) / 2
+    return cx - span / 2, cx + span / 2, cy - dy, cy + dy
+
+
 def draw_map(img, show, t, dur, W, H, u):
     d = ImageDraw.Draw(img)
-    x0, x1, y0, y1 = VIEWS.get(show.get("view", "tr"), VIEWS["tr"])
+    x0, x1, y0, y1 = _fit_view(show, W, H)
     k = math.cos(math.radians((y0 + y1) / 2))
     mw = W * 1.04
     sc = mw / ((x1 - x0) * k)
@@ -253,7 +284,7 @@ def _title(d, show, t, W, H, u):
     if show.get("title"):
         a = ST.cl((t - 0.1) / 0.25)
         f = _fit(d, ST.up(show["title"]), 120 * u, W * 0.74, 900)   # 5 Ara: zoom darbesinde kenardan taşmasın
-        y = H * 0.12 + (1 - ST.eb(a)) * 40 * u
+        y = H * 0.155 + (1 - ST.eb(a)) * 40 * u   # 6 Ara: zoom darbesinde üst bantla çakışmasın
         d.text((W / 2, y), ST.up(show["title"]), font=f, fill=PAL["yellow"] + (int(255 * a),), anchor="mm")
         if show.get("sub"):
             ST.spaced(d, (W / 2, y + f.size * 0.7), ST.up(show["sub"]), ST.F(34 * u, 700), PAL["white"] + (int(220 * a),), 8 * u)
