@@ -599,7 +599,8 @@
   "S017_efes (video-35)": "TR B1 9,0 · B2 9,1 · B3 9,0 · B4 9,0 · B5 9,0 / EN 9,0 — ONAYLI",
   "S018_topkapi (video-36)": "video-37 ile değiştirildi",
   "S018_topkapi (video-37)": "TR/EN B1 9,0 · B2 9,0 (gerçek Osmanlı tahta kaşık fotoğrafı) · B3 9,0 · B4 9,0 · B5 9,0 (harita başlığı düzeldi) — ONAYLI; dağıtım sırası bekliyor",
-  "S019_turk_kahvesi (video-38)": "TR B1 8,8 · B2 8,7 · B3 8,3 · B4 8,6 · B5 8,6 — PAYLAŞILMADI; düzeltilip yeniden üretiliyor (6 Ara)"
+  "S019_turk_kahvesi (video-38)": "video-40 ile değiştirildi",
+  "S019_turk_kahvesi (video-40)": "TR/EN B1 9,0 · B2 8,8 (karanlık AI kanca, kapanışta alakasız forma karesi) · B3 9,0 · B4 9,0 · B5 9,0 — B1,B3-B5 ONAYLI; B2 senaryosu düzeltildi, dağıtım sırası yaklaşınca yeniden üretilecek"
  },
  "note_zapier_pace": "Aralık: 4 Ara sonrası 34 çağrı / 27 gün. TR YouTube günde 1 (gün aşırı), EN find_channel + 2 yükleme gün aşırı; bütçe yetmezse TR öncelikli.",
  "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı."

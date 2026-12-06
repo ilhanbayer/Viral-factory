@@ -21,10 +21,10 @@ dict(title="Kahve İstanbul'a Böyle Geldi ☕ Bölüm 1 #shorts",desc="Peçevi'
  ("Kaçırmamak için *takip et*.",FOL)]),
 dict(title="Kahve İçmek Yasaklandı ⛔ Bölüm 2 #shorts",desc="IV. Murad 1633'te İstanbul'daki kahvehaneleri kapattırdı; anlatılana göre geceleri kılık değiştirip yasağı kendisi denetledi. Kahvehaneler 'mekteb-i irfan' (kültür okulu) diye anılan, haber ve sohbet merkezleriydi."+KAY,tags=TAGS,
  thumb={"lines":["KAHVE","YASAK!"],"red":1,"photo_search":"Murad IV portrait"},
- broll=["Ottoman coffeehouse","Murad IV","Istanbul old engraving","Turkish coffee pot"],
+ broll=["Ottoman coffeehouse","Ottoman coffeehouse engraving","Istanbul old engraving","Turkish coffee pot"],
  beats=[
- ("Bir zamanlar İstanbul'da kahve içmek *yasaktı*.",P("Ottoman coffeehouse closed ban","KAHVEHANE YASAĞI",ai="1630s Istanbul coffeehouse at dusk, Ottoman guards closing and barring its wooden doors, small coffee cups and a copper pot left on the low tables inside, lantern light, documentary reenactment photograph",ai_first=True),"hit"),
- ("Kahvehaneler hızla şehrin *sohbet merkezi* oldu.",P("Ottoman coffeehouse painting men","SOHBET MECLİSİ")),
+ ("Bir zamanlar İstanbul'da kahve içmek *yasaktı*.",P("Ottoman coffeehouse painting men","KAHVEHANE YASAĞI",ai="1630s Istanbul coffeehouse at dusk, Ottoman guards closing and barring its wooden doors, small coffee cups and a copper pot left on the low tables inside, lantern light, documentary reenactment photograph",ai_first=False),"hit"),
+ ("Kahvehaneler hızla şehrin *sohbet merkezi* oldu.",P("coffeehouse Istanbul 19th century engraving","SOHBET MECLİSİ")),
  ("Okuma bilmeyenler haberleri burada *dinlerdi*.",P("meddah storyteller Ottoman","MEDDAH")),
  ("Bu yüzden kahvehanelere *mekteb-i irfan* denirdi.",TAPE("KÜLTÜR OKULU")),
  ("Ama yönetime göre burası *dedikodu* yuvasıydı.",SPLIT("SOHBET","İSYAN?","SARAYA GÖRE")),

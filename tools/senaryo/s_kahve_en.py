@@ -22,10 +22,10 @@ dict(title="How Coffee Reached Istanbul ☕ Part 1 #shorts",desc="According to t
  ("*Follow* so you don't miss it.",FOL)]),
 dict(title="The Sultan Who Banned Coffee ⛔ Part 2 #shorts",desc="Sultan Murad IV closed Istanbul's coffeehouses in 1633; according to legend he patrolled the streets at night in disguise to enforce the ban. Coffeehouses were called 'schools of wisdom' as centers of news, poetry and conversation."+KAY,tags=TAGS,
  thumb={"lines":["COFFEE","BANNED!"],"red":1,"photo_search":"Murad IV portrait"},
- broll=["Ottoman coffeehouse","Murad IV","Istanbul old engraving","Turkish coffee pot"],
+ broll=["Ottoman coffeehouse","Ottoman coffeehouse engraving","Istanbul old engraving","Turkish coffee pot"],
  beats=[
- ("There was a time when drinking coffee in Istanbul was *forbidden*.",P("Ottoman coffeehouse closed ban","COFFEEHOUSE BAN",ai="1630s Istanbul coffeehouse at dusk, Ottoman guards closing and barring its wooden doors, small coffee cups and a copper pot left on the low tables inside, lantern light, documentary reenactment photograph",ai_first=True),"hit"),
- ("Coffeehouses quickly became the city's *social hubs*.",P("Ottoman coffeehouse painting men","GATHERING PLACE")),
+ ("There was a time when drinking coffee in Istanbul was *forbidden*.",P("Ottoman coffeehouse painting men","COFFEEHOUSE BAN",ai="1630s Istanbul coffeehouse at dusk, Ottoman guards closing and barring its wooden doors, small coffee cups and a copper pot left on the low tables inside, lantern light, documentary reenactment photograph",ai_first=False),"hit"),
+ ("Coffeehouses quickly became the city's *social hubs*.",P("coffeehouse Istanbul 19th century engraving","GATHERING PLACE")),
  ("People who couldn't read came here to *hear the news*.",P("meddah storyteller Ottoman","THE STORYTELLER")),
  ("They were nicknamed *schools of wisdom*.",TAPE("SCHOOLS OF WISDOM")),
  ("But to the palace, they were nests of *gossip and rebellion*.",SPLIT("CHAT","REVOLT?","THE PALACE'S VIEW")),
