@@ -1,0 +1,90 @@
+import sys; sys.path.insert(0,'.')
+from series import *
+KAY="\n\nSources: Hacı Bekir company history, Britannica (Turkish delight), Türkiye Ministry of Culture and Tourism."
+FOL={"type":"icon","name":"eye","label":"FOLLOW · TURN ON NOTIFICATIONS"}
+TAGS=["#turkishdelight","#lokum","#istanbul","#ottoman","#history","#shorts"]
+AI_SHOP="small 18th century Ottoman confectionery shop in Istanbul's Bahcekapi, a confectioner in a turban and apron cutting pink and white Turkish delight cubes dusted with powdered sugar on a wooden counter, copper trays, warm window light, documentary reenactment photograph"
+AI_POT="huge copper cauldron of thick translucent Turkish delight mixture being stirred with a long wooden paddle in an old Ottoman confectionery workshop, steam, warm light, documentary photograph"
+AI_LAMP="a lone old Victorian street lamp glowing in a snowy pine forest at dusk, falling snow, magical quiet mood, cinematic photograph, no people"
+AI_SHIP="a 1920s passenger steamship docked in a harbor decorated with flags as a floating trade exhibition, crowds on the pier, sepia-toned documentary photograph"
+parts=[
+dict(title="The 250-Year-Old Candy Shop 🍬 Part 1 #shorts",desc="In 1777 Hacı Bekir came to Istanbul from Araç, Kastamonu, and opened a small confectionery in Bahçekapı; the firm still sells lokum in the same district today. Painter Amadeo Preziosi portrayed him in his shop."+KAY,tags=TAGS,
+ thumb={"lines":["SINCE","1777"],"red":1,"photo_search":"Turkish delight lokum"},
+ broll=["Turkish delight","lokum","Eminonu Istanbul","Turkish delight shop"],
+ beats=[
+ ("In Istanbul there's a sweet shop doing the same job for almost *250 years*.",P("Turkish delight lokum colorful","TURKISH DELIGHT"),"hit"),
+ ("The year is *1777*: a young confectioner arrives from Kastamonu.",MAP(pins=[{"at":"Kastamonu","label":"Araç"},{"at":"İstanbul","label":"Istanbul"}],route={"from":"Kastamonu","to":"İstanbul"},title="KASTAMONU › ISTANBUL")),
+ ("His name is *Bekir*, and he opens a tiny shop in Bahçekapı.",P("Haci Bekir shop","BAHÇEKAPI · 1777",ai=AI_SHOP,ai_first=True),"riser"),
+ ("After his pilgrimage to Mecca, everyone calls him *Hacı Bekir*.",DOC("RECORD","HACI BEKİR","1777","YEAR",sub="BAHÇEKAPI")),
+ ("His shop still stands in *Eminönü* today.",P("Haci Bekir Eminonu shop","HACI BEKİR · TODAY")),
+ ("The firm calls itself one of Türkiye's *oldest* companies.",RANK("1","HACI BEKİR","OLDEST COMPANIES")),
+ ("Italian painter *Amadeo Preziosi* painted him at work.",P("Amadeo Preziosi Istanbul watercolor","PREZIOSI · 1800s")),
+ ("In the window: rose, *pistachio*, plain.",P("Turkish delight pistachio","PISTACHIO DELIGHT")),
+ ("But the real secret is hidden in its *name*.",QM("LOKUM?")),
+ ("Part 2: what *lokum* really means.",T(["PART 2","THE SECRET","NAME"])),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="The Secret Meaning of 'Lokum' 🍬 Part 2 #shorts",desc="'Lokum' comes from the Arabic 'rahat al-hulkum', meaning 'comfort of the throat'. According to the Hacı Bekir firm, an English customer took lokum from Istanbul and sold it as 'Turkish Delight'; in French and Balkan languages it lives on as 'loukoum'."+KAY,tags=TAGS,
+ thumb={"lines":["COMFORT OF","THE THROAT"],"red":1,"photo_search":"Turkish delight rose"},
+ broll=["Turkish delight","lokum","Turkish delight rose","Istanbul Grand Bazaar sweets"],
+ beats=[
+ ("The word lokum means *comfort of the throat*.",P("Turkish delight rose powdered sugar","ROSE DELIGHT"),"hit"),
+ ("It comes from the Arabic *rahat al-hulkum*.",DOC("DICTIONARY","RAHAT AL-HULKUM","LOKUM","ROOT",sub="ARABIC › TURKISH")),
+ ("Over time it shrank to *rahat lokum*, then just lokum.",SPLIT("RAHAT","LOKUM","SHORTENED")),
+ ("But Europe came to know it by another name.",P("Grand Bazaar Istanbul sweets shop","GRAND BAZAAR")),
+ ("According to the firm, an *English* customer took boxes home from Istanbul.",P("19th century ship Istanbul Golden Horn","GOLDEN HORN · 1800s")),
+ ("And sold them as *Turkish Delight*.",SIGN("TURKISH DELIGHT","brown",tag="ENGLAND"),"riser"),
+ ("In France and the Balkans it's still *loukoum*.",MAP(pins=[{"at":"İstanbul","label":"Lokum"},{"at":[2.35,48.86],"label":"Loukoum"},{"at":[-0.12,51.5],"label":"Turkish Delight"}],view="wide",title="ONE SWEET, THREE NAMES")),
+ ("Greek, Bulgarian, Romanian... all share the *same root*.",TAPE("LOKUM · LOUKOUMI · LOCUM")),
+ ("Hazelnut, pistachio, *rosewater*: today there are hundreds of flavors.",P("Turkish delight assorted box","HUNDREDS OF FLAVORS")),
+ ("Part 3: the *sultan* who brought lokum to the palace.",T(["PART 3","THE PALACE","CONFECTIONER"])),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="He Became the Sultan's Confectioner 👑 Part 3 #shorts",desc="According to the firm's history, Hacı Bekir was made chief confectioner of the palace under Sultan Mahmud II and received an Ottoman order. Using starch instead of flour gave lokum its soft, translucent texture."+KAY,tags=TAGS,
+ thumb={"lines":["THE SULTAN'S","CANDY MAKER"],"red":1,"photo_search":"Mahmud II portrait"},
+ broll=["Topkapi Palace kitchens","Mahmud II","Turkish delight","Ottoman confectionery"],
+ beats=[
+ ("From a little candy shop all the way to the *palace*.",P("Topkapi Palace gate","TOPKAPI PALACE"),"hit"),
+ ("Hacı Bekir's lokum reached the table of *Sultan Mahmud II*.",P("Mahmud II portrait","SULTAN MAHMUD II")),
+ ("According to the firm, the sultan named him *chief confectioner*.",SIGN("CHIEF CONFECTIONER","brown",tag="PALACE")),
+ ("And honored him with an Ottoman *order*.",P("Ottoman order medal Nişan","OTTOMAN ORDER")),
+ ("His title Hacı comes from a pilgrimage between *1817 and 1820*.",DOC("RECORD","PILGRIMAGE","1817","YEAR",sub="THE TITLE HACI")),
+ ("Palace sweets were cooked in huge *kitchens*.",P("Topkapi Palace kitchens","PALACE KITCHENS")),
+ ("So what makes lokum so *soft*?",QM("SECRET?")),
+ ("The answer: *starch* instead of flour.",SPLIT("FLOUR","STARCH","THE SWITCH"),"riser"),
+ ("Sugar and starch are stirred for hours in *copper cauldrons*.",P("Turkish delight making cauldron","THE CAULDRON",ai=AI_POT,ai_first=True)),
+ ("The result: *translucent* cubes that melt in your mouth.",P("Turkish delight cubes close","TRANSLUCENT CUBES")),
+ ("Part 4: lokum comes home from Europe with *medals*.",T(["PART 4","GOLD","MEDALS"])),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="Turkish Delight Won a Medal in Vienna 🥇 Part 4 #shorts",desc="According to the firm, Hacı Bekir lokum won a silver medal at the 1873 Vienna World's Fair, and the medal became the logo of one of the first Ottoman trademarks; awards followed in Cologne 1888, Brussels 1897 and Paris 1906."+KAY,tags=TAGS,
+ thumb={"lines":["VIENNA","1873"],"red":1,"photo_search":"Weltausstellung 1873 Wien Rotunde"},
+ broll=["Vienna World Exhibition 1873","Turkish delight","Brussels 1897 exhibition","Paris 1900 exhibition"],
+ beats=[
+ ("One day, Istanbul's lokum competed in *Vienna*.",P("Weltausstellung 1873 Rotunde Wien","VIENNA WORLD'S FAIR"),"hit"),
+ ("The year: *1873*, the Vienna World's Fair.",DOC("RECORD","VIENNA WORLD'S FAIR","1873","YEAR",sub="SILVER MEDAL")),
+ ("According to the firm, lokum won a *silver medal* there.",P("silver medal 1873 Vienna exhibition","1873 MEDAL")),
+ ("The medal became the logo of one of the first Ottoman *trademarks*.",TAPE("AN EARLY BRAND")),
+ ("More awards followed: *Cologne 1888*.",MAP(pins=[{"at":"İstanbul","label":"Istanbul"},{"at":[16.37,48.21],"label":"Vienna 1873"},{"at":[6.96,50.94],"label":"Cologne 1888"},{"at":[4.35,50.85],"label":"Brussels 1897"},{"at":[2.35,48.86],"label":"Paris 1906"}],view="wide",title="THE MEDAL ROAD"),"riser"),
+ ("Gold medals in *Brussels 1897* and Paris 1906.",POD("HACI BEKİR",others=["VIENNA","BRUSSELS"])),
+ ("Lokum was also sold at the *Chicago 1893* World's Fair.",P("World's Columbian Exposition 1893 Chicago","CHICAGO · 1893")),
+ ("In 1926 it toured on a *floating fair* aboard the steamer Karadeniz for 90 days.",P("Karadeniz vapuru 1926","FLOATING FAIR · 1926",ai=AI_SHIP,ai_first=True)),
+ ("And it landed in Europe's *candy shop windows*.",P("Turkish delight shop window","SHOP WINDOW")),
+ ("A Turkish sweet became one of the world's *early brands*.",SIGN("HACI BEKİR","brown",tag="1777")),
+ ("Part 5: the *fairy tale* that made it world famous.",T(["PART 5","ENCHANTED","DELIGHT"])),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="The Enchanted Turkish Delight of Narnia 🦁 Part 5 #shorts",desc="In C. S. Lewis's 'The Lion, the Witch and the Wardrobe' (1950), Edmund betrays his siblings for the White Witch's enchanted Turkish Delight, introducing the sweet to millions of children. In Türkiye, Safranbolu and Afyon have their own famous lokum."+KAY,tags=TAGS,
+ thumb={"lines":["ENCHANTED","DELIGHT"],"red":1,"photo_search":"Turkish delight powdered sugar"},
+ broll=["Turkish delight","Safranbolu","Afyonkarahisar","lokum"],
+ beats=[
+ ("One of the world's most famous fairy tales features *Turkish Delight*.",P("snowy forest lamp post","AN ENCHANTED FOREST",ai=AI_LAMP,ai_first=True),"hit"),
+ ("C. S. Lewis, *1950*: The Lion, the Witch and the Wardrobe.",DOC("RECORD","THE LION, THE WITCH AND THE WARDROBE","1950","YEAR",sub="C. S. LEWIS")),
+ ("Edmund betrays his siblings for the witch's *enchanted* Turkish Delight.",TAPE("ENCHANTED DELIGHT")),
+ ("Millions of kids wondered what this *magical sweet* tasted like.",P("Turkish delight powdered sugar plate","TURKISH DELIGHT"),"riser"),
+ ("In Türkiye, many towns have their *own* lokum.",MAP(pins=[{"at":"İstanbul","label":"Hacı Bekir"},{"at":"Karabük","label":"Safranbolu"},{"at":"Afyonkarahisar","label":"Clotted cream"}],title="THE LOKUM MAP")),
+ ("In *Safranbolu*, it's the symbol of the old bazaar.",P("Safranbolu old town","SAFRANBOLU")),
+ ("In Afyon, it's filled with *clotted cream*.",P("Afyon kaymak lokum","AFYON · KAYMAK")),
+ ("On holidays, guests are greeted *first* with lokum.",P("Turkish delight served with Turkish coffee","HOSPITALITY")),
+ ("That's the series! Your favorite: *rose or pistachio*? Tell us in the comments.",SPLIT("ROSE","PISTACHIO","YOUR PICK?")),
+ ("*Follow* for the next series.",FOL)]),
+]
+build("S021e_turkish_delight_en","Series: The 250-Year Secret of Turkish Delight (EN)","HIDDEN TÜRKİYE","dosya",["Turkish delight","Istanbul","lokum"],parts,"The Secret of Turkish Delight",
+      lang="en",voice={"engine":"edge","speaker":"christopher","rate":"+0%","pitch":"-2Hz"},logo={"brand":"HIDDEN TÜRKİYE","mono":"HT"},
+      tail=lambda k,n: f"\n\nSeries: The Secret of Turkish Delight — Part {k}/{n}. Watch all parts on the channel.")

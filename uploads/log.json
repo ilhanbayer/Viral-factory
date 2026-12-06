@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 14,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4"
+   "uploads": 18,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5"
   }
  },
  "uploaded": {
@@ -450,7 +450,8 @@
    "video-13-S011e_tarsus_en_part4": "GTiPxmAQwyE",
    "video-13-S011e_tarsus_en_part5": "Xp1ybgtucYE",
    "video-14-S012e_troy_en_part1": "XzlSBUvWnp8",
-   "video-14-S012e_troy_en_part2": "WSbyNtSQN2Y"
+   "video-14-S012e_troy_en_part2": "WSbyNtSQN2Y",
+   "video-14-S012e_troy_en_part3": "pi3z3CISNCs"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -501,6 +502,11 @@
    "subscribers": 0,
    "views": 1794,
    "videos": 18
+  },
+  "stats_2026-12-06": {
+   "subscribers": 0,
+   "views": 1920,
+   "videos": 19
   }
  },
  "tr_channel": {
@@ -536,7 +542,8 @@
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part1": "3NnNsskT0rA",
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part2": "RpGdEKhe5FY",
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part3": "vLBwunxCsAs",
-   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part4": "qxxZqA4v1uA"
+   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part4": "qxxZqA4v1uA",
+   "video-13-S011_dunyaya_turkiyeden_yayilanlar_part5": "bjS_bgNbzc4"
   },
   "zapier_pending": [
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part5..6 (YouTube, sırayla)",
@@ -548,6 +555,11 @@
    "subscribers": 53,
    "views": 36803,
    "videos": 70
+  },
+  "stats_2026-12-06": {
+   "subscribers": 53,
+   "views": 39357,
+   "videos": 74
   }
  },
  "note_yon": "26 Kas: kullanıcı isteği — Shorts dikey, normal videolar gerçek yatay (yatay.yml). Eski birlestir.yml çıktıları (Tarsus TR vK2BinGNMCM, Göbekli Tepe EN VHKSKHNlxus) dikey görünümlü yayınlandı.",
@@ -586,8 +598,9 @@
   "S015_ayasofya (video-32/34)": "B1 9,0 · B2 9,1 · B3 9,0 · B4 9,0 (video-34: AI terleyen sütun kancası) · B5 9,0 — DİZİ ONAYLI (B4 video-34'ten)",
   "S017_efes (video-35)": "TR B1 9,0 · B2 9,1 · B3 9,0 · B4 9,0 · B5 9,0 / EN 9,0 — ONAYLI",
   "S018_topkapi (video-36)": "video-37 ile değiştirildi",
-  "S018_topkapi (video-37)": "TR/EN B1 9,0 · B2 9,0 (gerçek Osmanlı tahta kaşık fotoğrafı) · B3 9,0 · B4 9,0 · B5 9,0 (harita başlığı düzeldi) — ONAYLI; dağıtım sırası bekliyor"
+  "S018_topkapi (video-37)": "TR/EN B1 9,0 · B2 9,0 (gerçek Osmanlı tahta kaşık fotoğrafı) · B3 9,0 · B4 9,0 · B5 9,0 (harita başlığı düzeldi) — ONAYLI; dağıtım sırası bekliyor",
+  "S019_turk_kahvesi (video-38)": "TR B1 8,8 · B2 8,7 · B3 8,3 · B4 8,6 · B5 8,6 — PAYLAŞILMADI; düzeltilip yeniden üretiliyor (6 Ara)"
  },
  "note_zapier_pace": "Aralık: 4 Ara sonrası 34 çağrı / 27 gün. TR YouTube günde 1 (gün aşırı), EN find_channel + 2 yükleme gün aşırı; bütçe yetmezse TR öncelikli.",
- "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor)."
+ "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı."
 }
