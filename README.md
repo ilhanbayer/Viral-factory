@@ -4,9 +4,9 @@
 
 **363 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** kuyruk boş
+**Sıradaki konular:** Dizi: Lokumun 250 Yıllık Sırrı → Series: The 250-Year Secret of Turkish Delight (EN) → Dizi: Ağrı Dağı'nın Sırları → Series: Secrets of Mount Ararat (EN)
 
-Zapier yükleme çağrısı (toplam): 63 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 64 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|
