@@ -491,14 +491,13 @@ def draw_rank(img, show, t, dur, W, H, u):
         else:
             ln = (260 + (i * 97) % 300) * u
             d.rounded_rectangle((150 * u, y - 24 * u, 150 * u + ln, y + 24 * u), radius=int(6 * u), fill=(58, 56, 58, int(255 * a)))
-    if show.get("title"):
-        d.rectangle((0, 0, W, H * 0.165), fill=PAL["char"] + (255,))
-        f = _fit(d, ST.up(show["title"]), 46 * u, W * 0.9, 900)
-        d.text((W / 2, H * 0.14), ST.up(show["title"]), font=f, fill=PAL["yellow"] + (255,), anchor="mm")
+    # 7 Ara: başlık artık üst marka bandını kapatan koyu şerit + küçük yazı değil; harita/grafik başlığıyla
+    # aynı güvenli konumda (%15,5 H, genişlik %74) büyük sarı başlık -> zoom darbesinde üst bantla çakışmaz.
+    _title(d, show, t, W, H, u)
 
 
 def _draw_rank_medal(img, d, show, pos, t, dur, W, H, u):
-    cx, cy = W / 2, H * 0.44
+    cx, cy = W / 2, H * 0.40   # 7 Ara: madalya ve ad rozeti yukarı alındı; altyazı (~%75 H) rozetin üstüne binmesin
     a = ST.cl(t / 0.25)
     pop = 1.0 + 0.18 * math.sin(min(1.0, t / 0.35) * math.pi) + 0.03 * math.sin(t * 5)
     r = 190 * u * pop * ST.eo(a)
@@ -515,14 +514,13 @@ def _draw_rank_medal(img, d, show, pos, t, dur, W, H, u):
     if b > 0:
         nm = ST.up(show.get("name", ""))
         f = _fit(d, nm, 84 * u, W * 0.86, 900)
-        y = H * 0.70 + (1 - ST.eo(b)) * 60 * u
+        y = H * 0.62 + (1 - ST.eo(b)) * 60 * u
         bw = d.textlength(nm, font=f) + 70 * u
         d.rounded_rectangle((cx - bw / 2, y - 62 * u, cx + bw / 2, y + 62 * u), radius=int(10 * u), fill=PAL["teal"] + (int(255 * b),))
         d.text((cx, y), nm, font=f, fill=(16, 30, 30, int(255 * b)), anchor="mm")
-    if show.get("title"):
-        d.rectangle((0, 0, W, H * 0.165), fill=PAL["char"] + (255,))
-        f = _fit(d, ST.up(show["title"]), 46 * u, W * 0.9, 900)
-        d.text((W / 2, H * 0.14), ST.up(show["title"]), font=f, fill=PAL["yellow"] + (255,), anchor="mm")
+    # 7 Ara: başlık artık üst marka bandını kapatan koyu şerit + küçük yazı değil; harita/grafik başlığıyla
+    # aynı güvenli konumda (%15,5 H, genişlik %74) büyük sarı başlık -> zoom darbesinde üst bantla çakışmaz.
+    _title(d, show, t, W, H, u)
 
 
 # ------------------------------------------------------------------ piktogram oranı

@@ -351,9 +351,10 @@
      "say": "That pose became a worldwide *meme*.",
      "show": {
       "type": "photo",
-      "search": "cat sitting relaxed street",
+      "search": "Tombili cat Kadikoy",
       "label": "THE FAMOUS POSE",
-      "extra": 2
+      "extra": 2,
+      "ai": "documentary photo of a chubby grey and white tabby street cat sitting upright like a human, leaning back against a stone curb on an Istanbul sidewalk, one front paw resting on the curb, relaxed face, daylight, no people"
      }
     },
     {
@@ -443,9 +444,9 @@
    },
    "broll": [
     "Tombili statue",
-    "Kadikoy",
-    "Kadikoy street",
-    "cat sitting street"
+    "Kadikoy cat",
+    "Istanbul street cat",
+    "cat Kadikoy"
    ],
    "publish": {
     "title": "Istanbul Built a Statue for This Cat 🗿 Part 3 #shorts",
@@ -536,9 +537,11 @@
      "say": "So a university in Van opened a *Van Cat House*.",
      "show": {
       "type": "photo",
-      "search": "Van cat house university",
+      "search": "Turkish Van cat white",
       "label": "THE VAN CAT HOUSE",
-      "extra": 2
+      "extra": 2,
+      "ai": "documentary photo of a cat breeding centre at a university campus in eastern Turkey: a low modern building with a fenced grassy garden where several pure white long-haired Turkish Van cats with odd eyes rest and play, no people, no text",
+      "ai_first": true
      }
     },
     {
@@ -558,7 +561,9 @@
       "type": "photo",
       "search": "Van cat statue",
       "label": "VAN · CAT STATUE",
-      "extra": 2
+      "extra": 2,
+      "ai": "documentary photo of a large white stone sculpture of a Turkish Van mother cat with a kitten on a tall pedestal at a city roundabout in Van, Turkey, blue sky, cars blurred, no text",
+      "ai_first": true
      }
     },
     {
@@ -651,7 +656,7 @@
       "search": "17th century traveler white cat",
       "label": "THE JOURNEY WEST",
       "extra": 2,
-      "ai": "a 17th century European traveler in a feathered hat and cloak holding a white long-haired Angora cat aboard a wooden sailing ship, warm sunset, documentary reenactment",
+      "ai": "close-up documentary still of a pure white long-haired Angora cat sitting in an open wicker basket on the wooden deck of an old 17th century sailing ship, coiled ropes and canvas sails behind, warm golden light, the cat fills the frame, no people",
       "ai_first": true
      },
      "sfx": "riser"
@@ -663,7 +668,7 @@
       "search": "aristocrat white cat painting",
       "label": "NOBLE HOMES",
       "extra": 2,
-      "ai": "an elegant 18th century French salon with a white long-haired Angora cat resting on a silk cushion beside a harpsichord, candle light, oil painting style documentary still",
+      "ai": "close-up of a pure white long-haired Angora cat lying on a red velvet cushion in a gilded 18th century French palace room, crystal chandelier softly blurred behind, candle light, the cat fills the frame, no people",
       "ai_first": true
      }
     },
@@ -739,8 +744,8 @@
    "broll": [
     "Turkish Angora",
     "Angora cat white",
-    "Ankara",
-    "white cat"
+    "Turkish Angora cat",
+    "white long-haired cat"
    ],
    "publish": {
     "title": "The Turkish Cat That Conquered Europe 👑 Part 5 #shorts",
