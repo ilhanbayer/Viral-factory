@@ -57,7 +57,7 @@
       "search": "Haci Bekir shop",
       "label": "BAHÇEKAPI · 1777",
       "extra": 2,
-      "ai": "small 18th century Ottoman confectionery shop in Istanbul's Bahcekapi, a confectioner in a turban and apron cutting pink and white Turkish delight cubes dusted with powdered sugar on a wooden counter, copper trays, warm window light, documentary reenactment photograph",
+      "ai": "small 18th century Ottoman confectionery shop in Istanbul's Bahcekapi, a bearded middle-aged Ottoman man confectioner in a white turban and apron cutting pink and white Turkish delight cubes dusted with powdered sugar on a wooden counter, copper trays, warm window light, documentary reenactment photograph",
       "ai_first": true
      },
      "sfx": "riser"
@@ -211,7 +211,9 @@
       "type": "photo",
       "search": "19th century ship Istanbul Golden Horn",
       "label": "GOLDEN HORN · 1800s",
-      "extra": 2
+      "extra": 2,
+      "ai": "sepia 19th century documentary photograph of wooden sailing ships and an early steamer moored in Istanbul's Golden Horn, porters carrying wooden crates onto the deck, mosque domes and minarets in the background",
+      "ai_first": true
      }
     },
     {
@@ -521,13 +523,6 @@
          50.94
         ],
         "label": "Cologne 1888"
-       },
-       {
-        "at": [
-         4.35,
-         50.85
-        ],
-        "label": "Brussels 1897"
        },
        {
         "at": [

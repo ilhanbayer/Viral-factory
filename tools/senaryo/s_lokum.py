@@ -2,7 +2,7 @@ import sys; sys.path.insert(0,'.')
 from series import *
 TAGS=["#lokum","#hacıbekir","#istanbul","#osmanlı","#ilginçbilgiler","#shorts"]
 KAY="\n\nKaynak: Hacı Bekir firma tarihçesi, Britannica (Turkish delight), Kültür ve Turizm Bakanlığı."
-AI_SHOP="small 18th century Ottoman confectionery shop in Istanbul's Bahcekapi, a confectioner in a turban and apron cutting pink and white Turkish delight cubes dusted with powdered sugar on a wooden counter, copper trays, warm window light, documentary reenactment photograph"
+AI_SHOP="small 18th century Ottoman confectionery shop in Istanbul's Bahcekapi, a bearded middle-aged Ottoman man confectioner in a white turban and apron cutting pink and white Turkish delight cubes dusted with powdered sugar on a wooden counter, copper trays, warm window light, documentary reenactment photograph"
 AI_POT="huge copper cauldron of thick translucent Turkish delight mixture being stirred with a long wooden paddle in an old Ottoman confectionery workshop, steam, warm light, documentary photograph"
 AI_LAMP="a lone old Victorian street lamp glowing in a snowy pine forest at dusk, falling snow, magical quiet mood, cinematic photograph, no people"
 parts=[
@@ -29,7 +29,7 @@ dict(title="Lokum Kelimesinin Gizli Anlamı 🍬 Bölüm 2 #shorts",desc="'Lokum
  ("Arapça *rahat-ül hulkum* sözünden geliyor.",DOC("SÖZLÜK","RAHAT-ÜL HULKUM","LOKUM","KÖKÜ",sub="ARAPÇA › TÜRKÇE")),
  ("Zamanla kısalıp *rahatlokum*, sonra lokum oldu.",SPLIT("RAHAT","LOKUM","KISALDI")),
  ("Avrupa onu başka bir adla tanıdı.",P("Grand Bazaar Istanbul sweets shop","KAPALIÇARŞI")),
- ("Firmanın anlattığına göre bir *İngiliz* müşteri İstanbul'dan lokum götürdü.",P("19th century ship Istanbul Golden Horn","HALİÇ · 1800'LER")),
+ ("Firmanın anlattığına göre bir *İngiliz* müşteri İstanbul'dan lokum götürdü.",P("19th century ship Istanbul Golden Horn","HALİÇ · 1800'LER",ai="sepia 19th century documentary photograph of wooden sailing ships and an early steamer moored in Istanbul's Golden Horn, porters carrying wooden crates onto the deck, mosque domes and minarets in the background",ai_first=True)),
  ("Ve onu *Turkish Delight* adıyla sattı: Türk lezzeti.",SIGN("TURKISH DELIGHT","brown",tag="İNGİLTERE"),"riser"),
  ("Fransa ve Balkanlarda ise adı *loukoum*.",MAP(pins=[{"at":"İstanbul","label":"Lokum"},{"at":[2.35,48.86],"label":"Loukoum"},{"at":[-0.12,51.5],"label":"Turkish Delight"}],view="wide",title="BİR TATLI, ÜÇ AD")),
  ("Yunanca, Bulgarca, Rumence... hepsinde *aynı kök*.",TAPE("LOKUM · LOUKOUMI · LOKUM")),
@@ -60,7 +60,7 @@ dict(title="Lokum Viyana'da Madalya Kazandı 🥇 Bölüm 4 #shorts",desc="Firma
  ("Yıl *1873*: Viyana Dünya Sergisi.",DOC("KAYIT","VİYANA SERGİSİ","1873","YILI",sub="GÜMÜŞ MADALYA")),
  ("Firmaya göre lokum burada *gümüş madalya* aldı.",P("silver medal 1873 Vienna exhibition","1873 MADALYASI")),
  ("Madalya, ilk Osmanlı *ticari markalarından* birinin logosu oldu.",TAPE("İLK MARKALARDAN")),
- ("Ödüller sürdü: *Köln 1888*.",MAP(pins=[{"at":"İstanbul","label":"İstanbul"},{"at":[16.37,48.21],"label":"Viyana 1873"},{"at":[6.96,50.94],"label":"Köln 1888"},{"at":[4.35,50.85],"label":"Brüksel 1897"},{"at":[2.35,48.86],"label":"Paris 1906"}],view="wide",title="MADALYA YOLU"),"riser"),
+ ("Ödüller sürdü: *Köln 1888*.",MAP(pins=[{"at":"İstanbul","label":"İstanbul"},{"at":[16.37,48.21],"label":"Viyana 1873"},{"at":[6.96,50.94],"label":"Köln 1888"},{"at":[2.35,48.86],"label":"Paris 1906"}],view="wide",title="MADALYA YOLU"),"riser"),
  ("*Brüksel 1897* ve Paris 1906'da altın madalyalar.",POD("HACI BEKİR",others=["VİYANA","BRÜKSEL"])),
  ("Lokum, *Chicago 1893* fuarında da tezgâha çıktı.",P("World's Columbian Exposition 1893 Chicago","CHICAGO · 1893")),
  ("1926'da *Karadeniz vapurunda* 90 gün süren yüzen bir fuarda sergilendi.",P("Karadeniz vapuru 1926","YÜZEN FUAR · 1926",ai="a 1920s passenger steamship docked in a harbor decorated with flags as a floating trade exhibition, crowds on the pier, sepia-toned documentary photograph",ai_first=True)),

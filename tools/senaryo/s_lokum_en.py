@@ -3,7 +3,7 @@ from series import *
 KAY="\n\nSources: Hacı Bekir company history, Britannica (Turkish delight), Türkiye Ministry of Culture and Tourism."
 FOL={"type":"icon","name":"eye","label":"FOLLOW · TURN ON NOTIFICATIONS"}
 TAGS=["#turkishdelight","#lokum","#istanbul","#ottoman","#history","#shorts"]
-AI_SHOP="small 18th century Ottoman confectionery shop in Istanbul's Bahcekapi, a confectioner in a turban and apron cutting pink and white Turkish delight cubes dusted with powdered sugar on a wooden counter, copper trays, warm window light, documentary reenactment photograph"
+AI_SHOP="small 18th century Ottoman confectionery shop in Istanbul's Bahcekapi, a bearded middle-aged Ottoman man confectioner in a white turban and apron cutting pink and white Turkish delight cubes dusted with powdered sugar on a wooden counter, copper trays, warm window light, documentary reenactment photograph"
 AI_POT="huge copper cauldron of thick translucent Turkish delight mixture being stirred with a long wooden paddle in an old Ottoman confectionery workshop, steam, warm light, documentary photograph"
 AI_LAMP="a lone old Victorian street lamp glowing in a snowy pine forest at dusk, falling snow, magical quiet mood, cinematic photograph, no people"
 AI_SHIP="a 1920s passenger steamship docked in a harbor decorated with flags as a floating trade exhibition, crowds on the pier, sepia-toned documentary photograph"
@@ -31,7 +31,7 @@ dict(title="The Secret Meaning of 'Lokum' 🍬 Part 2 #shorts",desc="'Lokum' com
  ("It comes from the Arabic *rahat al-hulkum*.",DOC("DICTIONARY","RAHAT AL-HULKUM","LOKUM","ROOT",sub="ARABIC › TURKISH")),
  ("Over time it shrank to *rahat lokum*, then just lokum.",SPLIT("RAHAT","LOKUM","SHORTENED")),
  ("But Europe came to know it by another name.",P("Grand Bazaar Istanbul sweets shop","GRAND BAZAAR")),
- ("According to the firm, an *English* customer took boxes home from Istanbul.",P("19th century ship Istanbul Golden Horn","GOLDEN HORN · 1800s")),
+ ("According to the firm, an *English* customer took boxes home from Istanbul.",P("19th century ship Istanbul Golden Horn","GOLDEN HORN · 1800s",ai="sepia 19th century documentary photograph of wooden sailing ships and an early steamer moored in Istanbul's Golden Horn, porters carrying wooden crates onto the deck, mosque domes and minarets in the background",ai_first=True)),
  ("And sold them as *Turkish Delight*.",SIGN("TURKISH DELIGHT","brown",tag="ENGLAND"),"riser"),
  ("In France and the Balkans it's still *loukoum*.",MAP(pins=[{"at":"İstanbul","label":"Lokum"},{"at":[2.35,48.86],"label":"Loukoum"},{"at":[-0.12,51.5],"label":"Turkish Delight"}],view="wide",title="ONE SWEET, THREE NAMES")),
  ("Greek, Bulgarian, Romanian... all share the *same root*.",TAPE("LOKUM · LOUKOUMI · LOCUM")),
@@ -62,7 +62,7 @@ dict(title="Turkish Delight Won a Medal in Vienna 🥇 Part 4 #shorts",desc="Acc
  ("The year: *1873*, the Vienna World's Fair.",DOC("RECORD","VIENNA WORLD'S FAIR","1873","YEAR",sub="SILVER MEDAL")),
  ("According to the firm, lokum won a *silver medal* there.",P("silver medal 1873 Vienna exhibition","1873 MEDAL")),
  ("The medal became the logo of one of the first Ottoman *trademarks*.",TAPE("AN EARLY BRAND")),
- ("More awards followed: *Cologne 1888*.",MAP(pins=[{"at":"İstanbul","label":"Istanbul"},{"at":[16.37,48.21],"label":"Vienna 1873"},{"at":[6.96,50.94],"label":"Cologne 1888"},{"at":[4.35,50.85],"label":"Brussels 1897"},{"at":[2.35,48.86],"label":"Paris 1906"}],view="wide",title="THE MEDAL ROAD"),"riser"),
+ ("More awards followed: *Cologne 1888*.",MAP(pins=[{"at":"İstanbul","label":"Istanbul"},{"at":[16.37,48.21],"label":"Vienna 1873"},{"at":[6.96,50.94],"label":"Cologne 1888"},{"at":[2.35,48.86],"label":"Paris 1906"}],view="wide",title="THE MEDAL ROAD"),"riser"),
  ("Gold medals in *Brussels 1897* and Paris 1906.",POD("HACI BEKİR",others=["VIENNA","BRUSSELS"])),
  ("Lokum was also sold at the *Chicago 1893* World's Fair.",P("World's Columbian Exposition 1893 Chicago","CHICAGO · 1893")),
  ("In 1926 it toured on a *floating fair* aboard the steamer Karadeniz for 90 days.",P("Karadeniz vapuru 1926","FLOATING FAIR · 1926",ai=AI_SHIP,ai_first=True)),
