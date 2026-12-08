@@ -4,9 +4,9 @@
 
 **373 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** Dizi: Ağrı Dağı'nın Sırları → Series: Secrets of Mount Ararat (EN)
+**Sıradaki konular:** Dizi: Lokumun 250 Yıllık Sırrı → Series: The 250-Year Secret of Turkish Delight (EN) → Dizi: Ağrı Dağı'nın Sırları → Series: Secrets of Mount Ararat (EN) → Dizi: Galata Kulesi'nin Sırları → Series: Secrets of Galata Tower (EN)
 
-Zapier yükleme çağrısı (toplam): 64 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 67 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|
