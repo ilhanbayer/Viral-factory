@@ -1,0 +1,785 @@
+{
+ "id": "S023e_galata_tower_en",
+ "format": "story",
+ "title": "Series: Secrets of Galata Tower (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Galata Tower",
+  "Istanbul",
+  "Golden Horn"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Istanbul's most famous tower was *not built by the Turks*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower Istanbul sunset",
+      "label": "GALATA TOWER",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The year was *1348*, and Genoese merchants raised it.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "GALATA TOWER",
+      "value": "1348",
+      "unit": "YEAR",
+      "sub": "GENOA"
+     }
+    },
+    {
+     "say": "Galata was then a walled *Genoese* trading colony.",
+     "show": {
+      "type": "photo",
+      "search": "Genoese Galata colony medieval",
+      "label": "GENOESE GALATA",
+      "extra": 2,
+      "ai": "medieval 14th century Genoese walled trading colony of Galata on a hill above the Golden Horn, a tall round stone tower with a conical roof rising above the walls, wooden merchant galleys in the harbor, documentary reenactment painting, realistic",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Its name was Latin: *Christea Turris*, the Tower of Christ.",
+     "show": {
+      "type": "sign",
+      "text": "CHRISTEA TURRIS",
+      "style": "brown",
+      "tag": "TOWER OF CHRIST"
+     }
+    },
+    {
+     "say": "It guarded a *trade network* stretching from Genoa to Istanbul.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         8.93,
+         44.41
+        ],
+        "label": "Genoa"
+       },
+       {
+        "at": "İstanbul",
+        "label": "Galata"
+       }
+      ],
+      "route": {
+       "from": [
+        8.93,
+        44.41
+       ],
+       "to": "İstanbul"
+      },
+      "view": "wide",
+      "title": "GENOA › GALATA"
+     }
+    },
+    {
+     "say": "When finished, it was the *tallest* building in the city.",
+     "show": {
+      "type": "rank",
+      "pos": "1",
+      "name": "GALATA TOWER",
+      "title": "TALLEST · 1348"
+     }
+    },
+    {
+     "say": "Today it stands *62.59 meters* tall.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower from below",
+      "label": "62.59 METERS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Its walls are a massive *3.75 meters* thick.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower stone wall closeup",
+      "label": "3.75 M WALLS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And the hill is high: the tower starts *61 meters* above sea level.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower Golden Horn view",
+      "label": "GALATA HILL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "But what made it legendary was *one man*.",
+     "show": {
+      "type": "qmark",
+      "word": "WHO?"
+     }
+    },
+    {
+     "say": "In Part 2: the man who *jumped with wings*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "THE WINGED",
+       "MAN"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "BUILT",
+     "IN 1348"
+    ],
+    "red": 1,
+    "photo_search": "Galata Tower Istanbul"
+   },
+   "broll": [
+    "Galata Tower",
+    "Galata Istanbul",
+    "Golden Horn Istanbul",
+    "Karakoy Istanbul"
+   ],
+   "publish": {
+    "title": "Istanbul's Most Famous Tower Isn't Turkish 🏰 Part 1 #shorts",
+    "description": "Galata Tower was built in 1348 by the Genoese as 'Christea Turris' (Tower of Christ) and was the tallest building in the city. Today it stands 62.59 m tall with walls 3.75 m thick.\n\nSources: Wikipedia (Galata Tower), Turkish General Directorate of Foundations, Hürriyet Daily News, Evliya Çelebi's Book of Travels.\n\nSeries: Secrets of Galata Tower — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#galatatower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "A man flew from this tower *to Asia*... according to legend.",
+     "show": {
+      "type": "photo",
+      "search": "Hezarfen flight Galata",
+      "label": "HEZARFEN",
+      "extra": 2,
+      "ai": "17th century Ottoman man in a kaftan gliding with large handmade wooden-and-cloth bird wings over the Bosphorus strait, Istanbul skyline with mosques and minarets below, dramatic sky, realistic documentary reenactment photograph, wide shot",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "His name: *Hezarfen Ahmed Çelebi*, the man of a thousand sciences.",
+     "show": {
+      "type": "sign",
+      "text": "HEZARFEN",
+      "style": "brown",
+      "tag": "1,000 SCIENCES"
+     }
+    },
+    {
+     "say": "He first studied the *wings of eagles*.",
+     "show": {
+      "type": "photo",
+      "search": "eagle wings spread flight",
+      "label": "EAGLE WINGS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Then he built *wings* of his own and climbed the tower.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower top balcony",
+      "label": "THE TOP",
+      "extra": 2
+     }
+    },
+    {
+     "say": "With the wind behind him, he glided over the *Bosphorus*.",
+     "show": {
+      "type": "photo",
+      "search": "Bosphorus aerial Istanbul",
+      "label": "BOSPHORUS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And landed in *Üsküdar*, at Doğancılar.",
+     "show": {
+      "type": "photo",
+      "search": "Uskudar Istanbul waterfront",
+      "label": "ÜSKÜDAR",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "About *3.5 kilometers*, from one continent to another.",
+     "show": {
+      "type": "split",
+      "top": "EUROPE",
+      "bottom": "ASIA",
+      "badge": "3.5 KM"
+     }
+    },
+    {
+     "say": "Our only source is the traveler *Evliya Çelebi*.",
+     "show": {
+      "type": "photo",
+      "search": "Evliya Celebi",
+      "label": "EVLİYA ÇELEBİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Reportedly, Sultan Murad IV gave him a purse of *gold*...",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman gold coins pouch",
+      "label": "A PURSE OF GOLD",
+      "extra": 2,
+      "ai": "17th century Ottoman palace courtyard, a sultan's servant handing a small leather pouch of gold coins to a kneeling man in a kaftan, Topkapi style arcades, warm light, realistic documentary reenactment painting, faces not in close-up"
+     }
+    },
+    {
+     "say": "...then called him dangerous and exiled him to *Algeria*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Istanbul"
+       },
+       {
+        "at": [
+         3.06,
+         36.75
+        ],
+        "label": "Algiers"
+       }
+      ],
+      "route": {
+       "from": "İstanbul",
+       "to": [
+        3.06,
+        36.75
+       ]
+      },
+      "view": "wide",
+      "title": "EXILE"
+     }
+    },
+    {
+     "say": "In Part 3: why the tower became a *prison*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "TOWER",
+       "PRISON"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "EUROPE",
+     "TO ASIA?"
+    ],
+    "red": 1,
+    "photo_search": "Hezarfen Ahmed Celebi"
+   },
+   "broll": [
+    "Galata Tower",
+    "Bosphorus Istanbul",
+    "Uskudar Istanbul",
+    "Galata Tower view"
+   ],
+   "publish": {
+    "title": "The Man Who Flew From Galata Tower 🪽 Part 2 #shorts",
+    "description": "According to Evliya Çelebi, Hezarfen Ahmed Çelebi leapt from Galata Tower with wings in the 1630s (1638 per most accounts) and landed in Doğancılar, Üsküdar. Reportedly Sultan Murad IV rewarded him with gold, then exiled him to Algeria. Historians doubt the story.\n\nSources: Wikipedia (Galata Tower), Turkish General Directorate of Foundations, Hürriyet Daily News, Evliya Çelebi's Book of Travels.\n\nSeries: Secrets of Galata Tower — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#galatatower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "For centuries this tower *saved Istanbul from fire*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower night lights",
+      "label": "GALATA AT NIGHT",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1453*: Istanbul fell, and the Genoese surrendered Galata.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "GALATA SURRENDERS",
+      "value": "1453",
+      "unit": "YEAR",
+      "sub": "CONQUEST"
+     }
+    },
+    {
+     "say": "The tower was *not demolished*; it got a new job.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower medieval stone",
+      "label": "OLD STONES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "For a while, it was a *prison*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman prison cell old",
+      "label": "PRISON",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Its real mission came in *1717*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "FIRE TOWER",
+      "value": "1717",
+      "unit": "YEAR",
+      "sub": "WATCH"
+     }
+    },
+    {
+     "say": "The city was full of *wooden houses*; one spark could burn whole districts.",
+     "show": {
+      "type": "photo",
+      "search": "Istanbul old wooden houses",
+      "label": "WOODEN ISTANBUL",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Watchmen scanned the skyline for *smoke*, day and night.",
+     "show": {
+      "type": "photo",
+      "search": "fire watch Galata Tower night",
+      "label": "FIRE WATCH",
+      "extra": 2,
+      "ai": "night view from the top of an old stone tower over a 19th century city of wooden houses, a large fire glowing orange in the distance, a watchman in an Ottoman uniform pointing toward the flames, realistic documentary reenactment photograph",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "When they saw fire, a *drum* sounded the alarm.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman drum lantern tower",
+      "label": "FIRE!",
+      "extra": 2,
+      "ai": "close-up of a large old Ottoman drum and a brass lantern on a stone parapet of a watchtower at dusk, city rooftops below, realistic documentary photograph, no people",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "But the tower burned too: in *1794* its stairs were badly damaged.",
+     "show": {
+      "type": "tape",
+      "text": "FIRE OF 1794 · FIRE OF 1794"
+     }
+    },
+    {
+     "say": "Another fire in *1831*, another restoration.",
+     "show": {
+      "type": "split",
+      "top": "1794",
+      "bottom": "1831",
+      "badge": "TWO FIRES"
+     }
+    },
+    {
+     "say": "In Part 4: how the tower *lost its hat*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "THE LOST",
+       "ROOF"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "FIRE!",
+     "FIRE!"
+    ],
+    "red": 1,
+    "photo_search": "Galata Tower night"
+   },
+   "broll": [
+    "Galata Tower",
+    "Galata Tower night",
+    "Istanbul old wooden houses",
+    "Galata Istanbul street"
+   ],
+   "publish": {
+    "title": "Galata Tower Became a Prison 🔥 Part 3 #shorts",
+    "description": "After 1453 the Genoese colony was dissolved; the tower survived and became a prison. From 1717 the Ottomans used it as a fire-watch tower; fires in 1794 and 1831 damaged the tower itself.\n\nSources: Wikipedia (Galata Tower), Turkish General Directorate of Foundations, Hürriyet Daily News, Evliya Çelebi's Book of Travels.\n\nSeries: Secrets of Galata Tower — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#galatatower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Galata Tower once had *no pointed roof*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower 19th century photograph without cone",
+      "label": "NO ROOF",
+      "extra": 2,
+      "ai": "sepia 1870s photograph of a round medieval stone tower in Istanbul WITHOUT its conical roof, flat top with a small wooden structure, surrounded by old wooden houses, realistic historical photograph"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "In *1854* photos, the cone is still there.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower 1850s photograph",
+      "label": "1854",
+      "extra": 2
+     }
+    },
+    {
+     "say": "But in photos from *1862*, it's gone!",
+     "show": {
+      "type": "split",
+      "top": "1854",
+      "bottom": "1862",
+      "badge": "GONE"
+     }
+    },
+    {
+     "say": "Some sources blame a *storm*.",
+     "show": {
+      "type": "photo",
+      "search": "storm clouds Istanbul",
+      "label": "A STORM?",
+      "extra": 2
+     }
+    },
+    {
+     "say": "For about *100 years*, the tower had a flat top.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower early 20th century",
+      "label": "FLAT TOP",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The *1965-67* restoration brought the cone back.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "CONE RETURNS",
+      "value": "1967",
+      "unit": "YEAR",
+      "sub": "RESTORATION"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The inside was rebuilt in *concrete*, and the public could climb it.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower interior",
+      "label": "INSIDE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In *2020*, it reopened as a museum.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower museum",
+      "label": "MUSEUM · 2020",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In 2023 it closed again for *earthquake strengthening*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower restoration scaffolding",
+      "label": "STRENGTHENING",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Today it's run by Türkiye's *Directorate of Foundations*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower entrance",
+      "label": "FOUNDATIONS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And only *100 visitors* per hour are allowed in.",
+     "show": {
+      "type": "number",
+      "value": "100",
+      "label": "VISITORS / HOUR"
+     }
+    },
+    {
+     "say": "In Part 5: the tower's *love legend*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "LOVE",
+       "LEGEND"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "NO",
+     "ROOF"
+    ],
+    "red": 1,
+    "photo_search": "Galata Tower 19th century"
+   },
+   "broll": [
+    "Galata Tower",
+    "Galata Tower old photograph",
+    "Galata Tower cone roof",
+    "Istanbul skyline Galata"
+   ],
+   "publish": {
+    "title": "Galata Tower's Missing Roof 🎩 Part 4 #shorts",
+    "description": "The tower's conical roof disappeared in the 19th century: it appears in 1854 photos but not in 1862. The 1965-67 restoration rebuilt the cone and opened the tower to the public. It reopened as a museum in 2020; after earthquake strengthening it reopened on 25 May 2024 with a cap of 100 visitors per hour.\n\nSources: Wikipedia (Galata Tower), Turkish General Directorate of Foundations, Hürriyet Daily News, Evliya Çelebi's Book of Travels.\n\nSeries: Secrets of Galata Tower — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#galatatower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Couples who climb this tower together *will marry*, they say.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower view Istanbul panorama",
+      "label": "VIEW FROM GALATA",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It's Istanbul's favorite *legend*.",
+     "show": {
+      "type": "sign",
+      "text": "LOVE LEGEND",
+      "style": "brown",
+      "tag": "AS THEY SAY"
+     }
+    },
+    {
+     "say": "The viewing deck sits *51.65 meters* up.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower balcony people",
+      "label": "VIEWING DECK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "From there: the *Golden Horn*, the Bosphorus and the old city.",
+     "show": {
+      "type": "photo",
+      "search": "Golden Horn Istanbul from Galata",
+      "label": "GOLDEN HORN",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Across the water: *Süleymaniye* and Topkapı Palace.",
+     "show": {
+      "type": "photo",
+      "search": "Suleymaniye Mosque view from Galata",
+      "label": "SÜLEYMANİYE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Right below the tower is another record: *Tünel*.",
+     "show": {
+      "type": "photo",
+      "search": "Tunel funicular Istanbul",
+      "label": "TÜNEL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Opened in *1875*, one of the world's oldest underground railways.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "TÜNEL",
+      "value": "1875",
+      "unit": "YEAR",
+      "sub": "KARAKÖY › BEYOĞLU"
+     }
+    },
+    {
+     "say": "Up the hill: *İstiklal Avenue* and its nostalgic tram.",
+     "show": {
+      "type": "photo",
+      "search": "Istiklal Avenue nostalgic tram",
+      "label": "İSTİKLAL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "After 678 years, it's still Istanbul's *favorite view*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower sunset seagulls",
+      "label": "GALATA TODAY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "That's the series! Have you *climbed it*? Tell us in the comments.",
+     "show": {
+      "type": "split",
+      "top": "I HAVE",
+      "bottom": "NOT YET",
+      "badge": "YOU?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "CLIMB IT",
+     "TOGETHER..."
+    ],
+    "red": 1,
+    "photo_search": "Galata Tower view Istanbul"
+   },
+   "broll": [
+    "Galata Tower",
+    "Galata Tower view",
+    "Istanbul panorama Golden Horn",
+    "Tunel Istanbul funicular"
+   ],
+   "publish": {
+    "title": "The Love Legend of Galata Tower 💞 Part 5 #shorts",
+    "description": "According to a popular Istanbul legend, couples who climb Galata Tower together for the first time will marry. The viewing deck is at 51.65 m; Tünel (1875) at its foot is one of the world's oldest underground railways.\n\nSources: Wikipedia (Galata Tower), Turkish General Directorate of Foundations, Hürriyet Daily News, Evliya Çelebi's Book of Travels.\n\nSeries: Secrets of Galata Tower — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#galatatower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}

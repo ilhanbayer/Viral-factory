@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 19,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı)"
+   "uploads": 22,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4"
   }
  },
  "uploaded": {
@@ -451,7 +451,8 @@
    "video-13-S011e_tarsus_en_part5": "Xp1ybgtucYE",
    "video-14-S012e_troy_en_part1": "XzlSBUvWnp8",
    "video-14-S012e_troy_en_part2": "WSbyNtSQN2Y",
-   "video-14-S012e_troy_en_part3": "pi3z3CISNCs"
+   "video-14-S012e_troy_en_part3": "pi3z3CISNCs",
+   "video-14-S012e_troy_en_part4": "zcLpReIvXgI"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -507,6 +508,11 @@
    "subscribers": 0,
    "views": 1920,
    "videos": 19
+  },
+  "stats_2026-12-08": {
+   "subscribers": 0,
+   "views": 2040,
+   "videos": 20
   }
  },
  "tr_channel": {
@@ -565,6 +571,11 @@
   "stats_2026-12-07": {
    "subscribers": 53,
    "note": "Metricool YouTube analitiği (5-6 Ara)"
+  },
+  "stats_2026-12-08": {
+   "subscribers": 53,
+   "views": 40400,
+   "videos": 76
   }
  },
  "note_yon": "26 Kas: kullanıcı isteği — Shorts dikey, normal videolar gerçek yatay (yatay.yml). Eski birlestir.yml çıktıları (Tarsus TR vK2BinGNMCM, Göbekli Tepe EN VHKSKHNlxus) dikey görünümlü yayınlandı.",
@@ -608,8 +619,10 @@
   "S019_turk_kahvesi (video-40)": "TR/EN B1 9,0 · B2 8,8 (karanlık AI kanca, kapanışta alakasız forma karesi) · B3 9,0 · B4 9,0 · B5 9,0 — B1,B3-B5 ONAYLI; B2 senaryosu düzeltildi, dağıtım sırası yaklaşınca yeniden üretilecek",
   "S020_kediler (video-41)": "B1 9,0 · B2 9,0 onaylı (video-41); B3-B5 video-42 ile değiştirildi",
   "S020_kediler (video-42)": "TR/EN B3 9,0 (AI temsili ünlü poz) · B4 9,0 (AI Van Kedisi Evi, kedi heykeli, havuz; #1 madalya kartı düzeldi) · B5 9,0 (TR'de salon AI'ı üretilemedi → 18. yy soylu portresi; EN'de AI salon) — DİZİ ONAYLI (B1-B2 video-41, B3-B5 video-42)",
-  "S021_lokum (video-42)": "B1 8,8 (AI şekerci kadın çıktı) · B2 8,7 (HALİÇ 1800'LER karesinde alakasız bardak) · B3 9,0 · B4 8,6 (madalya haritasında etiketler üst üste, başlık bantla çakışıyor) · B5 9,0 — B3, B5 onaylı; B1/B2/B4 senaryosu düzeltildi, kuyruğa geri kondu"
+  "S021_lokum (video-42)": "B1 8,8 (AI şekerci kadın çıktı) · B2 8,7 (HALİÇ 1800'LER karesinde alakasız bardak) · B3 9,0 · B4 8,6 (madalya haritasında etiketler üst üste, başlık bantla çakışıyor) · B5 9,0 — B3, B5 onaylı; B1/B2/B4 senaryosu düzeltildi, kuyruğa geri kondu",
+  "S021_lokum (video-43)": "B1 8,9 (yeni AI şekerci doğru; 'PREZIOSI' etiketinde silahlı adam resmi) · B2 9,0 (AI Haliç limanı yerinde) · B3 9,0 · B4 8,8 (madalya karesinde Japon lake dalga paneli; kürsü altyazı çakışması) · B5 9,0 — B2,B3,B5 onaylı; B1/B4 düzeltildi, S021/S021e yeniden üretimde (8 Ara dispatch)"
  },
  "note_zapier_pace": "Aralık: 7 Ara sonrası 26 çağrı / 24 gün → günde ~1 çağrı: TR YouTube ve EN dönüşümlü (EN günü: find_channel + 1-2 yükleme). Öncelik: TR Shorts sırası, sonra uzun yatay videolar (izlenme saati).",
- "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı."
+ "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı.",
+ "note_zapier_tool": "8 Ara: mcp__Zapier__youtube_find_channel/upload_video özel araçları connection_id parametresini YOK SAYIYOR ve varsayılan (TR) bağlantıyı kullanıyor. EN için MUTLAKA execute_zapier_read_action/execute_zapier_write_action (selected_api YouTubeV4CLIAPI, connection_id 029d7485-...) kullan."
 }
