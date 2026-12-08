@@ -18,7 +18,7 @@ dict(title="The 250-Year-Old Candy Shop 🍬 Part 1 #shorts",desc="In 1777 Hacı
  ("After his pilgrimage to Mecca, everyone calls him *Hacı Bekir*.",DOC("RECORD","HACI BEKİR","1777","YEAR",sub="BAHÇEKAPI")),
  ("His shop still stands in *Eminönü* today.",P("Haci Bekir Eminonu shop","HACI BEKİR · TODAY")),
  ("The firm calls itself one of Türkiye's *oldest* companies.",RANK("1","HACI BEKİR","OLDEST COMPANIES")),
- ("Italian painter *Amadeo Preziosi* painted him at work.",P("Amadeo Preziosi Istanbul watercolor","PREZIOSI · 1800s")),
+ ("Italian painter *Amadeo Preziosi* painted him at work.",P("Ottoman confectioner shop watercolor","CONFECTIONER · 1800s",ai="19th-century watercolor painting of an Ottoman confectioner's shop in Istanbul, a bearded middle-aged shopkeeper in a red fez behind a wooden counter, trays of powdered lokum cubes and glass candy jars, warm window light, detailed orientalist style",ai_first=True)),
  ("In the window: rose, *pistachio*, plain.",P("Turkish delight pistachio","PISTACHIO DELIGHT")),
  ("But the real secret is hidden in its *name*.",QM("LOKUM?")),
  ("Part 2: what *lokum* really means.",T(["PART 2","THE SECRET","NAME"])),
@@ -60,7 +60,7 @@ dict(title="Turkish Delight Won a Medal in Vienna 🥇 Part 4 #shorts",desc="Acc
  beats=[
  ("One day, Istanbul's lokum competed in *Vienna*.",P("Weltausstellung 1873 Rotunde Wien","VIENNA WORLD'S FAIR"),"hit"),
  ("The year: *1873*, the Vienna World's Fair.",DOC("RECORD","VIENNA WORLD'S FAIR","1873","YEAR",sub="SILVER MEDAL")),
- ("According to the firm, lokum won a *silver medal* there.",P("silver medal 1873 Vienna exhibition","1873 MEDAL")),
+ ("According to the firm, lokum won a *silver medal* there.",P("Medaille Weltausstellung Wien 1873","1873 MEDAL",ai="museum macro photograph of an antique 19th-century silver exhibition medal with an engraved allegorical figure and laurel wreath, lying on dark blue velvet, soft studio light, sharp detail")),
  ("The medal became the logo of one of the first Ottoman *trademarks*.",TAPE("AN EARLY BRAND")),
  ("More awards followed: *Cologne 1888*.",MAP(pins=[{"at":"İstanbul","label":"Istanbul"},{"at":[16.37,48.21],"label":"Vienna 1873"},{"at":[6.96,50.94],"label":"Cologne 1888"},{"at":[2.35,48.86],"label":"Paris 1906"}],view="wide",title="THE MEDAL ROAD"),"riser"),
  ("Gold medals in *Brussels 1897* and Paris 1906.",POD("HACI BEKİR",others=["VIENNA","BRUSSELS"])),

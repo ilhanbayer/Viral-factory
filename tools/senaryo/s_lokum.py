@@ -16,7 +16,7 @@ dict(title="250 Yıllık Lokum Dükkânı 🍬 Bölüm 1 #shorts",desc="Hacı Be
  ("Hacca gidip dönünce herkes ona *Hacı Bekir* diyor.",DOC("KAYIT","HACI BEKİR","1777","YILI",sub="BAHÇEKAPI")),
  ("Dükkân bugün de *Eminönü'nde*, Bahçekapı'da.",P("Haci Bekir Eminonu shop","HACI BEKİR · BUGÜN")),
  ("Firma kendini Türkiye'nin *en eski* şirketlerinden biri sayıyor.",RANK("1","HACI BEKİR","EN ESKİ ŞİRKETLER")),
- ("İtalyan ressam *Amadeo Preziosi* onu dükkânında resmetti.",P("Amadeo Preziosi Istanbul watercolor","PREZIOSI · 1800'LER")),
+ ("İtalyan ressam *Amadeo Preziosi* onu dükkânında resmetti.",P("Ottoman confectioner shop watercolor","ŞEKERCİ DÜKKÂNI · 1800'LER",ai="19th-century watercolor painting of an Ottoman confectioner's shop in Istanbul, a bearded middle-aged shopkeeper in a red fez behind a wooden counter, trays of powdered lokum cubes and glass candy jars, warm window light, detailed orientalist style",ai_first=True)),
  ("Vitrindeki küpler: gül, *fıstık*, sade.",P("Turkish delight pistachio","FISTIKLI LOKUM")),
  ("Ama asıl sır, adın *nereden* geldiğinde.",QM("LOKUM?")),
  ("Bölüm 2'de: lokum kelimesinin *Arapça* anlamı.",T(["BÖLÜM 2","ADIN","SIRRI"])),
@@ -58,7 +58,7 @@ dict(title="Lokum Viyana'da Madalya Kazandı 🥇 Bölüm 4 #shorts",desc="Firma
  beats=[
  ("İstanbul lokumu bir gün *Viyana'da* yarıştı.",P("Weltausstellung 1873 Rotunde Wien","VİYANA DÜNYA SERGİSİ"),"hit"),
  ("Yıl *1873*: Viyana Dünya Sergisi.",DOC("KAYIT","VİYANA SERGİSİ","1873","YILI",sub="GÜMÜŞ MADALYA")),
- ("Firmaya göre lokum burada *gümüş madalya* aldı.",P("silver medal 1873 Vienna exhibition","1873 MADALYASI")),
+ ("Firmaya göre lokum burada *gümüş madalya* aldı.",P("Medaille Weltausstellung Wien 1873","1873 MADALYASI",ai="museum macro photograph of an antique 19th-century silver exhibition medal with an engraved allegorical figure and laurel wreath, lying on dark blue velvet, soft studio light, sharp detail")),
  ("Madalya, ilk Osmanlı *ticari markalarından* birinin logosu oldu.",TAPE("İLK MARKALARDAN")),
  ("Ödüller sürdü: *Köln 1888*.",MAP(pins=[{"at":"İstanbul","label":"İstanbul"},{"at":[16.37,48.21],"label":"Viyana 1873"},{"at":[6.96,50.94],"label":"Köln 1888"},{"at":[2.35,48.86],"label":"Paris 1906"}],view="wide",title="MADALYA YOLU"),"riser"),
  ("*Brüksel 1897* ve Paris 1906'da altın madalyalar.",POD("HACI BEKİR",others=["VİYANA","BRÜKSEL"])),

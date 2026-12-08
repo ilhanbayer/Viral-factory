@@ -426,7 +426,8 @@ def draw_doc(img, show, t, dur, W, H, u):
 # ------------------------------------------------------------------ kürsü & sıralama
 def draw_podium(img, show, t, dur, W, H, u):
     d = ImageDraw.Draw(img)
-    base = H * 0.66
+    # 8 Ara: kürsü %66 → %61 H; alt adlar altyazı bandının (~%72-78 H) üstünde kalsın (çakışma vardı)
+    base = H * 0.61
     bw = 230 * u
     for i, (dx, hh, lab) in enumerate(((-1.15, 170, "2."), (0, 420, "1."), (1.15, 120, "3."))):
         grow = ST.eo((t - 0.15 - (0.25 if i == 1 else 0)) / 0.55) if i == 1 else ST.eo(t / 0.4)
