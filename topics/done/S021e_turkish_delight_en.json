@@ -95,9 +95,11 @@
      "say": "Italian painter *Amadeo Preziosi* painted him at work.",
      "show": {
       "type": "photo",
-      "search": "Amadeo Preziosi Istanbul watercolor",
-      "label": "PREZIOSI · 1800s",
-      "extra": 2
+      "search": "Ottoman confectioner shop watercolor",
+      "label": "CONFECTIONER · 1800s",
+      "extra": 2,
+      "ai": "19th-century watercolor painting of an Ottoman confectioner's shop in Istanbul, a bearded middle-aged shopkeeper in a red fez behind a wooden counter, trays of powdered lokum cubes and glass candy jars, warm window light, detailed orientalist style",
+      "ai_first": true
      }
     },
     {
@@ -489,9 +491,10 @@
      "say": "According to the firm, lokum won a *silver medal* there.",
      "show": {
       "type": "photo",
-      "search": "silver medal 1873 Vienna exhibition",
+      "search": "Medaille Weltausstellung Wien 1873",
       "label": "1873 MEDAL",
-      "extra": 2
+      "extra": 2,
+      "ai": "museum macro photograph of an antique 19th-century silver exhibition medal with an engraved allegorical figure and laurel wreath, lying on dark blue velvet, soft studio light, sharp detail"
      }
     },
     {
