@@ -30,10 +30,17 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Harita ülke setini genişlet
         run: python tools/geo_extend.py || true
+      - name: AI görsel önbelleği (çalışmalar arası kalıcı)
+        uses: actions/cache@v4
+        with:
+          path: .ai_cache
+          key: ai-img-${{ github.run_id }}
+          restore-keys: ai-img-
       - name: Yatay uzun videoları üret ve Releases'a koy
         env:
           GH_TOKEN: ${{ github.token }}
           IDS: ${{ github.event.inputs.ids }}
+          AI_CACHE: ${{ github.workspace }}/.ai_cache
         run: |
           set -e
           for sid in $IDS; do

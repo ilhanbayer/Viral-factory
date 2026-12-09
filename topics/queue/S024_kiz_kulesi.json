@@ -1,0 +1,749 @@
+{
+ "id": "S024_kiz_kulesi",
+ "format": "story",
+ "title": "Dizi: Kız Kulesi'nin Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Maiden's Tower Istanbul",
+  "Uskudar Istanbul",
+  "Bosphorus Istanbul"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Boğaz'ın ortasındaki bu kule *2.400 yıllık* bir sırrı taşıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul sunset",
+      "label": "KIZ KULESİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Kız Kulesi, Üsküdar kıyısından sadece *200 metre* açıkta.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower from Uskudar",
+      "label": "ÜSKÜDAR · 200 M",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Küçücük bir *kaya adacığın* üstünde duruyor.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower aerial islet",
+      "label": "KAYA ADACIK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Hikâye *MÖ 408'de* başlıyor.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "İLK YAPI",
+      "value": "MÖ 408",
+      "unit": "YILI",
+      "sub": "ALKİBİADES"
+     }
+    },
+    {
+     "say": "Atinalı komutan *Alkibiades* buraya bir yapı kurdu.",
+     "show": {
+      "type": "sign",
+      "text": "ALKİBİADES",
+      "style": "brown",
+      "tag": "ATİNALI KOMUTAN"
+     }
+    },
+    {
+     "say": "Muhtemelen bir *gümrük istasyonuydu*.",
+     "show": {
+      "type": "photo",
+      "search": "ancient ships toll Bosphorus",
+      "label": "GÜMRÜK · AI · TEMSİLİ",
+      "extra": 2,
+      "ai": "ancient Greek trireme warships and merchant ships stopped at a small rocky islet in the Bosphorus strait, 5th century BC, an official on the rock collecting toll from sailors, hills of the Asian shore behind, realistic documentary reenactment painting, wide shot",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Karadeniz'den inen her gemi burada *vergi* öderdi.",
+     "show": {
+      "type": "split",
+      "top": "KARADENİZ",
+      "bottom": "AKDENİZ",
+      "badge": "VERGİ"
+     }
+    },
+    {
+     "say": "Bugünkü adı ise bir *efsaneden* geliyor.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower night lights",
+      "label": "GECE · KIZ KULESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Ama kulenin gerçek hikâyesi efsaneden de *ilginç*.",
+     "show": {
+      "type": "qmark",
+      "word": "NEDEN?"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: Boğaz'ı kapatan *dev demir zincir*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "DEMİR",
+       "ZİNCİR"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "2.400",
+     "YILLIK"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Kiz Kulesi",
+    "Uskudar Istanbul",
+    "Bosphorus Istanbul"
+   ],
+   "publish": {
+    "title": "Boğaz'ın Ortasında 2.400 Yıllık Kule 🗼 Bölüm 1 #shorts",
+    "description": "Kız Kulesi, Üsküdar kıyısından yaklaşık 200 metre açıkta küçük bir adacıkta. Kayıtlara göre burada ilk yapıyı MÖ 408'de Atinalı komutan Alkibiades, Karadeniz'den gelen gemiler için bir gümrük istasyonu olarak kurmuş olabilir. Kültür ve Turizm Bakanlığı'na göre kulenin geçmişi yaklaşık 2.400 yıl.\n\nKaynak: Kız Kulesi resmi sitesi (kizkulesi.gov.tr), Anadolu Ajansı, Wikipedia (Kız Kulesi).\n\nDizi: Kız Kulesi'nin Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kızkulesi",
+     "#istanbul",
+     "#üsküdar",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bir zamanlar Kız Kulesi'nden karşı kıyıya *demir zincir* uzanıyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Byzantine chain Bosphorus tower",
+      "label": "DEMİR ZİNCİR · AI · TEMSİLİ",
+      "extra": 2,
+      "ai": "medieval Byzantine wooden tower on a small rocky islet in the Bosphorus with a huge iron chain stretching across the water toward the city walls of Constantinople, 12th century, realistic documentary reenactment painting, wide shot",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yıl *1110*: Bizans İmparatoru *Aleksios Komnenos*.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "AHŞAP KULE",
+      "value": "1110",
+      "unit": "YILI",
+      "sub": "BİZANS"
+     }
+    },
+    {
+     "say": "Adacığa *ahşap* bir kule yaptırdı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower old engraving",
+      "label": "İLK KULE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Etrafını da *taş bir surla* korudu.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower stone walls",
+      "label": "TAŞ SUR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Kuleden Avrupa yakasındaki *Mangana'ya* zincir gerildi.",
+     "show": {
+      "type": "split",
+      "top": "ASYA",
+      "bottom": "AVRUPA",
+      "badge": "ZİNCİR"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Mangana bugün *Sarayburnu* civarı.",
+     "show": {
+      "type": "photo",
+      "search": "Sarayburnu Istanbul",
+      "label": "SARAYBURNU",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Kulenin Üsküdar'a uzanan bir *sur* bağlantısı da vardı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Uskudar shore",
+      "label": "ÜSKÜDAR KIYISI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Kalıntıları bugün hâlâ *suyun altında* görülüyor.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower rocks water",
+      "label": "SU ALTINDA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*1453'te* kuleyi Venedikli bir komutan savundu.",
+     "show": {
+      "type": "sign",
+      "text": "TREVISANO",
+      "style": "brown",
+      "tag": "VENEDİKLİ KOMUTAN"
+     }
+    },
+    {
+     "say": "Fetihten sonra Osmanlılar onu *gözetleme kulesi* yaptı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower watchtower Bosphorus",
+      "label": "GÖZETLEME KULESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 3'te: kule *depremde yıkıldı*, sonra yandı.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "YIKILDI",
+       "YANDI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "BOĞAZ",
+     "ZİNCİRLENDİ"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Bosphorus Istanbul",
+    "Sarayburnu Istanbul",
+    "Topkapi Palace from sea"
+   ],
+   "publish": {
+    "title": "Kız Kulesi'nden Boğaz'a Demir Zincir ⛓️ Bölüm 2 #shorts",
+    "description": "1110'da Bizans İmparatoru I. Aleksios Komnenos adacığa taş surla korunan ahşap bir kule yaptırdı; kuleden Avrupa yakasındaki Mangana semtine bir demir zincir gerildi. 1453'te kuleyi Venedikli Gabriele Trevisano komutasındaki bir Bizans birliği savundu; fetihten sonra Osmanlılar kuleyi gözetleme kulesi olarak kullandı.\n\nKaynak: Kız Kulesi resmi sitesi (kizkulesi.gov.tr), Anadolu Ajansı, Wikipedia (Kız Kulesi).\n\nDizi: Kız Kulesi'nin Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kızkulesi",
+     "#istanbul",
+     "#üsküdar",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu kule bir kez *yıkıldı*, bir kez de *yandı*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower fire 1721",
+      "label": "1721 YANGINI · AI · TEMSİLİ",
+      "extra": 2,
+      "ai": "night scene, a small stone and wooden tower on a tiny islet in the Bosphorus engulfed in orange flames, smoke rising, Ottoman Istanbul skyline with minarets in the distance, 1721, realistic documentary reenactment painting",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1509*: İstanbul'u büyük bir deprem salladı.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "BÜYÜK DEPREM",
+      "value": "1509",
+      "unit": "YILI",
+      "sub": "KÜÇÜK KIYAMET"
+     }
+    },
+    {
+     "say": "Kule *yerle bir* oldu, ama yeniden yapıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower old photograph",
+      "label": "YENİDEN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*1721'de* ise alevler kuleyi sardı.",
+     "show": {
+      "type": "tape",
+      "text": "1721 YANGINI · 1721 YANGINI"
+     }
+    },
+    {
+     "say": "Sadrazam *Damat İbrahim Paşa* yeniden yaptırdı.",
+     "show": {
+      "type": "sign",
+      "text": "İBRAHİM PAŞA",
+      "style": "brown",
+      "tag": "SADRAZAM"
+     }
+    },
+    {
+     "say": "Ve kule artık bir *deniz feneriydi*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower lighthouse lantern",
+      "label": "DENİZ FENERİ",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "*1763'te* bu kez dayanıklı *taştan* yapıldı.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "TAŞ KULE",
+      "value": "1763",
+      "unit": "YILI",
+      "sub": "YENİDEN İNŞA"
+     }
+    },
+    {
+     "say": "*1829'da* şaşırtıcı bir görev: *karantina istasyonu*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman quarantine island tower",
+      "label": "KARANTİNA · AI · TEMSİLİ",
+      "extra": 2,
+      "ai": "19th century Ottoman quarantine station on a small islet tower in the Bosphorus, rowboats with sailors waiting beside the stone walls, a doctor in a fez and long coat at the doorway, realistic documentary reenactment painting, faces not in close-up",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Salgın şüphesi olan gemiciler burada *bekletildi*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower boats Bosphorus",
+      "label": "BEKLEME",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*1832'de* II. Mahmud kuleyi onarttı; bugünkü görünümü o dönemden.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul daytime",
+      "label": "II. MAHMUD DÖNEMİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 4'te: kuleye adını veren *yılan efsanesi*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "YILAN",
+       "EFSANESİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "YIKILDI",
+     "YANDI"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Maiden's Tower lighthouse",
+    "Bosphorus Istanbul",
+    "Uskudar Istanbul"
+   ],
+   "publish": {
+    "title": "Kız Kulesi Yıkıldı, Yandı, Yeniden Doğdu 🔥 Bölüm 3 #shorts",
+    "description": "Kule 1509 depreminde yıkıldı, yeniden yapıldı, 1721'de yandı. Sadrazam Nevşehirli Damat İbrahim Paşa'nın emriyle yeniden inşa edilip deniz feneri olarak kullanıldı; 1763'te dayanıklı taşla yeniden yapıldı. 1829'dan itibaren karantina istasyonu oldu, 1832'de II. Mahmud döneminde onarıldı.\n\nKaynak: Kız Kulesi resmi sitesi (kizkulesi.gov.tr), Anadolu Ajansı, Wikipedia (Kız Kulesi).\n\nDizi: Kız Kulesi'nin Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kızkulesi",
+     "#istanbul",
+     "#üsküdar",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bir prenses kaderinden kaçmak için *denizin ortasına* kapatıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower mist morning",
+      "label": "KIZ KULESİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Efsaneye göre bir *kâhin* korkunç bir şey söyledi.",
+     "show": {
+      "type": "sign",
+      "text": "KEHANET",
+      "style": "brown",
+      "tag": "ANLATILANA GÖRE"
+     }
+    },
+    {
+     "say": "Hükümdarın kızı *18 yaşına* girdiği gün yılan sokup ölecekti.",
+     "show": {
+      "type": "tape",
+      "text": "18. YAŞ GÜNÜ · 18. YAŞ GÜNÜ"
+     }
+    },
+    {
+     "say": "Babası onu yılanların ulaşamayacağı *bu kuleye* kapattı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Bosphorus waves",
+      "label": "DENİZİN ORTASINDA",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Doğum gününde kıza bir *meyve sepeti* gönderildi.",
+     "show": {
+      "type": "photo",
+      "search": "fruit basket snake",
+      "label": "MEYVE SEPETİ · AI · TEMSİLİ",
+      "extra": 2,
+      "ai": "close-up of a woven wicker basket full of exotic fruits, grapes, figs and pomegranates on a marble windowsill inside a medieval stone tower, a small dark snake half hidden between the fruits, Bosphorus water visible through the window, realistic still life photograph, no people",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Ama meyvelerin arasında bir *yılan* saklanıyordu!",
+     "show": {
+      "type": "qmark",
+      "word": "YILAN!"
+     }
+    },
+    {
+     "say": "Kehanet gerçek oldu; kulenin adı *Kız Kulesi* kaldı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower sunset silhouette",
+      "label": "KIZ KULESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Batı'da ise adı *Leandros Kulesi*.",
+     "show": {
+      "type": "sign",
+      "text": "LEANDROS KULESİ",
+      "style": "blue",
+      "tag": "LEANDER'S TOWER"
+     }
+    },
+    {
+     "say": "Leandros her gece sevgilisine *yüzerek* giderdi.",
+     "show": {
+      "type": "photo",
+      "search": "Hero and Leander swimming lamp tower",
+      "label": "LEANDROS · AI · TEMSİLİ",
+      "extra": 2,
+      "ai": "ancient Greek legend scene at night, a young man swimming across a dark strait toward a stone tower with a single burning lamp in its window, moonlight on the waves, realistic documentary reenactment painting, wide shot, swimmer small in frame",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "İşin ilginci, bu efsane aslında *Çanakkale Boğazı'nda* geçer.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Kız Kulesi"
+       },
+       {
+        "at": [
+         26.4,
+         40.15
+        ],
+        "label": "Çanakkale"
+       }
+      ],
+      "view": "wide",
+      "title": "İKİ BOĞAZ"
+     }
+    },
+    {
+     "say": "Bölüm 5'te: kuleden sökülen *500 ton beton*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "500 TON",
+       "BETON"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KADERİNDEN",
+     "KAÇAMADI"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Maiden's Tower night",
+    "Bosphorus Istanbul",
+    "Dardanelles strait"
+   ],
+   "publish": {
+    "title": "Kız Kulesi'nin Yılan Efsanesi 🐍 Bölüm 4 #shorts",
+    "description": "Efsaneye göre bir kâhin, hükümdarın çok sevdiği kızının 18 yaşına girdiği gün bir yılan tarafından sokulacağını söyledi. Hükümdar kızı bu kuleye kapattı; ama doğum gününde getirilen meyve sepetinden çıkan yılan kızı soktu. Kuleye Batı'da 'Leandros Kulesi' de denir: adını Hero ile Leandros efsanesinden alır (bu efsane aslında Çanakkale Boğazı'nda geçer).\n\nKaynak: Kız Kulesi resmi sitesi (kizkulesi.gov.tr), Anadolu Ajansı, Wikipedia (Kız Kulesi).\n\nDizi: Kız Kulesi'nin Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kızkulesi",
+     "#istanbul",
+     "#üsküdar",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Kız Kulesi'nin içinden tam *500 ton beton* çıktı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower restoration concrete",
+      "label": "BETON SÖKÜMÜ · AI · TEMSİLİ",
+      "extra": 2,
+      "ai": "restoration workers in hard hats carefully removing grey concrete blocks with a small crane from the roof of a historic white stone tower on a small islet in the sea, scaffolding, realistic documentary photograph",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1944'te* ahşap döşemeler ve külah betonla yenilenmişti.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "BETON EKLENDİ",
+      "value": "1944",
+      "unit": "YILI",
+      "sub": "ONARIM"
+     }
+    },
+    {
+     "say": "Ama beton tuzla birleşince *kuleyi içten çürüttü*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower stone wall closeup",
+      "label": "TUZ VE BETON",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bu arada kule *James Bond* filmlerine de girdi: 1963 ve 1999.",
+     "show": {
+      "type": "split",
+      "top": "1963",
+      "bottom": "1999",
+      "badge": "BOND"
+     }
+    },
+    {
+     "say": "*2021'de* büyük restorasyon başladı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower scaffolding",
+      "label": "RESTORASYON",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Bayrak direği ve balkon dahil *500 tonu aşkın* beton söküldü.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "SÖKÜLEN BETON",
+      "value": "500+",
+      "unit": "TON",
+      "sub": "2021-2023"
+     }
+    },
+    {
+     "say": "Duvarlara *120 ton* güçlendirme harcı enjekte edildi.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower walls",
+      "label": "120 TON HARÇ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Adacığın kuzeybatısında deniz *30 metre* derin.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower aerial Bosphorus",
+      "label": "30 M DERİNLİK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*11 Mayıs 2023*: kule yeniden açıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower 2023",
+      "label": "YENİDEN AÇILDI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Artık *II. Mahmud* dönemindeki görünümünde.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul sunset",
+      "label": "KIZ KULESİ · BUGÜN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dizinin sonu! Sen Kız Kulesi'ne *gittin mi*? Yorumlara yaz.",
+     "show": {
+      "type": "split",
+      "top": "GİTTİM",
+      "bottom": "HENÜZ DEĞİL",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "500 TON",
+     "BETON"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul 2023"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Kiz Kulesi",
+    "Uskudar Istanbul",
+    "Istanbul Bosphorus sunset"
+   ],
+   "publish": {
+    "title": "Kız Kulesi'nden 500 Ton Beton Söküldü 🏗️ Bölüm 5 #shorts",
+    "description": "1944'te kulenin ahşap döşemeleri ve külahı betonla yenilendi; bu beton zamanla yapıya zarar verdi. 2021'de başlayan restorasyonda bayrak direği ve balkon dahil 500 tonu aşkın betonarme parça söküldü, 120 ton enjeksiyon malzemesi kullanıldı. Kule 11 Mayıs 2023'te II. Mahmud dönemindeki görünümüne kavuşarak yeniden açıldı. Kule 1963 ve 1999 James Bond filmlerinde de görünür.\n\nKaynak: Kız Kulesi resmi sitesi (kizkulesi.gov.tr), Anadolu Ajansı, Wikipedia (Kız Kulesi).\n\nDizi: Kız Kulesi'nin Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kızkulesi",
+     "#istanbul",
+     "#üsküdar",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}

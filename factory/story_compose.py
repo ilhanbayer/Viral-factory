@@ -380,6 +380,12 @@ def commons_lookup(title=None, query=None, min_w=700):
         titles = [title if title.startswith("File:") else "File:" + title]
     elif query:
         titles = _commons_search(query)
+        # 9 Ara: düz aramalarda da konu-alaka sıralaması (ör. 'Mount Ararat summit' ABD'deki Ararat kasabası
+        # yol fotoğrafını değil, adında 'summit' geçen dosyayı öne alır). Eşitlikte Commons sırası korunur.
+        try:
+            titles = _rank_titles(query, titles)[0]
+        except Exception:
+            pass
     for tt in titles:
         if tt in USED_TITLES and not title:
             continue
@@ -459,7 +465,13 @@ def _ai_photo(sh, cache):
     sh["_ai_tried"] = True
     try:
         from factory import imagegen as IG
-        fn = os.path.join(cache, "ai_" + str(IG.seed_for(sh["ai"])) + ".jpg")
+        # 9 Ara: AI görselleri çalışmalar arası kalıcı önbellekte (AI_CACHE, actions/cache) tutulur:
+        # yeniden üretimde ve yatay uzun videoda aynı kare tekrar istenmez, Pollinations 402/503 vermez.
+        acache = os.environ.get("AI_CACHE") or cache
+        os.makedirs(acache, exist_ok=True)
+        fn = os.path.join(acache, "ai_" + str(IG.seed_for(sh["ai"])) + ".jpg")
+        if os.path.exists(fn) and os.path.getsize(fn) > 20000:
+            print("  [ai-görsel] önbellekten:", sh["ai"][:60])
         r = IG.gen_doc(sh["ai"], 1088, 1344, IG.seed_for(sh["ai"]) % 100000, fn)
     except Exception as e:
         print("  [ai-görsel] hata:", type(e).__name__, str(e)[:80])

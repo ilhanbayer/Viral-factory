@@ -36,6 +36,12 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: hf-chatterbox-v1
+      - name: AI görsel önbelleği (çalışmalar arası kalıcı)
+        uses: actions/cache@v4
+        with:
+          path: .ai_cache
+          key: ai-img-${{ github.run_id }}
+          restore-keys: ai-img-
       - name: Video üret
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -43,6 +49,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           VOICE_ENGINE: ${{ vars.VOICE_ENGINE || 'edge' }}
+          AI_CACHE: ${{ github.workspace }}/.ai_cache
           VOICE_NAME: ${{ vars.VOICE_NAME || 'ahmet' }}
         run: python run.py --count ${{ github.event.inputs.count || '2' }} --upload
       - uses: actions/upload-artifact@v4
