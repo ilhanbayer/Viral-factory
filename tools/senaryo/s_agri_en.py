@@ -57,7 +57,7 @@ dict(title="Who Climbed Mount Ararat First? 🧗 Part 4 #shorts",desc="The first
  thumb={"lines":["FIRST","SUMMIT"],"red":1,"photo_search":"Mount Ararat climbers"},
  broll=["Ararat glacier summit","Ahora Gorge","Ararat glacier","Mount Ararat base camp"],
  beats=[
- ("Until *1829*, nobody had reached Ararat's summit.",P("Mount Ararat summit glacier","ARARAT SUMMIT",ai=AI_SUMMIT),"hit"),
+ ("Until *1829*, nobody had reached Ararat's summit.",P("Mount Ararat Dogubayazit","ARARAT SUMMIT"),"hit"),
  ("Then came a German professor: *Friedrich Parrot*.",P("Friedrich Parrot","FRIEDRICH PARROT")),
  ("With him, a young guide: *Khachatur Abovian*.",P("Khachatur Abovian","KHACHATUR ABOVIAN")),
  ("Their first two attempts *failed*.",SPLIT("ATTEMPT 1","ATTEMPT 2","FAILED")),

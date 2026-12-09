@@ -483,6 +483,9 @@ def _ai_photo(sh, cache):
     sh["_ai"] = True
     tag = "AI · TEMSİLİ" if ST.LANG != "en" else "AI ILLUSTRATION"
     lab = sh.get("label") or ""
+    for t in (" · AI", "· AI", "AI ·"):   # 9 Ara: senaryo etiketinde zaten 'AI' varsa 'AI · AI · TEMSİLİ' olmasın
+        if lab.endswith(t.strip()) or lab.endswith(t):
+            lab = lab[: -len(t)].strip(" ·")
     sh["label"] = (lab + " · " + tag) if lab else tag
     AI_USED[0] = True
     print("  [ai-görsel] üretildi:", sh["ai"][:60])

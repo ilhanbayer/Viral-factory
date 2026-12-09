@@ -56,7 +56,7 @@ dict(title="Ağrı Dağı'na İlk Kim Tırmandı? 🧗 Bölüm 4 #shorts",desc="
  thumb={"lines":["İLK","ZİRVE"],"red":1,"photo_search":"Mount Ararat climbers"},
  broll=["Ararat glacier summit","Ahora Gorge","Ararat glacier","Mount Ararat base camp"],
  beats=[
- ("Ağrı Dağı'nın zirvesine *1829'a* kadar kimse çıkamadı.",P("Mount Ararat summit glacier","AĞRI ZİRVESİ",ai=AI_SUMMIT),"hit"),
+ ("Ağrı Dağı'nın zirvesine *1829'a* kadar kimse çıkamadı.",P("Mount Ararat Dogubayazit","AĞRI ZİRVESİ"),"hit"),
  ("Bir Alman profesör geldi: *Friedrich Parrot*.",P("Friedrich Parrot","FRIEDRICH PARROT")),
  ("Yanında genç bir rehber: *Hachatur Abovyan*.",P("Khachatur Abovian","HACHATUR ABOVYAN")),
  ("İlk iki deneme *başarısız* oldu.",SPLIT("1. DENEME","2. DENEME","BAŞARISIZ")),

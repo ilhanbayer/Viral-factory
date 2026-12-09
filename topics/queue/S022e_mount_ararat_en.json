@@ -515,10 +515,9 @@
      "say": "Until *1829*, nobody had reached Ararat's summit.",
      "show": {
       "type": "photo",
-      "search": "Mount Ararat summit glacier",
+      "search": "Mount Ararat Dogubayazit",
       "label": "ARARAT SUMMIT",
-      "extra": 2,
-      "ai": "vast snow-covered summit ice cap of a huge dormant volcano above the clouds, 5000 m altitude, wind-blown snow, deep blue sky, realistic documentary mountain photograph, no people"
+      "extra": 2
      },
      "sfx": "hit"
     },

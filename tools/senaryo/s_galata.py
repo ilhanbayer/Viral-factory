@@ -29,10 +29,10 @@ dict(title="Galata'dan Uçan Adam: Hezarfen 🪽 Bölüm 2 #shorts",desc="Evliya
  thumb={"lines":["KITALAR ARASI","UÇUŞ?"],"red":1,"photo_search":"Hezarfen Ahmed Celebi"},
  broll=["Galata Tower","Bosphorus Istanbul","Uskudar Istanbul","Galata Tower view"],
  beats=[
- ("Bir adam Galata Kulesi'nden *Asya'ya* uçtu... anlatılana göre.",P("Hezarfen flight Galata","HEZARFEN · AI",ai=AI_FLY,ai_first=True),"hit"),
+ ("Bir adam Galata Kulesi'nden *Asya'ya* uçtu... anlatılana göre.",P("Hezarfen flight Galata","HEZARFEN",ai=AI_FLY,ai_first=True),"hit"),
  ("Adı *Hezarfen Ahmed Çelebi*: bin fenni bilen adam.",SIGN("HEZARFEN","brown",tag="BİN FEN BİLEN")),
  ("Önce kartalların *kanatlarını* inceledi.",P("eagle wings spread flight","KARTAL KANADI")),
- ("Sonra kendine *kanat* yaptı ve kulenin tepesine çıktı.",P("Galata Tower top balcony","KULENİN TEPESİ")),
+ ("Sonra kendine *kanat* yaptı ve kulenin tepesine çıktı.",P("Galata Tower dome top closeup","KULENİN TEPESİ")),
  ("Rüzgârı arkasına alıp *Boğaz'ın* üstünden süzüldü.",P("Bosphorus aerial Istanbul","BOĞAZ")),
  ("Ve Üsküdar'da *Doğancılar'a* indi.",P("Uskudar Istanbul waterfront","ÜSKÜDAR · DOĞANCILAR"),"riser"),
  ("Yaklaşık *3,5 kilometre*, bir kıtadan ötekine.",SPLIT("AVRUPA","ASYA","3,5 KM")),
@@ -61,8 +61,8 @@ dict(title="Galata Kulesi'nin Kayıp Külahı 🎩 Bölüm 4 #shorts",desc="Kule
  thumb={"lines":["KÜLAHSIZ","GALATA"],"red":1,"photo_search":"Galata Tower 19th century"},
  broll=["Galata Tower","Galata Tower old photograph","Galata Tower cone roof","Istanbul skyline Galata"],
  beats=[
- ("Galata Kulesi bir zamanlar *külahsızdı*.",P("Galata Tower 19th century photograph without cone","KÜLAHSIZ KULE",ai=AI_FLAT),"hit"),
- ("*1854* fotoğraflarında sivri çatı yerinde.",P("Galata Tower 1850s photograph","1854")),
+ ("Galata Kulesi bir zamanlar *külahsızdı*.",P("Galata Tower 19th century photograph without cone","KÜLAHSIZ KULE",ai=AI_FLAT,ai_first=True),"hit"),
+ ("*1854* fotoğraflarında sivri çatı yerinde.",P("Galata Tower James Robertson photograph 1850s","1854")),
  ("Ama *1862'de* çekilen fotoğraflarda yok!",SPLIT("1854","1862","KAYBOLDU")),
  ("Bazı kaynaklara göre bir *fırtına* uçurdu.",P("storm clouds Istanbul","FIRTINA?")),
  ("Kule neredeyse *100 yıl* düz çatıyla kaldı.",P("Galata Tower early 20th century","DÜZ ÇATI")),
@@ -80,7 +80,7 @@ dict(title="Galata Kulesi'nin Aşk Efsanesi 💞 Bölüm 5 #shorts",desc="Halk a
  beats=[
  ("Bu kuleye birlikte çıkan çiftler *evlenirmiş*.",P("Galata Tower view Istanbul panorama","GALATA'DAN MANZARA"),"hit"),
  ("Halk arasında anlatılan en sevilen *efsane* bu.",SIGN("AŞK EFSANESİ","brown",tag="ANLATILANA GÖRE")),
- ("Seyir terası *51,65 metre* yükseklikte.",P("Galata Tower balcony people","SEYİR TERASI")),
+ ("Seyir terası *51,65 metre* yükseklikte.",P("Galata Tower observation deck","SEYİR TERASI")),
  ("Oradan *Haliç*, Boğaz ve Tarihi Yarımada bir arada görünüyor.",P("Golden Horn Istanbul from Galata","HALİÇ"),"riser"),
  ("Karşıda *Süleymaniye* ve Topkapı Sarayı.",P("Suleymaniye Mosque view from Galata","SÜLEYMANİYE")),
  ("Kulenin hemen altında bir başka rekor var: *Tünel*.",P("Tunel funicular Istanbul","TÜNEL")),

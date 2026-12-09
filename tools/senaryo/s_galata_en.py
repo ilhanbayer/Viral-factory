@@ -28,7 +28,7 @@ dict(title="The Man Who Flew From Galata Tower 🪽 Part 2 #shorts",desc="Accord
  ("A man flew from this tower *to Asia*... according to legend.",P("Hezarfen flight Galata","HEZARFEN",ai=AI_FLY,ai_first=True),"hit"),
  ("His name: *Hezarfen Ahmed Çelebi*, the man of a thousand sciences.",SIGN("HEZARFEN","brown",tag="1,000 SCIENCES")),
  ("He first studied the *wings of eagles*.",P("eagle wings spread flight","EAGLE WINGS")),
- ("Then he built *wings* of his own and climbed the tower.",P("Galata Tower top balcony","THE TOP")),
+ ("Then he built *wings* of his own and climbed the tower.",P("Galata Tower dome top closeup","THE TOP")),
  ("With the wind behind him, he glided over the *Bosphorus*.",P("Bosphorus aerial Istanbul","BOSPHORUS")),
  ("And landed in *Üsküdar*, at Doğancılar.",P("Uskudar Istanbul waterfront","ÜSKÜDAR"),"riser"),
  ("About *3.5 kilometers*, from one continent to another.",SPLIT("EUROPE","ASIA","3.5 KM")),
@@ -57,8 +57,8 @@ dict(title="Galata Tower's Missing Roof 🎩 Part 4 #shorts",desc="The tower's c
  thumb={"lines":["NO","ROOF"],"red":1,"photo_search":"Galata Tower 19th century"},
  broll=["Galata Tower","Galata Tower old photograph","Galata Tower cone roof","Istanbul skyline Galata"],
  beats=[
- ("Galata Tower once had *no pointed roof*.",P("Galata Tower 19th century photograph without cone","NO ROOF",ai=AI_FLAT),"hit"),
- ("In *1854* photos, the cone is still there.",P("Galata Tower 1850s photograph","1854")),
+ ("Galata Tower once had *no pointed roof*.",P("Galata Tower 19th century photograph without cone","NO ROOF",ai=AI_FLAT,ai_first=True),"hit"),
+ ("In *1854* photos, the cone is still there.",P("Galata Tower James Robertson photograph 1850s","1854")),
  ("But in photos from *1862*, it's gone!",SPLIT("1854","1862","GONE")),
  ("Some sources blame a *storm*.",P("storm clouds Istanbul","A STORM?")),
  ("For about *100 years*, the tower had a flat top.",P("Galata Tower early 20th century","FLAT TOP")),
@@ -76,7 +76,7 @@ dict(title="The Love Legend of Galata Tower 💞 Part 5 #shorts",desc="According
  beats=[
  ("Couples who climb this tower together *will marry*, they say.",P("Galata Tower view Istanbul panorama","VIEW FROM GALATA"),"hit"),
  ("It's Istanbul's favorite *legend*.",SIGN("LOVE LEGEND","brown",tag="AS THEY SAY")),
- ("The viewing deck sits *51.65 meters* up.",P("Galata Tower balcony people","VIEWING DECK")),
+ ("The viewing deck sits *51.65 meters* up.",P("Galata Tower observation deck","VIEWING DECK")),
  ("From there: the *Golden Horn*, the Bosphorus and the old city.",P("Golden Horn Istanbul from Galata","GOLDEN HORN"),"riser"),
  ("Across the water: *Süleymaniye* and Topkapı Palace.",P("Suleymaniye Mosque view from Galata","SÜLEYMANİYE")),
  ("Right below the tower is another record: *Tünel*.",P("Tunel funicular Istanbul","TÜNEL")),

@@ -187,7 +187,7 @@
      "show": {
       "type": "photo",
       "search": "Hezarfen flight Galata",
-      "label": "HEZARFEN · AI",
+      "label": "HEZARFEN",
       "extra": 2,
       "ai": "17th century Ottoman man in a kaftan gliding with large handmade wooden-and-cloth bird wings over the Bosphorus strait, Istanbul skyline with mosques and minarets below, dramatic sky, realistic documentary reenactment photograph, wide shot",
       "ai_first": true
@@ -216,7 +216,7 @@
      "say": "Sonra kendine *kanat* yaptı ve kulenin tepesine çıktı.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower top balcony",
+      "search": "Galata Tower dome top closeup",
       "label": "KULENİN TEPESİ",
       "extra": 2
      }
@@ -501,7 +501,8 @@
       "search": "Galata Tower 19th century photograph without cone",
       "label": "KÜLAHSIZ KULE",
       "extra": 2,
-      "ai": "sepia 1870s photograph of a round medieval stone tower in Istanbul WITHOUT its conical roof, flat top with a small wooden structure, surrounded by old wooden houses, realistic historical photograph"
+      "ai": "sepia 1870s photograph of a round medieval stone tower in Istanbul WITHOUT its conical roof, flat top with a small wooden structure, surrounded by old wooden houses, realistic historical photograph",
+      "ai_first": true
      },
      "sfx": "hit"
     },
@@ -509,7 +510,7 @@
      "say": "*1854* fotoğraflarında sivri çatı yerinde.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower 1850s photograph",
+      "search": "Galata Tower James Robertson photograph 1850s",
       "label": "1854",
       "extra": 2
      }
@@ -670,7 +671,7 @@
      "say": "Seyir terası *51,65 metre* yükseklikte.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower balcony people",
+      "search": "Galata Tower observation deck",
       "label": "SEYİR TERASI",
       "extra": 2
      }
