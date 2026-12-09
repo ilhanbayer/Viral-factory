@@ -4,9 +4,9 @@
 
 **393 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** Dizi: Galata Kulesi'nin Sırları → Series: Secrets of Galata Tower (EN)
+**Sıradaki konular:** Dizi: Ağrı Dağı'nın Sırları → Series: Secrets of Mount Ararat (EN) → Dizi: Galata Kulesi'nin Sırları → Series: Secrets of Galata Tower (EN) → Dizi: Kız Kulesi'nin Sırları → Series: Secrets of Maiden's Tower (EN)
 
-Zapier yükleme çağrısı (toplam): 67 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 68 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|
