@@ -1,0 +1,746 @@
+{
+ "id": "S025e_zeugma_en",
+ "format": "story",
+ "title": "Series: Secrets of Zeugma (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Zeugma Mosaic Museum",
+  "Zeugma mosaic",
+  "Gaziantep"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "The world's largest mosaic museum is in *Gaziantep, Türkiye*.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma Mosaic Museum mosaic",
+      "label": "ZEUGMA MOSAIC MUSEUM",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It holds *2,448 square meters* of mosaics.",
+     "show": {
+      "type": "number",
+      "value": "2,448",
+      "label": "SQUARE METERS"
+     }
+    },
+    {
+     "say": "That's a stone picture bigger than *half a football field*.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma mosaic floor museum",
+      "label": "MOSAIC FLOORS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "All of it came from one ancient city on the Euphrates: *Zeugma*.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma ancient city",
+      "label": "ANCIENT ZEUGMA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The city sat on *both banks* of the river.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         37.86,
+         37.06
+        ],
+        "label": "Zeugma · Euphrates"
+       }
+      ],
+      "title": "THE EUPHRATES"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Reportedly it was founded by *Seleucus I* around 300 BC.",
+     "show": {
+      "type": "photo",
+      "search": "Seleucus I Nicator bust",
+      "label": "SELEUCUS I",
+      "extra": 2
+     }
+    },
+    {
+     "say": "A *bridge of boats* linked the two banks.",
+     "show": {
+      "type": "photo",
+      "search": "Roman pontoon bridge Euphrates",
+      "label": "BRIDGE OF BOATS",
+      "extra": 2,
+      "ai": "close view of a Roman pontoon bridge made of wooden boats tied together across the broad Euphrates river, Roman soldiers and merchants with camels crossing, hills in the background, realistic documentary reenactment painting, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "In Greek, *Zeugma* literally means 'bridge'.",
+     "show": {
+      "type": "sign",
+      "text": "ZEUGMA",
+      "style": "brown",
+      "tag": "= BRIDGE"
+     }
+    },
+    {
+     "say": "Under Rome, its population reached about *70,000*.",
+     "show": {
+      "type": "photo",
+      "search": "Roman city Euphrates villas",
+      "label": "ROMAN ZEUGMA",
+      "extra": 2,
+      "ai": "aerial wide view of a Roman era city in the 2nd century AD on both banks of the wide Euphrates river, terraced stone villas with red tile roofs on hillsides, a long pontoon bridge of boats connecting the two banks, golden afternoon light, realistic documentary reenactment, no modern buildings",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "The rich covered their floors with *mosaics*.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma mosaic Gaziantep",
+      "label": "VILLA FLOORS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 2: the most famous *eyes* in Türkiye.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "THE GYPSY",
+       "GIRL"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "2,448 M²",
+     "OF MOSAICS"
+    ],
+    "red": 1,
+    "photo_search": "Zeugma Mosaic Museum"
+   },
+   "broll": [
+    "Zeugma Mosaic Museum",
+    "Zeugma mosaic",
+    "Gaziantep",
+    "Euphrates river"
+   ],
+   "publish": {
+    "title": "The Biggest Mosaic Museum on Earth 🏛️ Part 1 #shorts",
+    "description": "The Zeugma Mosaic Museum in Gaziantep opened in 2011 and holds about 2,448 m² of mosaics, making it one of the largest mosaic museums in the world. Zeugma was made of two cities, Seleucia and Apamea, on opposite banks of the Euphrates; its name is Greek for 'bridge' or 'junction'.\n\nSources: Gaziantep Provincial Directorate of Culture and Tourism, Trafficking Culture, Daily Sabah, Hürriyet Daily News.\n\nSeries: Secrets of Zeugma — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#zeugma",
+     "#gaziantep",
+     "#mosaic",
+     "#history",
+     "#turkey",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Wherever you stand, these eyes *follow you*.",
+     "show": {
+      "type": "photo",
+      "search": "Gypsy Girl mosaic Zeugma",
+      "label": "THE GYPSY GIRL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "She's called the *Gypsy Girl*, the icon of Zeugma.",
+     "show": {
+      "type": "sign",
+      "text": "GYPSY GIRL",
+      "style": "brown",
+      "tag": "ICON OF ZEUGMA"
+     }
+    },
+    {
+     "say": "She was found in *1998* in a Roman villa.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "GYPSY GIRL",
+      "value": "1998",
+      "unit": "FOUND",
+      "sub": "ZEUGMA"
+     }
+    },
+    {
+     "say": "She lay right on the *dining room floor*.",
+     "show": {
+      "type": "photo",
+      "search": "Roman villa dining room mosaic floor",
+      "label": "DINING ROOM",
+      "extra": 2,
+      "ai": "interior of a wealthy Roman villa dining room in the 2nd century AD, a large colorful floor mosaic in the center, couches around it, oil lamps, frescoed walls, warm light, realistic documentary reenactment, no people",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Her upper part survived under a *fallen column*.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma excavation column",
+      "label": "EXCAVATION",
+      "extra": 2
+     }
+    },
+    {
+     "say": "But her name is a *guess*: no one knows who she is.",
+     "show": {
+      "type": "qmark",
+      "word": "WHO?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Some say a *goddess*, others a young woman.",
+     "show": {
+      "type": "split",
+      "top": "GODDESS",
+      "bottom": "YOUNG WOMAN",
+      "badge": "YOUR GUESS?"
+     }
+    },
+    {
+     "say": "The secret is her *gaze*: her pupils look slightly to the side.",
+     "show": {
+      "type": "photo",
+      "search": "Gypsy Girl mosaic eyes closeup",
+      "label": "THE GAZE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The museum gives her a *dim, maze-like* room of her own.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma Mosaic Museum interior",
+      "label": "HER OWN ROOM",
+      "extra": 2
+     }
+    },
+    {
+     "say": "But for decades, *pieces* of this mosaic were missing.",
+     "show": {
+      "type": "photo",
+      "search": "Gypsy Girl mosaic Gaziantep museum",
+      "label": "MISSING PIECES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 3: how the pieces turned up in *America*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "THE LOST",
+       "PIECES"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THE GYPSY",
+     "GIRL"
+    ],
+    "red": 1,
+    "photo_search": "Gypsy Girl mosaic Zeugma"
+   },
+   "broll": [
+    "Gypsy Girl mosaic",
+    "Zeugma Mosaic Museum",
+    "Zeugma mosaic",
+    "Gaziantep museum"
+   ],
+   "publish": {
+    "title": "The Mosaic Whose Eyes Follow You 👁️ Part 2 #shorts",
+    "description": "Zeugma's icon, the 'Gypsy Girl' mosaic, was found in 1998 on the dining-room floor of a Roman villa. The name comes from a resemblance; who she really depicts is unknown. The museum displays her in a dim, labyrinth-like room of her own.\n\nSources: Gaziantep Provincial Directorate of Culture and Tourism, Trafficking Culture, Daily Sabah, Hürriyet Daily News.\n\nSeries: Secrets of Zeugma — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#zeugma",
+     "#gaziantep",
+     "#mosaic",
+     "#history",
+     "#turkey",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "A stolen mosaic came home after *53 years*.",
+     "show": {
+      "type": "photo",
+      "search": "Gypsy Girl mosaic Zeugma museum",
+      "label": "THE GYPSY GIRL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "In the *1960s*, looters secretly dug at Zeugma.",
+     "show": {
+      "type": "photo",
+      "search": "1960s looters cutting Roman mosaic",
+      "label": "ILLEGAL DIG",
+      "extra": 2,
+      "ai": "1960s night scene, flashlights illuminating an ancient Roman floor mosaic in a dug pit, hands with chisels cutting a square piece of mosaic, dusty, realistic documentary reenactment photograph, faces not visible",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "They cut out *12 pieces* of the Gypsy Girl.",
+     "show": {
+      "type": "number",
+      "value": "12",
+      "label": "PIECES"
+     }
+    },
+    {
+     "say": "The pieces crossed the ocean to *America*.",
+     "show": {
+      "type": "split",
+      "top": "ZEUGMA",
+      "bottom": "OHIO · USA",
+      "badge": "~6,000 MI"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "In *1965*, a university in Ohio bought them.",
+     "show": {
+      "type": "photo",
+      "search": "Bowling Green State University campus",
+      "label": "BOWLING GREEN STATE U.",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The price: about *35,000 dollars*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "SALE",
+      "value": "35,000",
+      "unit": "DOLLARS",
+      "sub": "1965"
+     }
+    },
+    {
+     "say": "For years they sat on display *under a glass floor*.",
+     "show": {
+      "type": "photo",
+      "search": "Bowling Green State University building",
+      "label": "UNDER GLASS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In *2012*, a researcher traced them back to Zeugma.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma mosaic fragment",
+      "label": "TRACED",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And in *November 2018*, they flew home to Türkiye.",
+     "show": {
+      "type": "photo",
+      "search": "Gaziantep city",
+      "label": "BACK IN GAZIANTEP",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Today the Gypsy Girl looks *whole* again.",
+     "show": {
+      "type": "photo",
+      "search": "Gypsy Girl mosaic",
+      "label": "REUNITED",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 4: why part of the city is *underwater*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "UNDER",
+       "WATER"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "53 YEARS",
+     "LATER"
+    ],
+    "red": 1,
+    "photo_search": "Gypsy Girl mosaic"
+   },
+   "broll": [
+    "Zeugma mosaic",
+    "Bowling Green State University",
+    "Gaziantep",
+    "Zeugma Mosaic Museum"
+   ],
+   "publish": {
+    "title": "A Stolen Mosaic Came Home After 53 Years 🔙 Part 3 #shorts",
+    "description": "Twelve pieces of the Gypsy Girl mosaic were smuggled out in the 1960s and sold in 1965 to Bowling Green State University in Ohio. Research in 2012 traced them to Zeugma; in November 2018 they flew back to Türkiye and were reunited with the mosaic in Gaziantep.\n\nSources: Gaziantep Provincial Directorate of Culture and Tourism, Trafficking Culture, Daily Sabah, Hürriyet Daily News.\n\nSeries: Secrets of Zeugma — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#zeugma",
+     "#gaziantep",
+     "#mosaic",
+     "#history",
+     "#turkey",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Part of this ancient city now lies *underwater*.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma Euphrates Birecik Dam lake",
+      "label": "BIRECIK DAM LAKE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Zeugma's first disaster came in the *3rd century AD*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "3RD",
+       "CENTURY AD"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "According to sources, a *Sasanian* army burned the city.",
+     "show": {
+      "type": "photo",
+      "search": "Sasanian army siege Roman city",
+      "label": "SASANIAN ATTACK",
+      "extra": 2,
+      "ai": "3rd century AD siege: Sasanian Persian cavalry with armor and banners attacking a Roman city on the Euphrates, smoke rising from burning houses, dramatic sky, realistic documentary reenactment oil painting, wide shot, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Burning roofs collapsed right onto the *mosaics*.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma house ruins mosaic",
+      "label": "FALLEN HOUSES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "So the mosaics stayed *protected* under the earth.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma mosaic excavation",
+      "label": "UNDER THE EARTH",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Then came *2000*: the Birecik Dam was filling up.",
+     "show": {
+      "type": "photo",
+      "search": "Birecik Dam Euphrates",
+      "label": "BIRECIK DAM",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "As the water rose, archaeologists *raced the clock*.",
+     "show": {
+      "type": "photo",
+      "search": "rescue excavation flooding Roman villa",
+      "label": "RESCUE DIG",
+      "extra": 2,
+      "ai": "year 2000 rescue excavation: muddy brown river water rising into a half excavated Roman villa with mosaic floors, archaeologists in hats carrying buckets and lifting a rolled mosaic panel, urgent atmosphere, realistic documentary photograph, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "From May to late June they dug *day and night*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "RESCUE DIG",
+      "value": "2000",
+      "unit": "YEAR",
+      "sub": "MAY › JUNE"
+     }
+    },
+    {
+     "say": "They saved mosaics, frescoes and a bronze *statue of Mars*.",
+     "show": {
+      "type": "photo",
+      "search": "Mars statue Zeugma bronze",
+      "label": "STATUE OF MARS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "But part of the city stayed under the *Euphrates* forever.",
+     "show": {
+      "type": "photo",
+      "search": "Euphrates river Birecik",
+      "label": "THE EUPHRATES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 5: the *treasures* they saved.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "THE SAVED",
+       "TREASURES"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "UNDER",
+     "WATER"
+    ],
+    "red": 1,
+    "photo_search": "Zeugma Birecik dam"
+   },
+   "broll": [
+    "Birecik Dam",
+    "Euphrates river Turkey",
+    "Zeugma ancient city",
+    "Zeugma excavation"
+   ],
+   "publish": {
+    "title": "This Ancient City Was Swallowed by a Dam 🌊 Part 4 #shorts",
+    "description": "According to sources, Zeugma was sacked by the Sasanian Persians in the 3rd century AD (252-253). In 2000 the rising waters of the Birecik Dam flooded part of the city; a rescue excavation in May-June 2000 saved mosaics, frescoes and a bronze statue of Mars.\n\nSources: Gaziantep Provincial Directorate of Culture and Tourism, Trafficking Culture, Daily Sabah, Hürriyet Daily News.\n\nSeries: Secrets of Zeugma — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#zeugma",
+     "#gaziantep",
+     "#mosaic",
+     "#history",
+     "#turkey",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Five treasures saved from the water: which is *your favourite*?",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma Mosaic Museum hall",
+      "label": "ZEUGMA MUSEUM",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "One: *Poseidon*, god of the seas.",
+     "show": {
+      "type": "photo",
+      "search": "Poseidon mosaic Zeugma",
+      "label": "POSEIDON",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Two: *Oceanus and Tethys*, the ocean's divine couple.",
+     "show": {
+      "type": "photo",
+      "search": "Oceanus Tethys mosaic Zeugma",
+      "label": "OCEANUS AND TETHYS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Three: *Andromeda*, the princess saved from a sea monster.",
+     "show": {
+      "type": "photo",
+      "search": "Perseus Andromeda mosaic Zeugma",
+      "label": "PERSEUS AND ANDROMEDA",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Four: a bronze statue of *Mars*, god of war.",
+     "show": {
+      "type": "photo",
+      "search": "Mars statue Zeugma Mosaic Museum",
+      "label": "STATUE OF MARS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Five: *140 square meters* of wall frescoes.",
+     "show": {
+      "type": "number",
+      "value": "140",
+      "label": "SQ M OF FRESCOES"
+     }
+    },
+    {
+     "say": "There are also *4 Roman fountains* and 20 columns.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma Mosaic Museum fountain",
+      "label": "ROMAN FOUNTAIN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Conservators cleaned millions of tiny stones *one by one*.",
+     "show": {
+      "type": "photo",
+      "search": "mosaic conservation lab",
+      "label": "CONSERVATION",
+      "extra": 2,
+      "ai": "museum conservation lab: conservators in white coats cleaning a large Roman floor mosaic fragment on a table with brushes, bright lights, realistic documentary photograph, faces not in close-up"
+     }
+    },
+    {
+     "say": "And the museum survived even the huge *2023 earthquake*.",
+     "show": {
+      "type": "photo",
+      "search": "Zeugma Mosaic Museum building",
+      "label": "THE MUSEUM",
+      "extra": 2
+     }
+    },
+    {
+     "say": "That's the series! Have you *seen Zeugma*? Tell us below.",
+     "show": {
+      "type": "split",
+      "top": "I HAVE",
+      "bottom": "NOT YET",
+      "badge": "YOU?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "5",
+     "TREASURES"
+    ],
+    "red": 1,
+    "photo_search": "Zeugma Mosaic Museum"
+   },
+   "broll": [
+    "Zeugma Mosaic Museum",
+    "Zeugma mosaic",
+    "Poseidon mosaic Zeugma",
+    "Gaziantep museum"
+   ],
+   "publish": {
+    "title": "5 Treasures Saved From Zeugma 💎 Part 5 #shorts",
+    "description": "Besides about 2,448 m² of mosaics, the Zeugma Mosaic Museum holds 140 m² of frescoes, 4 Roman fountains and a bronze statue of Mars. The Poseidon, Oceanus and Tethys, and Perseus and Andromeda mosaics are visitor favourites. The museum came through the 2023 earthquake without major damage.\n\nSources: Gaziantep Provincial Directorate of Culture and Tourism, Trafficking Culture, Daily Sabah, Hürriyet Daily News.\n\nSeries: Secrets of Zeugma — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#zeugma",
+     "#gaziantep",
+     "#mosaic",
+     "#history",
+     "#turkey",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}

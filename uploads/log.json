@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 23,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı)"
+   "uploads": 25,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE)"
   }
  },
  "uploaded": {
@@ -424,6 +424,11 @@
     "tiktok"
    ],
    "quality": "9,0"
+  },
+  "ig_log_2026-12-09": {
+   "post": "S012 B3",
+   "instagram": "https://www.instagram.com/reel/Dgu9uIFM8gZ/",
+   "tiktok": "ERROR TikTok was disconnected"
   }
  },
  "en_channel": {
@@ -452,7 +457,8 @@
    "video-14-S012e_troy_en_part1": "XzlSBUvWnp8",
    "video-14-S012e_troy_en_part2": "WSbyNtSQN2Y",
    "video-14-S012e_troy_en_part3": "pi3z3CISNCs",
-   "video-14-S012e_troy_en_part4": "zcLpReIvXgI"
+   "video-14-S012e_troy_en_part4": "zcLpReIvXgI",
+   "video-14-S012e_troy_en_part5": "PaBmInUhlRE"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -513,6 +519,11 @@
    "subscribers": 0,
    "views": 2040,
    "videos": 20
+  },
+  "stats_2026-12-10": {
+   "subscribers": 0,
+   "views": 2083,
+   "videos": 21
   }
  },
  "tr_channel": {
@@ -595,8 +606,6 @@
    "S012_part4": "2026-12-10T19:00"
   },
   "drafts": [
-   "S012_part5 11 Ara",
-   "S013_part1-5 12-16 Ara",
    "S011 uzun 20 Ara",
    "S012 uzun 21 Ara"
   ],
@@ -607,7 +616,16 @@
    "S010 B5 29 Kas 17:00",
    "S009 uzun 28 Kas",
    "S010 uzun 30 Kas 15:00 (bekleniyor)"
-  ]
+  ],
+  "ig_only": {
+   "S012_part5": "2026-12-11T19:00",
+   "S013_part1": "2026-12-12T19:00",
+   "S013_part2": "2026-12-13T19:00",
+   "S013_part3": "2026-12-14T19:00",
+   "S013_part4": "2026-12-15T19:00",
+   "S013_part5": "2026-12-16T19:00"
+  },
+  "note_10_ara": "TikTok 4 Ara'dan beri bağlantısız (hata veren gönderiler kotaya sayılmıyor varsayımıyla): 11-16 Ara taslakları YALNIZ Instagram olarak taslaktan çıkarıldı (Aralık kullanımı tahmini IG 16 + TT 3 = 19/20)."
  },
  "quality_ok_unpublished": {
   "S014_pamukkale (video-26)": "TR 9,0-9,1 / EN 9,0 — onaylı; dağıtım sırası bekliyor",
