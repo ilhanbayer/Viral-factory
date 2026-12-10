@@ -23,7 +23,7 @@
      "say": "Türkiye's highest mountain is actually *a volcano*.",
      "show": {
       "type": "photo",
-      "search": "Mount Ararat from Dogubayazit",
+      "search": "Mount Ararat Dogubayazit Agri Dagi",
       "label": "MOUNT ARARAT · 5,137 M",
       "extra": 2
      },
@@ -202,7 +202,7 @@
      "say": "Europe gave that name to this peak: *Mount Ararat*.",
      "show": {
       "type": "photo",
-      "search": "Mount Ararat",
+      "search": "Greater Ararat snow peak",
       "label": "MOUNT ARARAT",
       "extra": 2
      }
@@ -292,9 +292,10 @@
      "say": "In the 1200s, *Marco Polo* also wrote that the ark was said to rest here.",
      "show": {
       "type": "photo",
-      "search": "Marco Polo portrait",
+      "search": "Marco Polo mosaic Palazzo Tursi",
       "label": "MARCO POLO",
-      "extra": 2
+      "extra": 2,
+      "ai": "13th century Venetian merchant traveller with a caravan of camels on a high plateau, a huge snow-capped volcano on the horizon, medieval manuscript illumination style painting"
      }
     },
     {
@@ -514,7 +515,7 @@
      "say": "Until *1829*, nobody had reached Ararat's summit.",
      "show": {
       "type": "photo",
-      "search": "Mount Ararat summit",
+      "search": "Mount Ararat Dogubayazit",
       "label": "ARARAT SUMMIT",
       "extra": 2
      },
@@ -594,9 +595,10 @@
      "say": "Today you need a *special permit* and a guide to climb.",
      "show": {
       "type": "photo",
-      "search": "Mount Ararat climbers",
+      "search": "Ararat climbing expedition snow",
       "label": "THE CLIMBING ROUTE",
-      "extra": 2
+      "extra": 2,
+      "ai": "a line of modern mountaineers with backpacks and ice axes climbing a steep snowy ridge of a huge volcano, tents far below, realistic documentary photograph, wide shot, faces not visible"
      }
     },
     {
@@ -638,8 +640,8 @@
     "photo_search": "Mount Ararat climbers"
    },
    "broll": [
-    "Mount Ararat climbing",
-    "Mount Ararat summit",
+    "Ararat glacier summit",
+    "Ahora Gorge",
     "Ararat glacier",
     "Mount Ararat base camp"
    ],
@@ -692,7 +694,7 @@
      "say": "A *giant landslide* broke off the mountainside.",
      "show": {
       "type": "photo",
-      "search": "Ararat landslide",
+      "search": "Ahora Gorge Ararat north face",
       "label": "GIANT LANDSLIDE",
       "extra": 2,
       "ai": "documentary reenactment: a massive landslide and mudflow pouring down the snowy flank of a huge volcano toward a small stone village and monastery in 1840, dust clouds, dramatic light, seen from far away, no text",
