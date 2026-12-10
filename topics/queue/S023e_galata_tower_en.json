@@ -189,7 +189,7 @@
       "search": "Hezarfen flight Galata",
       "label": "HEZARFEN",
       "extra": 2,
-      "ai": "17th century Ottoman man in a long kaftan and turban seen from behind, gliding with large handmade wings of wooden ribs and canvas cloth, high above the Bosphorus strait, below him 17th century Istanbul with only domes, minarets and wooden houses, no modern buildings, no skyscrapers, realistic documentary reenactment oil painting, wide shot, man small in frame",
+      "ai": "oil painting in the style of a 19th-century orientalist artist, 1630s Constantinople: a man in a long kaftan and turban with large handmade wings of wooden ribs and canvas leaping from the top balcony of the round medieval stone Galata Tower with its pointed conical roof, below him the Golden Horn with wooden sailing galleons, Ottoman domes and minarets on the far shore, golden sunset light, dramatic wide shot, man small in frame",
       "ai_first": true
      },
      "sfx": "hit"
@@ -216,9 +216,11 @@
      "say": "Then he built *wings* of his own and climbed the tower.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower dome top closeup",
+      "search": "Galata Tower top balcony",
       "label": "THE TOP",
-      "extra": 2
+      "extra": 2,
+      "ai": "oil painting, 17th century Istanbul: a man in a kaftan with handmade wooden-and-canvas wings strapped to his arms standing on the stone parapet at the very top of the medieval round Galata Tower, its pointed conical stone roof right behind him, wind blowing his clothes, far below the Golden Horn with sailing ships and Ottoman domes, realistic documentary reenactment painting",
+      "ai_first": true
      }
     },
     {
@@ -510,9 +512,10 @@
      "say": "In *1854* photos, the cone is still there.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower James Robertson photograph 1850s",
+      "search": "Galata Tower 19th century photograph",
       "label": "1854",
-      "extra": 2
+      "extra": 2,
+      "ai": "1850s sepia albumen photograph of the medieval round stone Galata Tower in Istanbul with its tall pointed conical roof, rising above crowded old wooden houses on a hill, realistic historical photograph"
      }
     },
     {
@@ -558,9 +561,10 @@
      "say": "The inside was rebuilt in *concrete*, and the public could climb it.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower interior",
+      "search": "Galata Tower inside museum",
       "label": "INSIDE",
-      "extra": 2
+      "extra": 2,
+      "ai": "interior of the medieval round stone Galata Tower museum in Istanbul: thick curved stone walls, a wooden floor, glass display cases with Genoese and Ottoman artifacts, warm spotlights, realistic photograph"
      }
     },
     {

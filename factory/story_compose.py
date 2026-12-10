@@ -509,6 +509,19 @@ def _vivid_score(path):
     return col + 0.35 * gray.std() - 0.25 * abs(bright - 140)
 
 
+ART_WORDS = ("sketch", "drawing", "zeichnung", "dessin", "engraving", "gravure", "stich", "lithograph",
+             "litho", "etching", "radierung", "illustration", "woodcut", "coin", "münze", "medal", "stamp",
+             "postage", "banknote", "diagram", "plan of", "karte", "carte", " map", "map ", "_map", "-map")
+
+
+def _art_penalty(query, title):
+    """10 Ara: aramada istenmediyse gravür/eskiz/sikke/pul/harita dosyalarına ceza puanı.
+    (ör. 'Mount Ararat Dogubayazit' kancasında 19. yy karakalem eskiz, 'Galata Tower James Robertson 1850s'
+    aramasında Robertson'ın bastığı sikkeler geliyordu.)"""
+    q, t = query.lower(), title.lower()
+    return -5 if any(w in t and w.strip(" _-") not in q for w in ART_WORDS) else 0
+
+
 GENERIC_WORDS = {"aerial", "view", "ancient", "ruins", "photo", "image", "panorama", "interior", "exterior",
                  "inside", "outside", "night", "statue", "museum", "detail", "turkey", "türkiye"}
 
@@ -531,7 +544,7 @@ def _vivid_pick(query, cache, n=5, require_subject=False):
         freq = {k: sum(1 for t in titles if k[:6] in t.lower()) for k in keys}
         common = {k for k in keys if titles and freq[k] > len(titles) / 2}
         wt = {k: (1 if k in common else 3) for k in keys}
-        sc = {t: sum(wt[k] for k in keys if k[:6] in t.lower()) for t in titles}
+        sc = {t: sum(wt[k] for k in keys if k[:6] in t.lower()) + _art_penalty(query, t) for t in titles}
         best = max(sc.values()) if sc else 0
         if best > 0:
             titles = [t for t in titles if sc[t] == best]
@@ -569,7 +582,7 @@ def _rank_titles(query, titles):
     freq = {k: sum(1 for t in titles if k[:6] in t.lower()) for k in keys}
     common = {k for k in keys if freq[k] > len(titles) / 2}
     wt = {k: (1 if k in common else 3) for k in keys}
-    sc = {t: sum(wt[k] for k in keys if k[:6] in t.lower()) for t in titles}
+    sc = {t: sum(wt[k] for k in keys if k[:6] in t.lower()) + _art_penalty(query, t) for t in titles}
     ranked = sorted(titles, key=lambda t: -sc[t])   # kararlı sıralama: eşitlikte Commons sırası korunur
     subj = [k for k in keys if k not in common]
     missing = bool(subj) and not any(k[:6] in t.lower() for t in titles for k in subj)

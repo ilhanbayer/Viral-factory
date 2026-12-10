@@ -189,7 +189,7 @@
       "search": "Hezarfen flight Galata",
       "label": "HEZARFEN",
       "extra": 2,
-      "ai": "17th century Ottoman man in a kaftan gliding with large handmade wooden-and-cloth bird wings over the Bosphorus strait, Istanbul skyline with mosques and minarets below, dramatic sky, realistic documentary reenactment photograph, wide shot",
+      "ai": "oil painting in the style of a 19th-century orientalist artist, 1630s Constantinople: a man in a long kaftan and turban with large handmade wings of wooden ribs and canvas leaping from the top balcony of the round medieval stone Galata Tower with its pointed conical roof, below him the Golden Horn with wooden sailing galleons, Ottoman domes and minarets on the far shore, golden sunset light, dramatic wide shot, man small in frame",
       "ai_first": true
      },
      "sfx": "hit"
@@ -216,9 +216,11 @@
      "say": "Sonra kendine *kanat* yaptı ve kulenin tepesine çıktı.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower dome top closeup",
+      "search": "Galata Tower top balcony",
       "label": "KULENİN TEPESİ",
-      "extra": 2
+      "extra": 2,
+      "ai": "oil painting, 17th century Istanbul: a man in a kaftan with handmade wooden-and-canvas wings strapped to his arms standing on the stone parapet at the very top of the medieval round Galata Tower, its pointed conical stone roof right behind him, wind blowing his clothes, far below the Golden Horn with sailing ships and Ottoman domes, realistic documentary reenactment painting",
+      "ai_first": true
      }
     },
     {
@@ -501,7 +503,7 @@
       "search": "Galata Tower 19th century photograph without cone",
       "label": "KÜLAHSIZ KULE",
       "extra": 2,
-      "ai": "sepia 1870s photograph of a round medieval stone tower in Istanbul WITHOUT its conical roof, flat top with a small wooden structure, surrounded by old wooden houses, realistic historical photograph",
+      "ai": "sepia 1870s albumen photograph of a squat round medieval stone tower with a completely FLAT top: a flat stone terrace with a low wooden balustrade and a tiny wooden lookout hut, absolutely no conical roof, no spire, no pointed top, surrounded by old wooden houses of Istanbul, realistic historical photograph",
       "ai_first": true
      },
      "sfx": "hit"
@@ -510,9 +512,10 @@
      "say": "*1854* fotoğraflarında sivri çatı yerinde.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower James Robertson photograph 1850s",
+      "search": "Galata Tower 19th century photograph",
       "label": "1854",
-      "extra": 2
+      "extra": 2,
+      "ai": "1850s sepia albumen photograph of the medieval round stone Galata Tower in Istanbul with its tall pointed conical roof, rising above crowded old wooden houses on a hill, realistic historical photograph"
      }
     },
     {
@@ -558,9 +561,10 @@
      "say": "İçi *betonla* yenilendi ve kule halka açıldı.",
      "show": {
       "type": "photo",
-      "search": "Galata Tower interior",
+      "search": "Galata Tower inside museum",
       "label": "İÇ MEKÂN",
-      "extra": 2
+      "extra": 2,
+      "ai": "interior of the medieval round stone Galata Tower museum in Istanbul: thick curved stone walls, a wooden floor, glass display cases with Genoese and Ottoman artifacts, warm spotlights, realistic photograph"
      }
     },
     {

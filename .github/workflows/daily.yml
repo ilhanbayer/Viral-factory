@@ -84,4 +84,9 @@ jobs:
           git add topics README.md
           git diff --cached --quiet && exit 0
           git commit -m "Panel ve konu kuyruğu güncellendi [skip ci]"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+          # 10 Ara: README çakışması yüzünden kuyruk silme commit'i kayboluyor, dizi ertesi gün yeniden üretiliyordu.
+          # Çakışmada botun sürümü (-X theirs = yeniden uygulanan commit) alınır; olmazsa rebase iptal edilip tekrar denenir.
+          for i in 1 2 3 4; do
+            if git pull --rebase -X theirs -q origin main; then git push && break; else git rebase --abort || true; fi
+            sleep $((i*7))
+          done
