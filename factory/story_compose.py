@@ -446,6 +446,8 @@ def fetch_extra(query, cache, n=2):
         titles = _commons_search(query)
     except Exception:
         return out
+    # 11 Ara: b-roll/ek karelerde de yabancı yer tuzakları (Tallinn, New York…) ve istenmeyen eskiz/sikke elenir
+    titles = [t for t in titles if _art_penalty(query, t) == 0] or titles[:0]
     for tt in titles:
         if len(out) >= n:
             break
@@ -493,6 +495,11 @@ def _ai_photo(sh, cache):
     sh["_ai"] = True
     tag = "AI · TEMSİLİ" if ST.LANG != "en" else "AI ILLUSTRATION"
     lab = sh.get("label") or ""
+    if "TEMSİLİ" in lab.upper() or "ILLUSTRATION" in lab.upper():   # 11 Ara: senaryo etiketi zaten tam ('… · AI · TEMSİLİ')
+        AI_USED[0] = True
+        sh["label"] = lab
+        print("  [ai-görsel] üretildi:", sh["ai"][:60])
+        return True
     for t in (" · AI", "· AI", "AI ·"):   # 9 Ara: senaryo etiketinde zaten 'AI' varsa 'AI · AI · TEMSİLİ' olmasın
         if lab.endswith(t.strip()) or lab.endswith(t):
             lab = lab[: -len(t)].strip(" ·")
@@ -524,12 +531,25 @@ ART_WORDS = ("sketch", "drawing", "zeichnung", "dessin", "engraving", "gravure",
              "postage", "banknote", "diagram", "plan of", "karte", "carte", " map", "map ", "_map", "-map")
 
 
+# 11 Ara: aynı adı taşıyan yabancı yerler/yanlış şehirler ('Maiden's Tower' → Tallinn'deki Neitsitorn,
+# Bakü'deki Kız Kalesi; 'scaffolding/aerial' → New York gökdelenleri; 'Ararat' → ABD/Avustralya kasabaları).
+# Aramada açıkça geçmiyorsa bu adları taşıyan dosyalar −6 puan alır.
+FOREIGN_TRAPS = ("tallinn", "estonia", "neitsitorn", "kiek in de", "baku", "bakı", "azerbaijan", "qız qalası",
+                 "new york", "manhattan", "brooklyn", "world trade", "nyc", "yerevan", "armenia", "victoria, australia",
+                 "ararat, victoria", "kansas", "chicago", "los angeles", "las vegas", "dubai", "shanghai", "hong kong")
+
+
+def _foreign_penalty(query, title):
+    q, t = query.lower(), title.lower()
+    return -6 if any(w in t and w not in q for w in FOREIGN_TRAPS) else 0
+
+
 def _art_penalty(query, title):
     """10 Ara: aramada istenmediyse gravür/eskiz/sikke/pul/harita dosyalarına ceza puanı.
     (ör. 'Mount Ararat Dogubayazit' kancasında 19. yy karakalem eskiz, 'Galata Tower James Robertson 1850s'
     aramasında Robertson'ın bastığı sikkeler geliyordu.)"""
     q, t = query.lower(), title.lower()
-    return -5 if any(w in t and w.strip(" _-") not in q for w in ART_WORDS) else 0
+    return (-5 if any(w in t and w.strip(" _-") not in q for w in ART_WORDS) else 0) + _foreign_penalty(query, title)
 
 
 GENERIC_WORDS = {"aerial", "view", "ancient", "ruins", "photo", "image", "panorama", "interior", "exterior",
@@ -837,6 +857,17 @@ def produce_one(vid, beats, fmt, brand, theme, publish, out_dir, use_tts=True, w
     if beats and beats[0].get("show", {}).get("type") == "photo":
         beats[0]["show"]["hook"] = True   # 29 Kas: kanca = en canlı aday + tam ekran açılış
     fetch_photos(beats, os.path.join(out_dir, "_photos"))
+    # 11 Ara: senaryo etiketinde 'AI · TEMSİLİ' yazıyor ama AI üretilemeyip gerçek fotoğrafa düşüldüyse
+    # etiketten AI ibaresini kaldır (ör. 'LEANDROS · AI · TEMSİLİ' altında ahşap kapı fotoğrafı görünüyordu)
+    for b_ in beats:
+        sh_ = b_.get("show", {})
+        if sh_.get("type") == "photo" and not sh_.get("_ai") and sh_.get("label"):
+            lab_ = sh_["label"]
+            for t_ in (" · AI · TEMSİLİ", " · AI ILLUSTRATION", " · AI"):
+                lab_ = lab_.replace(t_, "")
+            if lab_ != sh_["label"]:
+                print(f"  [etiket] AI üretilemedi, etiket düzeltildi: {sh_['label']} → {lab_}")
+                sh_["label"] = lab_
     if beats and beats[0].get("show", {}).get("type") == "photo":
         beats[0]["show"].setdefault("circle", True)   # kanca: ilk fotoğrafta kırmızı daire vurgusu
     broll_paths = fetch_broll(broll_terms, os.path.join(out_dir, "_photos"))

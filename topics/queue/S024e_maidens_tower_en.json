@@ -1,0 +1,757 @@
+{
+ "id": "S024e_maidens_tower_en",
+ "format": "story",
+ "title": "Series: Secrets of Maiden's Tower (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Maiden's Tower Istanbul",
+  "Uskudar Istanbul",
+  "Bosphorus Istanbul"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "This tower in the middle of the Bosphorus hides a *2,400-year* secret.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul sunset",
+      "label": "MAIDEN'S TOWER",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It sits just *200 meters* off the shore of Üsküdar, Istanbul.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul from Uskudar",
+      "label": "ÜSKÜDAR · 200 M",
+      "extra": 2
+     }
+    },
+    {
+     "say": "On a tiny *rocky islet* in the sea.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul aerial islet",
+      "label": "ROCKY ISLET",
+      "extra": 2,
+      "ai": "aerial drone photograph of the small white Maiden's Tower (Kiz Kulesi) on its tiny rocky islet in the Bosphorus, Istanbul, Uskudar shore nearby, blue water, realistic travel photo"
+     }
+    },
+    {
+     "say": "The story begins in *408 BC*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "FIRST BUILDING",
+      "value": "408 BC",
+      "unit": "YEAR",
+      "sub": "ALCIBIADES"
+     }
+    },
+    {
+     "say": "The Athenian general *Alcibiades* built something here.",
+     "show": {
+      "type": "sign",
+      "text": "ALCIBIADES",
+      "style": "brown",
+      "tag": "ATHENIAN GENERAL"
+     }
+    },
+    {
+     "say": "Most likely a *customs station*.",
+     "show": {
+      "type": "photo",
+      "search": "ancient ships toll Bosphorus",
+      "label": "CUSTOMS",
+      "extra": 2,
+      "ai": "ancient Greek trireme warships and merchant ships stopped at a small rocky islet in the Bosphorus strait, 5th century BC, an official on the rock collecting toll from sailors, hills of the Asian shore behind, realistic documentary reenactment painting, wide shot",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Every ship sailing down from the Black Sea had to *pay a toll*.",
+     "show": {
+      "type": "split",
+      "top": "BLACK SEA",
+      "bottom": "MEDITERRANEAN",
+      "badge": "TOLL"
+     }
+    },
+    {
+     "say": "Its name today comes from a *legend*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul night lights",
+      "label": "MAIDEN'S TOWER · NIGHT",
+      "extra": 2
+     }
+    },
+    {
+     "say": "But its real history is even *stranger*.",
+     "show": {
+      "type": "qmark",
+      "word": "WHY?"
+     }
+    },
+    {
+     "say": "Part 2: the *giant iron chain* across the Bosphorus.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "IRON",
+       "CHAIN"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "2,400",
+     "YEARS OLD"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Kiz Kulesi",
+    "Uskudar Istanbul",
+    "Bosphorus Istanbul"
+   ],
+   "publish": {
+    "title": "A 2,400-Year-Old Tower in the Bosphorus 🗼 Part 1 #shorts",
+    "description": "The Maiden's Tower (Kız Kulesi) stands on a tiny islet about 200 m off the shore of Üsküdar, Istanbul. The Athenian general Alcibiades probably built a customs station here in 408 BC for ships coming from the Black Sea. Türkiye's culture minister puts its history at roughly 2,400 years.\n\nSources: Maiden's Tower official site (kizkulesi.gov.tr), Anadolu Agency, Wikipedia (Maiden's Tower).\n\nSeries: Secrets of Maiden's Tower — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#maidenstower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "An *iron chain* once ran from this tower to the other shore.",
+     "show": {
+      "type": "photo",
+      "search": "Byzantine chain Bosphorus tower",
+      "label": "IRON CHAIN",
+      "extra": 2,
+      "ai": "documentary reenactment painting, foreground dominated by a massive rusty iron chain with huge links rising out of the Bosphorus water, stretching from a small medieval Byzantine stone tower on a rocky islet toward the walls of Constantinople, 12th century, ships, overcast sky, realistic",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The year is *1110*. Byzantine Emperor *Alexios Komnenos*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "WOODEN TOWER",
+      "value": "1110",
+      "unit": "YEAR",
+      "sub": "BYZANTIUM"
+     }
+    },
+    {
+     "say": "He built a *wooden* tower on the islet.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul old engraving",
+      "label": "THE FIRST TOWER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And protected it with a *stone wall*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul stone walls",
+      "label": "STONE WALL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "A chain stretched to *Mangana* on the European side.",
+     "show": {
+      "type": "split",
+      "top": "ASIA",
+      "bottom": "EUROPE",
+      "badge": "CHAIN"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Today that's the *Sarayburnu* point.",
+     "show": {
+      "type": "photo",
+      "search": "Sarayburnu Istanbul",
+      "label": "SARAYBURNU",
+      "extra": 2
+     }
+    },
+    {
+     "say": "A defensive wall also linked the islet to the *Asian shore*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul Uskudar shore",
+      "label": "ASIAN SHORE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Its remains are still visible *under the water*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul rocks water",
+      "label": "UNDERWATER",
+      "extra": 2,
+      "ai": "underwater-looking view of large old stone blocks and rocks of a submerged medieval sea wall just below clear Bosphorus water surface, small tower visible above, realistic photo"
+     }
+    },
+    {
+     "say": "In *1453* a Venetian commander defended the tower.",
+     "show": {
+      "type": "sign",
+      "text": "TREVISANO",
+      "style": "brown",
+      "tag": "VENETIAN COMMANDER"
+     }
+    },
+    {
+     "say": "After the conquest, the Ottomans made it a *watchtower*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul watchtower Bosphorus",
+      "label": "WATCHTOWER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 3: the tower *collapsed*, then *burned*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "COLLAPSED",
+       "BURNED"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THEY CHAINED",
+     "THE BOSPHORUS"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Bosphorus Istanbul",
+    "Sarayburnu Istanbul",
+    "Topkapi Palace from sea"
+   ],
+   "publish": {
+    "title": "An Iron Chain Across the Bosphorus ⛓️ Part 2 #shorts",
+    "description": "In 1110 Byzantine Emperor Alexios I Komnenos built a wooden tower protected by a stone wall on the islet; an iron chain stretched from it to the Mangana quarter on the European shore. In 1453 a garrison under the Venetian Gabriele Trevisano held the tower; after the conquest the Ottomans used it as a watchtower.\n\nSources: Maiden's Tower official site (kizkulesi.gov.tr), Anadolu Agency, Wikipedia (Maiden's Tower).\n\nSeries: Secrets of Maiden's Tower — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#maidenstower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "This tower was *destroyed* once and *burned* once.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul fire 1721",
+      "label": "FIRE OF 1721",
+      "extra": 2,
+      "ai": "night scene, a small stone and wooden tower on a tiny islet in the Bosphorus engulfed in orange flames, smoke rising, Ottoman Istanbul skyline with minarets in the distance, 1721, realistic documentary reenactment painting",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1509*: a huge earthquake shook Istanbul.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "GREAT QUAKE",
+      "value": "1509",
+      "unit": "YEAR",
+      "sub": "THE LESSER JUDGMENT DAY"
+     }
+    },
+    {
+     "say": "The tower was *flattened*, then rebuilt.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul old photograph",
+      "label": "REBUILT",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In *1721* flames swallowed it.",
+     "show": {
+      "type": "tape",
+      "text": "FIRE OF 1721 · FIRE OF 1721"
+     }
+    },
+    {
+     "say": "Grand Vizier *Damat İbrahim Pasha* had it rebuilt.",
+     "show": {
+      "type": "sign",
+      "text": "İBRAHİM PASHA",
+      "style": "brown",
+      "tag": "GRAND VIZIER"
+     }
+    },
+    {
+     "say": "And now it was a *lighthouse*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul lighthouse lantern",
+      "label": "LIGHTHOUSE",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "In *1763* it was rebuilt again, this time in solid *stone*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "STONE TOWER",
+      "value": "1763",
+      "unit": "YEAR",
+      "sub": "REBUILT"
+     }
+    },
+    {
+     "say": "From *1829*, a surprising job: *quarantine station*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman quarantine island tower",
+      "label": "QUARANTINE",
+      "extra": 2,
+      "ai": "19th century Ottoman quarantine station on a small islet tower in the Bosphorus, rowboats with sailors waiting beside the stone walls, a doctor in a fez and long coat at the doorway, realistic documentary reenactment painting, faces not in close-up",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Sailors suspected of disease were *held* here.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul boats Bosphorus",
+      "label": "HELD AT SEA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In *1832* Sultan Mahmud II restored it; that's the look you see today.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul daytime",
+      "label": "MAHMUD II ERA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 4: the *snake legend* behind its name.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "THE SNAKE",
+       "LEGEND"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "DESTROYED",
+     "& BURNED"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Maiden's Tower lighthouse Istanbul",
+    "Bosphorus Istanbul",
+    "Uskudar Istanbul"
+   ],
+   "publish": {
+    "title": "Destroyed, Burned, Reborn: Maiden's Tower 🔥 Part 3 #shorts",
+    "description": "The tower was destroyed in the 1509 earthquake, rebuilt, and burned down in 1721. Grand Vizier Damat İbrahim Pasha ordered it rebuilt and it served as a lighthouse; in 1763 it was rebuilt in more durable stone. From 1829 it was a quarantine station, and Sultan Mahmud II restored it in 1832.\n\nSources: Maiden's Tower official site (kizkulesi.gov.tr), Anadolu Agency, Wikipedia (Maiden's Tower).\n\nSeries: Secrets of Maiden's Tower — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#maidenstower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "A princess was locked in the *middle of the sea* to escape her fate.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul Kiz Kulesi",
+      "label": "MAIDEN'S TOWER",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "According to legend, an *oracle* made a terrible prophecy.",
+     "show": {
+      "type": "sign",
+      "text": "THE PROPHECY",
+      "style": "brown",
+      "tag": "ACCORDING TO LEGEND"
+     }
+    },
+    {
+     "say": "The ruler's daughter would die of a snakebite on her *18th birthday*.",
+     "show": {
+      "type": "tape",
+      "text": "18TH BIRTHDAY · 18TH BIRTHDAY"
+     }
+    },
+    {
+     "say": "So her father locked her in *this tower*, where no snake could reach.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul Bosphorus waves",
+      "label": "IN THE MIDDLE OF THE SEA",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "On her birthday, a *basket of fruit* was sent to her.",
+     "show": {
+      "type": "photo",
+      "search": "fruit basket snake",
+      "label": "FRUIT BASKET",
+      "extra": 2,
+      "ai": "close-up of a woven wicker basket full of exotic fruits, grapes, figs and pomegranates on a marble windowsill inside a medieval stone tower, a small dark snake half hidden between the fruits, Bosphorus water visible through the window, realistic still life photograph, no people",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "But a *snake* was hiding among the fruit!",
+     "show": {
+      "type": "qmark",
+      "word": "SNAKE!"
+     }
+    },
+    {
+     "say": "The prophecy came true, and the name stuck: *Maiden's Tower*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul sunset silhouette",
+      "label": "MAIDEN'S TOWER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In the West it's also called *Leander's Tower*.",
+     "show": {
+      "type": "sign",
+      "text": "LEANDER'S TOWER",
+      "style": "blue",
+      "tag": "ANOTHER NAME"
+     }
+    },
+    {
+     "say": "Leander *swam* to his lover Hero every night.",
+     "show": {
+      "type": "photo",
+      "search": "Hero and Leander swimming lamp tower",
+      "label": "LEANDER",
+      "extra": 2,
+      "ai": "ancient Greek legend scene at night, a young man swimming across a dark strait toward a stone tower with a single burning lamp in its window, moonlight on the waves, realistic documentary reenactment painting, wide shot, swimmer small in frame",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "The twist: that myth actually happens at the *Dardanelles*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "Maiden's Tower"
+       },
+       {
+        "at": [
+         26.4,
+         40.15
+        ],
+        "label": "Dardanelles"
+       }
+      ],
+      "view": "wide",
+      "title": "TWO STRAITS"
+     }
+    },
+    {
+     "say": "Part 5: the *500 tons of concrete* pulled out of it.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "500 TONS",
+       "CONCRETE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "SHE COULDN'T",
+     "ESCAPE FATE"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Maiden's Tower night Istanbul",
+    "Bosphorus Istanbul",
+    "Kiz Kulesi Uskudar"
+   ],
+   "publish": {
+    "title": "The Snake Legend of Maiden's Tower 🐍 Part 4 #shorts",
+    "description": "According to legend, an oracle foretold that a ruler's beloved daughter would die of a snakebite on her 18th birthday. He locked her in this tower, but a snake hidden in a basket of fruit bit her. In the West it is also called Leander's Tower, after the Hero and Leander myth, which actually takes place at the Dardanelles.\n\nSources: Maiden's Tower official site (kizkulesi.gov.tr), Anadolu Agency, Wikipedia (Maiden's Tower).\n\nSeries: Secrets of Maiden's Tower — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#maidenstower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Workers pulled *500 tons of concrete* out of this tower.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul restoration concrete",
+      "label": "REMOVING CONCRETE",
+      "extra": 2,
+      "ai": "restoration workers in hard hats carefully removing grey concrete blocks with a small crane from the roof of a historic white stone tower on a small islet in the sea, scaffolding, realistic documentary photograph",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "In *1944*, its wooden floors and cone were redone in concrete.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "CONCRETE ADDED",
+      "value": "1944",
+      "unit": "YEAR",
+      "sub": "REPAIR"
+     }
+    },
+    {
+     "say": "But concrete and sea salt *rotted it from inside*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul stone wall closeup",
+      "label": "SALT AND CONCRETE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Meanwhile the tower made it into *James Bond* films: 1963 and 1999.",
+     "show": {
+      "type": "split",
+      "top": "1963",
+      "bottom": "1999",
+      "badge": "BOND"
+     }
+    },
+    {
+     "say": "In *2021* a major restoration began.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul scaffolding",
+      "label": "RESTORATION",
+      "extra": 2,
+      "ai": "realistic photo of the small white historic Maiden's Tower lighthouse on an islet in the Bosphorus in Istanbul covered with scaffolding and green safety nets during restoration, workers, 2022"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Over *500 tons* of concrete came out, flagpole and balcony included.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "CONCRETE REMOVED",
+      "value": "500+",
+      "unit": "TONS",
+      "sub": "2021-2023"
+     }
+    },
+    {
+     "say": "*120 tons* of mortar were injected into the walls.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul walls",
+      "label": "120 TONS OF MORTAR",
+      "extra": 2,
+      "ai": "close-up realistic photo of restoration workers injecting lime mortar into the old stone walls of a small historic tower on an islet in the Bosphorus, Istanbul, hard hats, 2022"
+     }
+    },
+    {
+     "say": "Off the islet's northwest corner, the sea is *30 meters* deep.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul aerial Bosphorus",
+      "label": "30 M DEEP",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*May 11, 2023*: the tower reopened.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul 2023",
+      "label": "REOPENED",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Now it looks the way it did under *Mahmud II*.",
+     "show": {
+      "type": "photo",
+      "search": "Maiden's Tower Istanbul sunset",
+      "label": "MAIDEN'S TOWER · TODAY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "That's the series! Have you *been* to Maiden's Tower? Tell me below.",
+     "show": {
+      "type": "split",
+      "top": "I HAVE",
+      "bottom": "NOT YET",
+      "badge": "YOU?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "500 TONS",
+     "OF CONCRETE"
+    ],
+    "red": 1,
+    "photo_search": "Maiden's Tower Istanbul 2023"
+   },
+   "broll": [
+    "Maiden's Tower Istanbul",
+    "Kiz Kulesi",
+    "Uskudar Istanbul",
+    "Istanbul Bosphorus sunset"
+   ],
+   "publish": {
+    "title": "500 Tons of Concrete Removed from a Tower 🏗️ Part 5 #shorts",
+    "description": "In 1944 the tower's wooden floors and cone were renewed with concrete, which later damaged the structure. The restoration that began in 2021 removed more than 500 tons of reinforced concrete, including the flagpole and balcony, and used 120 tons of injection material. It reopened on 11 May 2023, restored to its look under Sultan Mahmud II. The tower also appears in the 1963 and 1999 James Bond films.\n\nSources: Maiden's Tower official site (kizkulesi.gov.tr), Anadolu Agency, Wikipedia (Maiden's Tower).\n\nSeries: Secrets of Maiden's Tower — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#maidenstower",
+     "#istanbul",
+     "#turkey",
+     "#history",
+     "#travel",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}
