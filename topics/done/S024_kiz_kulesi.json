@@ -33,7 +33,7 @@
      "say": "Kız Kulesi, Üsküdar kıyısından sadece *200 metre* açıkta.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower from Uskudar",
+      "search": "Maiden's Tower Istanbul from Uskudar",
       "label": "ÜSKÜDAR · 200 M",
       "extra": 2
      }
@@ -42,9 +42,10 @@
      "say": "Küçücük bir *kaya adacığın* üstünde duruyor.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower aerial islet",
+      "search": "Maiden's Tower Istanbul aerial islet",
       "label": "KAYA ADACIK",
-      "extra": 2
+      "extra": 2,
+      "ai": "aerial drone photograph of the small white Maiden's Tower (Kiz Kulesi) on its tiny rocky islet in the Bosphorus, Istanbul, Uskudar shore nearby, blue water, realistic travel photo"
      }
     },
     {
@@ -72,7 +73,7 @@
      "show": {
       "type": "photo",
       "search": "ancient ships toll Bosphorus",
-      "label": "GÜMRÜK · AI · TEMSİLİ",
+      "label": "GÜMRÜK",
       "extra": 2,
       "ai": "ancient Greek trireme warships and merchant ships stopped at a small rocky islet in the Bosphorus strait, 5th century BC, an official on the rock collecting toll from sailors, hills of the Asian shore behind, realistic documentary reenactment painting, wide shot",
       "ai_first": true
@@ -92,7 +93,7 @@
      "say": "Bugünkü adı ise bir *efsaneden* geliyor.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower night lights",
+      "search": "Maiden's Tower Istanbul night lights",
       "label": "GECE · KIZ KULESİ",
       "extra": 2
      }
@@ -159,9 +160,9 @@
      "show": {
       "type": "photo",
       "search": "Byzantine chain Bosphorus tower",
-      "label": "DEMİR ZİNCİR · AI · TEMSİLİ",
+      "label": "DEMİR ZİNCİR",
       "extra": 2,
-      "ai": "medieval Byzantine wooden tower on a small rocky islet in the Bosphorus with a huge iron chain stretching across the water toward the city walls of Constantinople, 12th century, realistic documentary reenactment painting, wide shot",
+      "ai": "documentary reenactment painting, foreground dominated by a massive rusty iron chain with huge links rising out of the Bosphorus water, stretching from a small medieval Byzantine stone tower on a rocky islet toward the walls of Constantinople, 12th century, ships, overcast sky, realistic",
       "ai_first": true
      },
      "sfx": "hit"
@@ -181,7 +182,7 @@
      "say": "Adacığa *ahşap* bir kule yaptırdı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower old engraving",
+      "search": "Maiden's Tower Istanbul old engraving",
       "label": "İLK KULE",
       "extra": 2
      }
@@ -190,7 +191,7 @@
      "say": "Etrafını da *taş bir surla* korudu.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower stone walls",
+      "search": "Maiden's Tower Istanbul stone walls",
       "label": "TAŞ SUR",
       "extra": 2
      }
@@ -218,7 +219,7 @@
      "say": "Kulenin Üsküdar'a uzanan bir *sur* bağlantısı da vardı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Uskudar shore",
+      "search": "Maiden's Tower Istanbul Uskudar shore",
       "label": "ÜSKÜDAR KIYISI",
       "extra": 2
      }
@@ -227,9 +228,10 @@
      "say": "Kalıntıları bugün hâlâ *suyun altında* görülüyor.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower rocks water",
+      "search": "Maiden's Tower Istanbul rocks water",
       "label": "SU ALTINDA",
-      "extra": 2
+      "extra": 2,
+      "ai": "underwater-looking view of large old stone blocks and rocks of a submerged medieval sea wall just below clear Bosphorus water surface, small tower visible above, realistic photo"
      }
     },
     {
@@ -245,7 +247,7 @@
      "say": "Fetihten sonra Osmanlılar onu *gözetleme kulesi* yaptı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower watchtower Bosphorus",
+      "search": "Maiden's Tower Istanbul watchtower Bosphorus",
       "label": "GÖZETLEME KULESİ",
       "extra": 2
      }
@@ -304,8 +306,8 @@
      "say": "Bu kule bir kez *yıkıldı*, bir kez de *yandı*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower fire 1721",
-      "label": "1721 YANGINI · AI · TEMSİLİ",
+      "search": "Maiden's Tower Istanbul fire 1721",
+      "label": "1721 YANGINI",
       "extra": 2,
       "ai": "night scene, a small stone and wooden tower on a tiny islet in the Bosphorus engulfed in orange flames, smoke rising, Ottoman Istanbul skyline with minarets in the distance, 1721, realistic documentary reenactment painting",
       "ai_first": true
@@ -327,7 +329,7 @@
      "say": "Kule *yerle bir* oldu, ama yeniden yapıldı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower old photograph",
+      "search": "Maiden's Tower Istanbul old photograph",
       "label": "YENİDEN",
       "extra": 2
      }
@@ -352,7 +354,7 @@
      "say": "Ve kule artık bir *deniz feneriydi*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower lighthouse lantern",
+      "search": "Maiden's Tower Istanbul lighthouse lantern",
       "label": "DENİZ FENERİ",
       "extra": 2
      },
@@ -374,7 +376,7 @@
      "show": {
       "type": "photo",
       "search": "Ottoman quarantine island tower",
-      "label": "KARANTİNA · AI · TEMSİLİ",
+      "label": "KARANTİNA",
       "extra": 2,
       "ai": "19th century Ottoman quarantine station on a small islet tower in the Bosphorus, rowboats with sailors waiting beside the stone walls, a doctor in a fez and long coat at the doorway, realistic documentary reenactment painting, faces not in close-up",
       "ai_first": true
@@ -384,7 +386,7 @@
      "say": "Salgın şüphesi olan gemiciler burada *bekletildi*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower boats Bosphorus",
+      "search": "Maiden's Tower Istanbul boats Bosphorus",
       "label": "BEKLEME",
       "extra": 2
      }
@@ -429,7 +431,7 @@
    },
    "broll": [
     "Maiden's Tower Istanbul",
-    "Maiden's Tower lighthouse",
+    "Maiden's Tower lighthouse Istanbul",
     "Bosphorus Istanbul",
     "Uskudar Istanbul"
    ],
@@ -452,7 +454,7 @@
      "say": "Bir prenses kaderinden kaçmak için *denizin ortasına* kapatıldı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower mist morning",
+      "search": "Maiden's Tower Istanbul Kiz Kulesi",
       "label": "KIZ KULESİ",
       "extra": 2
      },
@@ -478,7 +480,7 @@
      "say": "Babası onu yılanların ulaşamayacağı *bu kuleye* kapattı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Bosphorus waves",
+      "search": "Maiden's Tower Istanbul Bosphorus waves",
       "label": "DENİZİN ORTASINDA",
       "extra": 2
      },
@@ -489,7 +491,7 @@
      "show": {
       "type": "photo",
       "search": "fruit basket snake",
-      "label": "MEYVE SEPETİ · AI · TEMSİLİ",
+      "label": "MEYVE SEPETİ",
       "extra": 2,
       "ai": "close-up of a woven wicker basket full of exotic fruits, grapes, figs and pomegranates on a marble windowsill inside a medieval stone tower, a small dark snake half hidden between the fruits, Bosphorus water visible through the window, realistic still life photograph, no people",
       "ai_first": true
@@ -506,7 +508,7 @@
      "say": "Kehanet gerçek oldu; kulenin adı *Kız Kulesi* kaldı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower sunset silhouette",
+      "search": "Maiden's Tower Istanbul sunset silhouette",
       "label": "KIZ KULESİ",
       "extra": 2
      }
@@ -525,7 +527,7 @@
      "show": {
       "type": "photo",
       "search": "Hero and Leander swimming lamp tower",
-      "label": "LEANDROS · AI · TEMSİLİ",
+      "label": "LEANDROS",
       "extra": 2,
       "ai": "ancient Greek legend scene at night, a young man swimming across a dark strait toward a stone tower with a single burning lamp in its window, moonlight on the waves, realistic documentary reenactment painting, wide shot, swimmer small in frame",
       "ai_first": true
@@ -583,9 +585,9 @@
    },
    "broll": [
     "Maiden's Tower Istanbul",
-    "Maiden's Tower night",
+    "Maiden's Tower night Istanbul",
     "Bosphorus Istanbul",
-    "Dardanelles strait"
+    "Kiz Kulesi Uskudar"
    ],
    "publish": {
     "title": "Kız Kulesi'nin Yılan Efsanesi 🐍 Bölüm 4 #shorts",
@@ -606,8 +608,8 @@
      "say": "Kız Kulesi'nin içinden tam *500 ton beton* çıktı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower restoration concrete",
-      "label": "BETON SÖKÜMÜ · AI · TEMSİLİ",
+      "search": "Maiden's Tower Istanbul restoration concrete",
+      "label": "BETON SÖKÜMÜ",
       "extra": 2,
       "ai": "restoration workers in hard hats carefully removing grey concrete blocks with a small crane from the roof of a historic white stone tower on a small islet in the sea, scaffolding, realistic documentary photograph",
       "ai_first": true
@@ -629,7 +631,7 @@
      "say": "Ama beton tuzla birleşince *kuleyi içten çürüttü*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower stone wall closeup",
+      "search": "Maiden's Tower Istanbul stone wall closeup",
       "label": "TUZ VE BETON",
       "extra": 2
      }
@@ -647,9 +649,10 @@
      "say": "*2021'de* büyük restorasyon başladı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower scaffolding",
+      "search": "Maiden's Tower Istanbul scaffolding",
       "label": "RESTORASYON",
-      "extra": 2
+      "extra": 2,
+      "ai": "realistic photo of the small white historic Maiden's Tower lighthouse on an islet in the Bosphorus in Istanbul covered with scaffolding and green safety nets during restoration, workers, 2022"
      },
      "sfx": "riser"
     },
@@ -668,16 +671,17 @@
      "say": "Duvarlara *120 ton* güçlendirme harcı enjekte edildi.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower walls",
+      "search": "Maiden's Tower Istanbul walls",
       "label": "120 TON HARÇ",
-      "extra": 2
+      "extra": 2,
+      "ai": "close-up realistic photo of restoration workers injecting lime mortar into the old stone walls of a small historic tower on an islet in the Bosphorus, Istanbul, hard hats, 2022"
      }
     },
     {
      "say": "Adacığın kuzeybatısında deniz *30 metre* derin.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower aerial Bosphorus",
+      "search": "Maiden's Tower Istanbul aerial Bosphorus",
       "label": "30 M DERİNLİK",
       "extra": 2
      }
@@ -686,7 +690,7 @@
      "say": "*11 Mayıs 2023*: kule yeniden açıldı.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower 2023",
+      "search": "Maiden's Tower Istanbul 2023",
       "label": "YENİDEN AÇILDI",
       "extra": 2
      }

@@ -33,7 +33,7 @@
      "say": "It sits just *200 meters* off the shore of Üsküdar, Istanbul.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower from Uskudar",
+      "search": "Maiden's Tower Istanbul from Uskudar",
       "label": "ÜSKÜDAR · 200 M",
       "extra": 2
      }
@@ -42,9 +42,10 @@
      "say": "On a tiny *rocky islet* in the sea.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower aerial islet",
+      "search": "Maiden's Tower Istanbul aerial islet",
       "label": "ROCKY ISLET",
-      "extra": 2
+      "extra": 2,
+      "ai": "aerial drone photograph of the small white Maiden's Tower (Kiz Kulesi) on its tiny rocky islet in the Bosphorus, Istanbul, Uskudar shore nearby, blue water, realistic travel photo"
      }
     },
     {
@@ -92,7 +93,7 @@
      "say": "Its name today comes from a *legend*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower night lights",
+      "search": "Maiden's Tower Istanbul night lights",
       "label": "MAIDEN'S TOWER · NIGHT",
       "extra": 2
      }
@@ -161,7 +162,7 @@
       "search": "Byzantine chain Bosphorus tower",
       "label": "IRON CHAIN",
       "extra": 2,
-      "ai": "medieval Byzantine wooden tower on a small rocky islet in the Bosphorus with a huge iron chain stretching across the water toward the city walls of Constantinople, 12th century, realistic documentary reenactment painting, wide shot",
+      "ai": "documentary reenactment painting, foreground dominated by a massive rusty iron chain with huge links rising out of the Bosphorus water, stretching from a small medieval Byzantine stone tower on a rocky islet toward the walls of Constantinople, 12th century, ships, overcast sky, realistic",
       "ai_first": true
      },
      "sfx": "hit"
@@ -181,7 +182,7 @@
      "say": "He built a *wooden* tower on the islet.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower old engraving",
+      "search": "Maiden's Tower Istanbul old engraving",
       "label": "THE FIRST TOWER",
       "extra": 2
      }
@@ -190,7 +191,7 @@
      "say": "And protected it with a *stone wall*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower stone walls",
+      "search": "Maiden's Tower Istanbul stone walls",
       "label": "STONE WALL",
       "extra": 2
      }
@@ -218,7 +219,7 @@
      "say": "A defensive wall also linked the islet to the *Asian shore*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Uskudar shore",
+      "search": "Maiden's Tower Istanbul Uskudar shore",
       "label": "ASIAN SHORE",
       "extra": 2
      }
@@ -227,9 +228,10 @@
      "say": "Its remains are still visible *under the water*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower rocks water",
+      "search": "Maiden's Tower Istanbul rocks water",
       "label": "UNDERWATER",
-      "extra": 2
+      "extra": 2,
+      "ai": "underwater-looking view of large old stone blocks and rocks of a submerged medieval sea wall just below clear Bosphorus water surface, small tower visible above, realistic photo"
      }
     },
     {
@@ -245,7 +247,7 @@
      "say": "After the conquest, the Ottomans made it a *watchtower*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower watchtower Bosphorus",
+      "search": "Maiden's Tower Istanbul watchtower Bosphorus",
       "label": "WATCHTOWER",
       "extra": 2
      }
@@ -304,7 +306,7 @@
      "say": "This tower was *destroyed* once and *burned* once.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower fire 1721",
+      "search": "Maiden's Tower Istanbul fire 1721",
       "label": "FIRE OF 1721",
       "extra": 2,
       "ai": "night scene, a small stone and wooden tower on a tiny islet in the Bosphorus engulfed in orange flames, smoke rising, Ottoman Istanbul skyline with minarets in the distance, 1721, realistic documentary reenactment painting",
@@ -327,7 +329,7 @@
      "say": "The tower was *flattened*, then rebuilt.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower old photograph",
+      "search": "Maiden's Tower Istanbul old photograph",
       "label": "REBUILT",
       "extra": 2
      }
@@ -352,7 +354,7 @@
      "say": "And now it was a *lighthouse*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower lighthouse lantern",
+      "search": "Maiden's Tower Istanbul lighthouse lantern",
       "label": "LIGHTHOUSE",
       "extra": 2
      },
@@ -384,7 +386,7 @@
      "say": "Sailors suspected of disease were *held* here.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower boats Bosphorus",
+      "search": "Maiden's Tower Istanbul boats Bosphorus",
       "label": "HELD AT SEA",
       "extra": 2
      }
@@ -429,7 +431,7 @@
    },
    "broll": [
     "Maiden's Tower Istanbul",
-    "Maiden's Tower lighthouse",
+    "Maiden's Tower lighthouse Istanbul",
     "Bosphorus Istanbul",
     "Uskudar Istanbul"
    ],
@@ -452,7 +454,7 @@
      "say": "A princess was locked in the *middle of the sea* to escape her fate.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower mist morning",
+      "search": "Maiden's Tower Istanbul Kiz Kulesi",
       "label": "MAIDEN'S TOWER",
       "extra": 2
      },
@@ -478,7 +480,7 @@
      "say": "So her father locked her in *this tower*, where no snake could reach.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Bosphorus waves",
+      "search": "Maiden's Tower Istanbul Bosphorus waves",
       "label": "IN THE MIDDLE OF THE SEA",
       "extra": 2
      },
@@ -506,7 +508,7 @@
      "say": "The prophecy came true, and the name stuck: *Maiden's Tower*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower sunset silhouette",
+      "search": "Maiden's Tower Istanbul sunset silhouette",
       "label": "MAIDEN'S TOWER",
       "extra": 2
      }
@@ -583,9 +585,9 @@
    },
    "broll": [
     "Maiden's Tower Istanbul",
-    "Maiden's Tower night",
+    "Maiden's Tower night Istanbul",
     "Bosphorus Istanbul",
-    "Dardanelles strait"
+    "Kiz Kulesi Uskudar"
    ],
    "publish": {
     "title": "The Snake Legend of Maiden's Tower 🐍 Part 4 #shorts",
@@ -606,7 +608,7 @@
      "say": "Workers pulled *500 tons of concrete* out of this tower.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower restoration concrete",
+      "search": "Maiden's Tower Istanbul restoration concrete",
       "label": "REMOVING CONCRETE",
       "extra": 2,
       "ai": "restoration workers in hard hats carefully removing grey concrete blocks with a small crane from the roof of a historic white stone tower on a small islet in the sea, scaffolding, realistic documentary photograph",
@@ -629,7 +631,7 @@
      "say": "But concrete and sea salt *rotted it from inside*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower stone wall closeup",
+      "search": "Maiden's Tower Istanbul stone wall closeup",
       "label": "SALT AND CONCRETE",
       "extra": 2
      }
@@ -647,9 +649,10 @@
      "say": "In *2021* a major restoration began.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower scaffolding",
+      "search": "Maiden's Tower Istanbul scaffolding",
       "label": "RESTORATION",
-      "extra": 2
+      "extra": 2,
+      "ai": "realistic photo of the small white historic Maiden's Tower lighthouse on an islet in the Bosphorus in Istanbul covered with scaffolding and green safety nets during restoration, workers, 2022"
      },
      "sfx": "riser"
     },
@@ -668,16 +671,17 @@
      "say": "*120 tons* of mortar were injected into the walls.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower walls",
+      "search": "Maiden's Tower Istanbul walls",
       "label": "120 TONS OF MORTAR",
-      "extra": 2
+      "extra": 2,
+      "ai": "close-up realistic photo of restoration workers injecting lime mortar into the old stone walls of a small historic tower on an islet in the Bosphorus, Istanbul, hard hats, 2022"
      }
     },
     {
      "say": "Off the islet's northwest corner, the sea is *30 meters* deep.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower aerial Bosphorus",
+      "search": "Maiden's Tower Istanbul aerial Bosphorus",
       "label": "30 M DEEP",
       "extra": 2
      }
@@ -686,7 +690,7 @@
      "say": "*May 11, 2023*: the tower reopened.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower 2023",
+      "search": "Maiden's Tower Istanbul 2023",
       "label": "REOPENED",
       "extra": 2
      }
