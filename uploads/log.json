@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 25,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE)"
+   "uploads": 27,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı)"
   }
  },
  "uploaded": {
@@ -429,6 +429,11 @@
    "post": "S012 B3",
    "instagram": "https://www.instagram.com/reel/Dgu9uIFM8gZ/",
    "tiktok": "ERROR TikTok was disconnected"
+  },
+  "ig_log_2026-12-10": {
+   "post": "S012 B4",
+   "instagram": "https://www.instagram.com/reel/DgxiysqIBgx/",
+   "tiktok": "ERROR TikTok was disconnected"
   }
  },
  "en_channel": {
@@ -562,10 +567,11 @@
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part4": "qxxZqA4v1uA",
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part5": "bjS_bgNbzc4",
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part6": "QTHdbv0jtb8",
-   "video-14-S012_truva_part1": "-brtYBR4TYo"
+   "video-14-S012_truva_part1": "-brtYBR4TYo",
+   "video-14-S012_truva_part2": "z7tEMS7b1dc"
   },
   "zapier_pending": [
-   "S012 Truva B2-B5 + yatay",
+   "S012 Truva B3-B5 + yatay",
    "yatay-S010_derinkuyu_urgup (uzun)",
    "yatay-S011 (uzun)",
    "S013 Yerebatan B1-B5 + yatay"
@@ -643,7 +649,10 @@
   "S021_lokum (video-44)": "TR/EN B1 9,0 (AI sakallı şekerci; Preziosi sahnesi AI dükkân) · B4 9,0 (gerçek 1873 Viyana madalyası, kürsü adları altyazının üstünde) — S021 DİZİSİ ONAYLI (B1,B4 video-44; B2,B3,B5 video-43)",
   "S022_agri_dagi (video-45)": "B1 8,8 (kanca eski karakalem eskiz) · B2 8,5 ('MOUNT ARARAT' etiketinde Erivan şehir fotoğrafı, 'MARCO POLO'da Cenova mermer kitabesi) · B3 9,0 · B4 8,0 (kanca 'AĞRI ZİRVESİ'nde ABD'de benzin istasyonlu yol!, 'TIRMANIŞ ROTASI'nda Erivan) · B5 8,4 ('DEV HEYELAN' AI'ı 402 → Erivan fotoğrafı) — PAYLAŞILMADI; aramalar düzeltildi, AI yedekleri eklendi, kuyruğa geri kondu (9 Ara)",
   "S022_agri_dagi (video-46)": "TR/EN B1 9,0 (gerçek Ağrı Dağı + koyun sürüsü kancası) · B2 9,0 (Marco Polo portresi, karlı zirve) · B3 9,0 · B4 8,7 (kanca 'AĞRI ZİRVESİ'nde Ağrı olmayan sivri bir dağ resmi; AI barometre ve AI tırmanış rotası yerinde) · B5 9,0 (AI heyelan) — B1,B2,B3,B5 ONAYLI (video-46); B4 kanca araması düzeltildi, yeniden üretimde",
-  "S023_galata_kulesi (video-46)": "TR/EN B1 9,0 · B2 8,5 (AI Hezarfen'in arkasında modern gökdelenler; etiket 'AI · AI · TEMSİLİ'; KULENİN TEPESİ'nde martı) · B3 9,0 · B4 8,5 (AI 'külahsız kule' külahlı çıktı; '1854' karesinde yalnız deniz) · B5 8,7 ('SEYİR TERASI'nda portre kolajı) — B1,B3 ONAYLI; B2,B4,B5 düzeltildi, yeniden üretimde"
+  "S023_galata_kulesi (video-46)": "TR/EN B1 9,0 · B2 8,5 (AI Hezarfen'in arkasında modern gökdelenler; etiket 'AI · AI · TEMSİLİ'; KULENİN TEPESİ'nde martı) · B3 9,0 · B4 8,5 (AI 'külahsız kule' külahlı çıktı; '1854' karesinde yalnız deniz) · B5 8,7 ('SEYİR TERASI'nda portre kolajı) — B1,B3 ONAYLI; B2,B4,B5 düzeltildi, yeniden üretimde",
+  "S022_agri_dagi (video-49)": "B4 9,0 (kanca gerçek Ağrı fotoğrafı, AI barometre/zirve/rota) — S022 DİZİSİ ONAYLI (TR+EN; B1,B2,B3,B5 video-46, B4 video-49)",
+  "S023_galata_kulesi (video-49)": "B2 9,0 (oryantalist AI Hezarfen, gökdelen yok) ONAYLI; B4 8,7 ('1854' karesinde tekne eskizi) → 1854 sahnesi AI öncelikli, yeniden üretimde. Onaylı: B1,B3,B5 (önceki), B2 (video-49)",
+  "S024_kiz_kulesi (video-50)": "B1 8,3 (KAYA ADACIK'ta New York) · B2 8,4 (AI zincir görünmüyor) · B3 8,7 · B4 7,8 (kanca Tallinn'deki Neitsitorn!) · B5 7,8 (RESTORASYON'da New York) — PAYLAŞILMADI; aramalar+AI istemleri düzeltildi, yeniden üretimde (11 Ara dispatch)"
  },
  "note_zapier_pace": "Aralık: 7 Ara sonrası 26 çağrı / 24 gün → günde ~1 çağrı: TR YouTube ve EN dönüşümlü (EN günü: find_channel + 1-2 yükleme). Öncelik: TR Shorts sırası, sonra uzun yatay videolar (izlenme saati).",
  "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı.",
