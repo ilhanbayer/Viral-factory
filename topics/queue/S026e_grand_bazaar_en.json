@@ -1,0 +1,742 @@
+{
+ "id": "S026e_grand_bazaar_en",
+ "format": "story",
+ "title": "Series: Secrets of the Grand Bazaar (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Grand Bazaar Istanbul",
+  "Kapalicarsi",
+  "Istanbul"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "One of the world's first *shopping malls* is in Istanbul.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar Istanbul interior",
+      "label": "GRAND BAZAAR",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "And it's *565 years* old.",
+     "show": {
+      "type": "number",
+      "value": "565",
+      "label": "YEARS"
+     }
+    },
+    {
+     "say": "Sultan Mehmed the Second began building it in the winter of *1455*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar construction Ottoman",
+      "label": "CONSTRUCTION · 1455",
+      "extra": 2,
+      "ai": "1460s Ottoman Istanbul, builders in kaftans constructing a large stone market hall with rows of small brick domes, wooden scaffolding, carts of stones, Hagia Sophia dome visible in the distance, documentary reenactment painting, realistic, faces not in close-up",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The first hall was the *Cevahir Bedesten*: a domed stone market.",
+     "show": {
+      "type": "photo",
+      "search": "Cevahir Bedesten Grand Bazaar",
+      "label": "CEVAHIR BEDESTEN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Today it has *61 covered streets*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "COVERED STREETS",
+      "value": "61",
+      "unit": "STREETS",
+      "sub": "GRAND BAZAAR"
+     }
+    },
+    {
+     "say": "And more than *4,000* shops.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar shops Istanbul",
+      "label": "4,000+ SHOPS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "It covers about *30,700 square meters*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar ceiling arches",
+      "label": "30,700 M²",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Every day, *250,000 to 400,000* people walk through it.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar crowd Istanbul",
+      "label": "400,000 A DAY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In 2014, one list ranked it number one in the world, with *91 million* visitors a year.",
+     "show": {
+      "type": "rank",
+      "pos": "1",
+      "name": "GRAND BAZAAR",
+      "title": "MOST VISITED · 2014"
+     }
+    },
+    {
+     "say": "So why was this giant market *built*?",
+     "show": {
+      "type": "qmark",
+      "word": "WHY?"
+     }
+    },
+    {
+     "say": "In Part 2: the *gold vaults* beneath the bazaar.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "GOLD",
+       "VAULTS"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "4,000",
+     "SHOPS"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar Istanbul interior"
+   },
+   "broll": [
+    "Grand Bazaar Istanbul",
+    "Kapalicarsi Istanbul",
+    "Grand Bazaar lamps",
+    "Grand Bazaar ceiling"
+   ],
+   "publish": {
+    "title": "The World's 565-Year-Old Shopping Mall 🏛️ Part 1 #shorts",
+    "description": "The core of Istanbul's Grand Bazaar, the Cevahir Bedesten, was built under Sultan Mehmed II between the winter of 1455/56 and 1460/61. Today it has 61 covered streets, over 4,000 shops and about 30,700 m², one of the oldest and largest covered markets in the world.\n\nSources: Wikipedia (Grand Bazaar, Istanbul), Istanbul Provincial Directorate of Culture and Tourism.\n\nSeries: Secrets of the Grand Bazaar — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#grandbazaar",
+     "#istanbul",
+     "#turkiye",
+     "#history",
+     "#ottoman",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "One night, *30,000 gold coins* vanished from this bazaar.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar gold jewellery shop",
+      "label": "30,000 GOLD COINS",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "But first: the bazaar was built to pay for *Hagia Sophia*.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia Istanbul exterior",
+      "label": "HAGIA SOPHIA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Shop rents went to its religious *endowment*.",
+     "show": {
+      "type": "sign",
+      "text": "ENDOWMENT",
+      "style": "brown",
+      "tag": "FOR HAGIA SOPHIA"
+     }
+    },
+    {
+     "say": "Its Turkish name, *Kapalıçarşı*, simply means 'covered market'.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar covered street",
+      "label": "COVERED MARKET",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Under the main hall were stone, *vaulted* cellars.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman vault cellar gold chests",
+      "label": "THE VAULTS",
+      "extra": 2,
+      "ai": "dim vaulted stone cellar of an Ottoman bazaar, rows of iron-bound wooden chests and small iron safes, leather pouches of gold coins on a shelf, an oil lamp, realistic documentary reenactment photograph, no people",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Merchants left their gold and jewels there for *safekeeping*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar jewelry gold shop",
+      "label": "SAFEKEEPING",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Reportedly, goods were guaranteed against everything except *riots*.",
+     "show": {
+      "type": "tape",
+      "text": "GUARANTEED · GUARANTEED · GUARANTEED"
+     }
+    },
+    {
+     "say": "That's why some call it one of the *first banks*.",
+     "show": {
+      "type": "sign",
+      "text": "FIRST BANK?",
+      "style": "blue",
+      "tag": "SOME SAY"
+     }
+    },
+    {
+     "say": "In *1591*, thieves stole 30,000 gold coins.",
+     "show": {
+      "type": "photo",
+      "search": "thief night Ottoman bazaar",
+      "label": "1591 · THE THEFT",
+      "extra": 2,
+      "ai": "night inside an old Ottoman stone market hall, a shadowy thief with a sack sneaking between closed wooden shop shutters, a small oil lamp, tense mood, documentary reenactment painting, realistic, face hidden",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "And the gold was *recovered*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "STOLEN GOLD",
+      "value": "1591",
+      "unit": "YEAR",
+      "sub": "RECOVERED"
+     }
+    },
+    {
+     "say": "In Part 3: the *fires* and the *earthquake* that wrecked it.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "FIRE",
+       "EARTHQUAKE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "30,000",
+     "GOLD COINS"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar jewellery Istanbul"
+   },
+   "broll": [
+    "Grand Bazaar jewellery",
+    "Grand Bazaar Istanbul",
+    "Cevahir Bedesten",
+    "Grand Bazaar gold"
+   ],
+   "publish": {
+    "title": "The Grand Bazaar's Secret Gold Vaults 💰 Part 2 #shorts",
+    "description": "Income from the Cevahir Bedesten went to the endowment of Hagia Sophia. Its vaulted cellars served as safes, and goods were said to be guaranteed against everything except civil unrest. In 1591, 30,000 gold coins were stolen — and recovered.\n\nSources: Wikipedia (Grand Bazaar, Istanbul), Istanbul Provincial Directorate of Culture and Tourism.\n\nSeries: Secrets of the Grand Bazaar — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#grandbazaar",
+     "#istanbul",
+     "#turkiye",
+     "#history",
+     "#ottoman",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "The Grand Bazaar burned down *more than ten times*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar fire night Ottoman",
+      "label": "FIRE",
+      "extra": 2,
+      "ai": "night, a huge fire burning through a 1700s Ottoman covered bazaar, flames rising from domed roofs and wooden shops, merchants carrying bundles of cloth, smoke, documentary reenactment painting, realistic, faces not in close-up",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The first great fire: *1515*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "GREAT FIRE",
+      "value": "1515",
+      "unit": "YEAR",
+      "sub": "FIRST RECORD"
+     }
+    },
+    {
+     "say": "Then 1548, 1588, 1618, 1652, 1660... the list *goes on*.",
+     "show": {
+      "type": "tape",
+      "text": "1548 · 1588 · 1618 · 1652 · 1660"
+     }
+    },
+    {
+     "say": "The worst was the fire of *1701*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar old photograph",
+      "label": "1701",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "In *1766*, an earthquake hit it again.",
+     "show": {
+      "type": "split",
+      "top": "1701",
+      "bottom": "1766",
+      "badge": "FIRE · QUAKE"
+     }
+    },
+    {
+     "say": "But the biggest disaster was the *1894* earthquake.",
+     "show": {
+      "type": "photo",
+      "search": "1894 Istanbul earthquake bazaar damage",
+      "label": "1894 EARTHQUAKE",
+      "extra": 2,
+      "ai": "1894 Istanbul, a damaged Ottoman covered bazaar after an earthquake, collapsed vaults and fallen stones in a long arched street, dust in the air, workers clearing rubble, sepia albumen photograph style, realistic",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Repairs took *four years* and ended in 1898.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "REPAIRS",
+      "value": "1898",
+      "unit": "YEAR",
+      "sub": "4 YEARS"
+     }
+    },
+    {
+     "say": "The bazaar shrank; some streets were left *outside*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar outside street Istanbul",
+      "label": "LEFT OUTSIDE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Two more fires came in 1943 and *1954*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar roof domes",
+      "label": "1954",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Restoration finished on *28 July 1959*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar interior arches",
+      "label": "1959",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Part 4: the bazaar's *secret rules*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "SECRET",
+       "RULES"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THE 1894",
+     "EARTHQUAKE"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar Istanbul old photograph"
+   },
+   "broll": [
+    "Grand Bazaar Istanbul",
+    "Grand Bazaar old photograph",
+    "Nuruosmaniye Mosque",
+    "Grand Bazaar roof"
+   ],
+   "publish": {
+    "title": "The Grand Bazaar Burned Again and Again 🔥 Part 3 #shorts",
+    "description": "The Grand Bazaar burned many times between 1515 and 1701; the 1701 fire was especially fierce. The 1766 earthquake damaged it too. Repairs after the 1894 earthquake lasted until 1898 and shrank the complex. The last big fires were in 1943 and 1954; restoration ended in 1959.\n\nSources: Wikipedia (Grand Bazaar, Istanbul), Istanbul Provincial Directorate of Culture and Tourism.\n\nSeries: Secrets of the Grand Bazaar — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#grandbazaar",
+     "#istanbul",
+     "#turkiye",
+     "#history",
+     "#ottoman",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "You couldn't just *open a shop* in the Grand Bazaar.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar shops street",
+      "label": "THE RULES",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Every trade belonged to a *guild*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman guild master apprentice",
+      "label": "THE GUILD",
+      "extra": 2,
+      "ai": "16th century Ottoman guild meeting inside a covered bazaar, an elderly guild master with a white beard in a kaftan inspecting a silver bowl held by a young apprentice, other craftsmen around, warm lamp light, documentary reenactment painting, realistic",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "The guild's head, the *kethüda*, was appointed by the judge.",
+     "show": {
+      "type": "sign",
+      "text": "KETHÜDA",
+      "style": "brown",
+      "tag": "GUILD MASTER"
+     }
+    },
+    {
+     "say": "Even new masters were chosen by the *guild members*.",
+     "show": {
+      "type": "list",
+      "items": [
+       "MASTER",
+       "JOURNEYMAN",
+       "APPRENTICE"
+      ]
+     }
+    },
+    {
+     "say": "The guilds were only abolished in *1913*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "GUILDS",
+      "value": "1913",
+      "unit": "YEAR",
+      "sub": "ABOLISHED"
+     }
+    },
+    {
+     "say": "At night, the bazaar's *gates* were locked.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman bazaar gate night guard",
+      "label": "THE GATES",
+      "extra": 2,
+      "ai": "evening, a guard in an Ottoman uniform closing and locking a massive wooden gate of a stone covered bazaar with a large iron key, lanterns, empty arched street behind, documentary reenactment painting, realistic",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Today it still has *18 gates*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar Nuruosmaniye gate",
+      "label": "18 GATES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "An 1890 survey counted *4,399* shops.",
+     "show": {
+      "type": "number",
+      "value": "4399",
+      "label": "SHOPS · 1890"
+     }
+    },
+    {
+     "say": "Plus *24 hans*, 19 fountains and a bathhouse.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar han courtyard",
+      "label": "24 HANS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And it's still *closed* on Sundays.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar closed shutters",
+      "label": "CLOSED ON SUNDAYS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Part 5: the Grand Bazaar *today*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "THE BAZAAR",
+       "TODAY"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "GATES",
+     "LOCKED"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar gate Istanbul"
+   },
+   "broll": [
+    "Grand Bazaar gate Istanbul",
+    "Grand Bazaar Istanbul",
+    "Grand Bazaar han courtyard",
+    "Grand Bazaar carpets"
+   ],
+   "publish": {
+    "title": "The Grand Bazaar's Secret Rules 🔑 Part 4 #shorts",
+    "description": "Grand Bazaar merchants were organised in guilds; each guild's head, the kethüda, was appointed by the judge (kadı). Guilds were abolished in 1913. An 1890 survey counted 4,399 shops, 2,195 rooms, 1 bath, 1 mosque, 19 fountains and 24 hans. Its 18 gates were locked at night.\n\nSources: Wikipedia (Grand Bazaar, Istanbul), Istanbul Provincial Directorate of Culture and Tourism.\n\nSeries: Secrets of the Grand Bazaar — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#grandbazaar",
+     "#istanbul",
+     "#turkiye",
+     "#history",
+     "#ottoman",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "This bazaar is as busy as a *small town*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar crowd Istanbul",
+      "label": "GRAND BAZAAR · TODAY",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "About *26,000* people work here.",
+     "show": {
+      "type": "number",
+      "value": "26000",
+      "label": "WORKERS"
+     }
+    },
+    {
+     "say": "Jewellers, carpet sellers, *lamp makers*...",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar lamps shop",
+      "label": "LAMP SHOPS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The *carpet* shops are the most famous.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar carpets shop",
+      "label": "CARPETS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The second great hall is the *Sandal Bedesten*.",
+     "show": {
+      "type": "photo",
+      "search": "Sandal Bedesten Istanbul",
+      "label": "SANDAL BEDESTEN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The city bought it in *1914*; later it became an auction hall.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "SANDAL BEDESTEN",
+      "value": "1914",
+      "unit": "YEAR",
+      "sub": "CITY OWNED"
+     }
+    },
+    {
+     "say": "A fountain from *1738* still stands by the Mercan Gate.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar fountain Istanbul",
+      "label": "FOUNTAIN · 1738",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Its roof is covered with hundreds of small *domes*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar roof domes Istanbul",
+      "label": "THE DOMES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Fires, earthquakes... and still standing after *565 years*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar lamps night",
+      "label": "565 YEARS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "That's the series! What would you *buy* here? Tell us in the comments.",
+     "show": {
+      "type": "split",
+      "top": "A CARPET",
+      "bottom": "GOLD",
+      "badge": "YOUR PICK?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "26,000",
+     "WORKERS"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar lamps Istanbul"
+   },
+   "broll": [
+    "Grand Bazaar lamps",
+    "Grand Bazaar carpets",
+    "Sandal Bedesten",
+    "Grand Bazaar Istanbul"
+   ],
+   "publish": {
+    "title": "26,000 People Work in This Bazaar 🛍️ Part 5 #shorts",
+    "description": "About 26,000 people work in the Grand Bazaar today. The Sandal Bedesten was bought by the city in 1914 and later became an auction hall. A fountain from 1738 near the Mercan Gate still stands.\n\nSources: Wikipedia (Grand Bazaar, Istanbul), Istanbul Provincial Directorate of Culture and Tourism.\n\nSeries: Secrets of the Grand Bazaar — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#grandbazaar",
+     "#istanbul",
+     "#turkiye",
+     "#history",
+     "#ottoman",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}

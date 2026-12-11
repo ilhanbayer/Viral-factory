@@ -1,0 +1,738 @@
+{
+ "id": "S026_kapalicarsi",
+ "format": "story",
+ "title": "Dizi: Kapalıçarşı'nın Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Grand Bazaar Istanbul",
+  "Kapalicarsi",
+  "Istanbul"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Dünyanın ilk *alışveriş merkezlerinden* biri İstanbul'da.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar Istanbul interior",
+      "label": "KAPALIÇARŞI",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Hem de tam *565 yıllık*.",
+     "show": {
+      "type": "number",
+      "value": "565",
+      "label": "YIL"
+     }
+    },
+    {
+     "say": "Fatih Sultan Mehmed, *1455'in* kışında inşaatı başlattı.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar construction Ottoman",
+      "label": "İNŞAAT · 1455",
+      "extra": 2,
+      "ai": "1460s Ottoman Istanbul, builders in kaftans constructing a large stone market hall with rows of small brick domes, wooden scaffolding, carts of stones, Hagia Sophia dome visible in the distance, documentary reenactment painting, realistic, faces not in close-up",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "İlk yapı *Cevahir Bedesteni*: kubbeli, taş bir çarşı.",
+     "show": {
+      "type": "photo",
+      "search": "Cevahir Bedesten Grand Bazaar",
+      "label": "CEVAHİR BEDESTENİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bugün tam *61 kapalı sokak* var.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "KAPALI SOKAK",
+      "value": "61",
+      "unit": "SOKAK",
+      "sub": "KAPALIÇARŞI"
+     }
+    },
+    {
+     "say": "Ve *4.000'den* fazla dükkân.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar shops Istanbul",
+      "label": "4.000+ DÜKKÂN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Alanı yaklaşık *30.700 metrekare*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar ceiling arches",
+      "label": "30.700 M²",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Her gün *250 ila 400 bin* kişi içinden geçiyor.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar crowd Istanbul",
+      "label": "GÜNDE 400 BİN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "2014'te bir listede yılda *91 milyon* ziyaretçiyle dünyada 1. sırada gösterildi.",
+     "show": {
+      "type": "rank",
+      "pos": "1",
+      "name": "KAPALIÇARŞI",
+      "title": "EN ÇOK ZİYARET · 2014"
+     }
+    },
+    {
+     "say": "Peki bu dev çarşı neden *yapıldı*?",
+     "show": {
+      "type": "qmark",
+      "word": "NEDEN?"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: çarşının altındaki *altın kasaları*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "ALTIN",
+       "KASALAR"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "4.000",
+     "DÜKKÂN"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar Istanbul interior"
+   },
+   "broll": [
+    "Grand Bazaar Istanbul",
+    "Kapalicarsi Istanbul",
+    "Grand Bazaar lamps",
+    "Grand Bazaar ceiling"
+   ],
+   "publish": {
+    "title": "565 Yıllık Alışveriş Merkezi 🏛️ Bölüm 1 #shorts",
+    "description": "Kapalıçarşı'nın çekirdeği Cevahir Bedesteni, Fatih Sultan Mehmed döneminde 1455/56 kışından 1460/61 kışına kadar yapıldı. Bugün 61 kapalı sokak, 4.000'den fazla dükkân ve 30.700 m² alanla dünyanın en eski ve en büyük kapalı çarşılarından biri.\n\nKaynak: Wikipedia (Kapalıçarşı), T.C. Kültür ve Turizm Bakanlığı İstanbul İl Kültür ve Turizm Müdürlüğü.\n\nDizi: Kapalıçarşı'nın Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kapalıçarşı",
+     "#istanbul",
+     "#tarih",
+     "#osmanlı",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu çarşıda bir gece *30.000 altın* çalındı.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar gold jewellery shop",
+      "label": "30.000 ALTIN",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Ama önce başa dönelim: çarşı *Ayasofya* için yapıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Hagia Sophia Istanbul exterior",
+      "label": "AYASOFYA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dükkân kiraları Ayasofya'nın *vakfına* gidiyordu.",
+     "show": {
+      "type": "sign",
+      "text": "VAKIF GELİRİ",
+      "style": "brown",
+      "tag": "AYASOFYA İÇİN"
+     }
+    },
+    {
+     "say": "Adı da buradan: *Kapalıçarşı*, yani üstü örtülü çarşı.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar covered street",
+      "label": "KAPALI ÇARŞI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bedestenin altında taş, *tonozlu* mahzenler vardı.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman vault cellar gold chests",
+      "label": "MAHZEN",
+      "extra": 2,
+      "ai": "dim vaulted stone cellar of an Ottoman bazaar, rows of iron-bound wooden chests and small iron safes, leather pouches of gold coins on a shelf, an oil lamp, realistic documentary reenactment photograph, no people",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Tüccarlar altınlarını ve mücevherlerini buraya *emanet* ederdi.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar jewelry gold shop",
+      "label": "EMANET",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Anlatılana göre mallar *kargaşa* dışında her şeye karşı güvencedeydi.",
+     "show": {
+      "type": "tape",
+      "text": "GÜVENCE · GÜVENCE · GÜVENCE"
+     }
+    },
+    {
+     "say": "Bu yüzden bazıları burayı *ilk bankalardan* biri sayar.",
+     "show": {
+      "type": "sign",
+      "text": "İLK BANKA?",
+      "style": "blue",
+      "tag": "BAZILARINA GÖRE"
+     }
+    },
+    {
+     "say": "*1591'de* bedestenden 30.000 altın çalındı.",
+     "show": {
+      "type": "photo",
+      "search": "thief night Ottoman bazaar",
+      "label": "1591 · HIRSIZ",
+      "extra": 2,
+      "ai": "night inside an old Ottoman stone market hall, a shadowy thief with a sack sneaking between closed wooden shop shutters, a small oil lamp, tense mood, documentary reenactment painting, realistic, face hidden",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Ve altınlar *geri bulundu*.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "ÇALINAN ALTIN",
+      "value": "1591",
+      "unit": "YILI",
+      "sub": "GERİ BULUNDU"
+     }
+    },
+    {
+     "say": "Bölüm 3'te: çarşıyı defalarca yıkan *yangınlar* ve *deprem*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "YANGIN",
+       "DEPREM"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "30.000",
+     "ALTIN"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar jewellery Istanbul"
+   },
+   "broll": [
+    "Grand Bazaar jewellery",
+    "Grand Bazaar Istanbul",
+    "Cevahir Bedesten",
+    "Grand Bazaar gold"
+   ],
+   "publish": {
+    "title": "Kapalıçarşı'nın Gizli Kasaları 💰 Bölüm 2 #shorts",
+    "description": "Cevahir Bedesteni'nin gelirleri Ayasofya'ya ayrıldı. Bedestenin tonozlu mahzenleri kasa olarak kullanıldı; malların karışıklık dışında her şeye karşı güvence altında olduğu anlatılır. 1591'de çalınan 30.000 altın geri bulundu.\n\nKaynak: Wikipedia (Kapalıçarşı), T.C. Kültür ve Turizm Bakanlığı İstanbul İl Kültür ve Turizm Müdürlüğü.\n\nDizi: Kapalıçarşı'nın Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kapalıçarşı",
+     "#istanbul",
+     "#tarih",
+     "#osmanlı",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Kapalıçarşı *on kereden fazla* yandı.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar fire night Ottoman",
+      "label": "YANGIN",
+      "extra": 2,
+      "ai": "night, a huge fire burning through a 1700s Ottoman covered bazaar, flames rising from domed roofs and wooden shops, merchants carrying bundles of cloth, smoke, documentary reenactment painting, realistic, faces not in close-up",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "İlk büyük yangın: *1515*.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "BÜYÜK YANGIN",
+      "value": "1515",
+      "unit": "YILI",
+      "sub": "İLK KAYIT"
+     }
+    },
+    {
+     "say": "Sonra 1548, 1588, 1618, 1652, 1660... liste *uzayıp* gidiyor.",
+     "show": {
+      "type": "tape",
+      "text": "1548 · 1588 · 1618 · 1652 · 1660"
+     }
+    },
+    {
+     "say": "En korkuncu *1701* yangınıydı.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar old photograph",
+      "label": "1701",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "*1766'da* bir deprem çarşıyı yine yıktı.",
+     "show": {
+      "type": "split",
+      "top": "1701",
+      "bottom": "1766",
+      "badge": "YANGIN · DEPREM"
+     }
+    },
+    {
+     "say": "Ama en büyük felaket *1894* depremi oldu.",
+     "show": {
+      "type": "photo",
+      "search": "1894 Istanbul earthquake bazaar damage",
+      "label": "1894 DEPREMİ",
+      "extra": 2,
+      "ai": "1894 Istanbul, a damaged Ottoman covered bazaar after an earthquake, collapsed vaults and fallen stones in a long arched street, dust in the air, workers clearing rubble, sepia albumen photograph style, realistic",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Onarım tam *4 yıl* sürdü ve 1898'de bitti.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "ONARIM",
+      "value": "1898",
+      "unit": "YILI",
+      "sub": "4 YIL"
+     }
+    },
+    {
+     "say": "Çarşı küçüldü; bazı sokaklar *dışarıda* kaldı.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar outside street Istanbul",
+      "label": "DIŞARIDA KALAN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "1943 ve *1954'te* iki yangın daha.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar roof domes",
+      "label": "1954",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Onarım *28 Temmuz 1959'da* bitti.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar interior arches",
+      "label": "1959",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 4'te: çarşının *gizli kuralları*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "GİZLİ",
+       "KURALLAR"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "1894",
+     "DEPREMİ"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar Istanbul old photograph"
+   },
+   "broll": [
+    "Grand Bazaar Istanbul",
+    "Grand Bazaar old photograph",
+    "Nuruosmaniye Mosque",
+    "Grand Bazaar roof"
+   ],
+   "publish": {
+    "title": "Kapalıçarşı Defalarca Yandı 🔥 Bölüm 3 #shorts",
+    "description": "Kapalıçarşı 1515'ten 1701'e kadar defalarca yandı; 1701 yangını özellikle büyüktü. 1766 depremi de hasar verdi. 1894 depreminden sonraki onarım 1898'e kadar sürdü ve çarşı küçüldü. Son büyük yangınlar 1943 ve 1954'te oldu; onarım 1959'da bitti.\n\nKaynak: Wikipedia (Kapalıçarşı), T.C. Kültür ve Turizm Bakanlığı İstanbul İl Kültür ve Turizm Müdürlüğü.\n\nDizi: Kapalıçarşı'nın Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kapalıçarşı",
+     "#istanbul",
+     "#tarih",
+     "#osmanlı",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Kapalıçarşı'da istediğin gibi *dükkân açamazdın*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar shops street",
+      "label": "KURAL",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Her meslek bir *loncaya* bağlıydı.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman guild master apprentice",
+      "label": "LONCA",
+      "extra": 2,
+      "ai": "16th century Ottoman guild meeting inside a covered bazaar, an elderly guild master with a white beard in a kaftan inspecting a silver bowl held by a young apprentice, other craftsmen around, warm lamp light, documentary reenactment painting, realistic",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Loncanın başı *kethüdaydı*, onu kadı atardı.",
+     "show": {
+      "type": "sign",
+      "text": "KETHÜDA",
+      "style": "brown",
+      "tag": "LONCA BAŞI"
+     }
+    },
+    {
+     "say": "Yeni bir ustayı bile *lonca üyeleri* seçerdi.",
+     "show": {
+      "type": "list",
+      "items": [
+       "USTA",
+       "KALFA",
+       "ÇIRAK"
+      ]
+     }
+    },
+    {
+     "say": "Loncalar ancak *1913'te* kaldırıldı.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "LONCALAR",
+      "value": "1913",
+      "unit": "YILI",
+      "sub": "KALDIRILDI"
+     }
+    },
+    {
+     "say": "Akşam olunca çarşının *kapıları* kilitlenirdi.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman bazaar gate night guard",
+      "label": "KAPILAR",
+      "extra": 2,
+      "ai": "evening, a guard in an Ottoman uniform closing and locking a massive wooden gate of a stone covered bazaar with a large iron key, lanterns, empty arched street behind, documentary reenactment painting, realistic",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Bugün de *18 kapısı* var.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar Nuruosmaniye gate",
+      "label": "18 KAPI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "1890 sayımında *4.399* dükkân vardı.",
+     "show": {
+      "type": "number",
+      "value": "4399",
+      "label": "DÜKKÂN · 1890"
+     }
+    },
+    {
+     "say": "Ayrıca *24 han*, 19 çeşme ve bir hamam.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar han courtyard",
+      "label": "24 HAN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Çarşı Pazar günleri hâlâ *kapalı*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar closed shutters",
+      "label": "PAZAR · KAPALI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 5'te: Kapalıçarşı *bugün*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "ÇARŞI",
+       "BUGÜN"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KAPILAR",
+     "KİLİTLENİR"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar gate Istanbul"
+   },
+   "broll": [
+    "Grand Bazaar gate Istanbul",
+    "Grand Bazaar Istanbul",
+    "Grand Bazaar han courtyard",
+    "Grand Bazaar carpets"
+   ],
+   "publish": {
+    "title": "Kapalıçarşı'nın Gizli Kuralları 🔑 Bölüm 4 #shorts",
+    "description": "Kapalıçarşı esnafı loncalar halinde örgütlenmişti; loncanın başındaki kethüdayı kadı atardı. Loncalar 1913'te kaldırıldı. 1890 sayımında 4.399 dükkân, 2.195 oda, 1 hamam, 1 cami, 19 çeşme ve 24 han vardı. Çarşının 18 kapısı geceleri kapanırdı.\n\nKaynak: Wikipedia (Kapalıçarşı), T.C. Kültür ve Turizm Bakanlığı İstanbul İl Kültür ve Turizm Müdürlüğü.\n\nDizi: Kapalıçarşı'nın Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kapalıçarşı",
+     "#istanbul",
+     "#tarih",
+     "#osmanlı",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu çarşı bugün bir kasaba kadar *kalabalık*.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar crowd Istanbul",
+      "label": "KAPALIÇARŞI · BUGÜN",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yaklaşık *26.000* kişi burada çalışıyor.",
+     "show": {
+      "type": "number",
+      "value": "26000",
+      "label": "ÇALIŞAN"
+     }
+    },
+    {
+     "say": "Kuyumcular, halıcılar, *lambacılar*...",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar lamps shop",
+      "label": "LAMBACILAR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*Halı* dükkânları en ünlüleri.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar carpets shop",
+      "label": "HALICILAR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "İkinci bedesten *Sandal Bedesteni*.",
+     "show": {
+      "type": "photo",
+      "search": "Sandal Bedesten Istanbul",
+      "label": "SANDAL BEDESTENİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*1914'te* belediyeye geçti, sonra müzayede salonu oldu.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "SANDAL BEDESTENİ",
+      "value": "1914",
+      "unit": "YILI",
+      "sub": "BELEDİYE"
+     }
+    },
+    {
+     "say": "Mercan Kapı'daki *1738* tarihli çeşme hâlâ ayakta.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar fountain Istanbul",
+      "label": "ÇEŞME · 1738",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Çarşının çatısında yüzlerce küçük *kubbe* var.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar roof domes Istanbul",
+      "label": "KUBBELER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Yangınlara, depremlere rağmen *565 yıldır* ayakta.",
+     "show": {
+      "type": "photo",
+      "search": "Grand Bazaar lamps night",
+      "label": "565 YIL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dizinin sonu! Sen Kapalıçarşı'dan ne *aldın*? Yorumlara yaz.",
+     "show": {
+      "type": "split",
+      "top": "HALI",
+      "bottom": "ALTIN",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "26.000",
+     "ÇALIŞAN"
+    ],
+    "red": 1,
+    "photo_search": "Grand Bazaar lamps Istanbul"
+   },
+   "broll": [
+    "Grand Bazaar lamps",
+    "Grand Bazaar carpets",
+    "Sandal Bedesten",
+    "Grand Bazaar Istanbul"
+   ],
+   "publish": {
+    "title": "Kapalıçarşı'da 26.000 Kişi Çalışıyor 🛍️ Bölüm 5 #shorts",
+    "description": "Kapalıçarşı bugün yaklaşık 26.000 kişiye iş veriyor. Sandal Bedesteni 1914'te belediyeye geçti, 1915'ten sonra müzayede salonu oldu. Mercan Kapı yakınındaki 1738 tarihli çeşme hâlâ ayakta.\n\nKaynak: Wikipedia (Kapalıçarşı), T.C. Kültür ve Turizm Bakanlığı İstanbul İl Kültür ve Turizm Müdürlüğü.\n\nDizi: Kapalıçarşı'nın Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#kapalıçarşı",
+     "#istanbul",
+     "#tarih",
+     "#osmanlı",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}
