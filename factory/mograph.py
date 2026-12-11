@@ -153,14 +153,14 @@ def _fit_view(show, W, H):
     sc0 = W * 1.04 / ((x1 - x0) * k0)
     half_h = H * 0.30 / sc0       # harita merkezinin üstünde/altında güvenle görünen enlem
     cy0 = (y0 + y1) / 2
-    inside = all(x0 + 0.6 < lo < x1 - 0.6 and cy0 - half_h < la < cy0 + half_h * 1.2 for lo, la in pts)
+    inside = all(x0 + 0.16 * (x1 - x0) < lo < x1 - 0.16 * (x1 - x0) and cy0 - half_h < la < cy0 + half_h * 1.2 for lo, la in pts)
     if inside:
         return x0, x1, y0, y1
     los = [p[0] for p in pts]
     las = [p[1] for p in pts]
     cx = (min(los) + max(los)) / 2
     k = math.cos(math.radians((min(las) + max(las)) / 2))
-    span_lon = (max(los) - min(los)) * 1.5 + 5.0
+    span_lon = (max(los) - min(los)) * 2.1 + 6.0   # 11 Ara: reframe zoom'unda (1,26x) kenar iğne etiketleri kesilmesin
     span_lat = (max(las) - min(las) + 2.0) * W * 1.04 / (0.42 * H * k)   # iğneler başlık ile alt yazı arasına sığsın
     span = max(span_lon, span_lat, x1 - x0)
     sc = W * 1.04 / (span * k)
@@ -280,7 +280,28 @@ def draw_map(img, show, t, dur, W, H, u):
     _title(d, show, t, W, H, u)
 
 
-def _title(d, show, t, W, H, u):
+TITLED = {"map", "sign", "podium", "rank", "ratio", "building"}   # başlığı _title ile çizen türler
+DEFER_TITLE = [False]   # 11 Ara: başlık, kamera/reframe zoom'undan SONRA ayrı katmanda çizilir
+
+
+def title_layer(show, t, W, H, u):
+    """Reframe/zoom darbesinden bağımsız, her zaman güvenli konumda duran başlık katmanı."""
+    if not show.get("title") or show.get("type") not in TITLED:
+        return None
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = _fit(d, ST.up(show["title"]), 120 * u, W * 0.74, 900)
+    y = H * 0.155
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).text((W / 2, y + 4 * u), ST.up(show["title"]), font=f, fill=(0, 0, 0, 150), anchor="mm")
+    im.alpha_composite(sh)
+    _title(d, show, t, W, H, u, force=True)
+    return im
+
+
+def _title(d, show, t, W, H, u, force=False):
+    if DEFER_TITLE[0] and not force:
+        return
     if show.get("title"):
         a = ST.cl((t - 0.1) / 0.25)
         f = _fit(d, ST.up(show["title"]), 120 * u, W * 0.74, 900)   # 5 Ara: zoom darbesinde kenardan taşmasın

@@ -1,0 +1,787 @@
+{
+ "id": "S023_galata_kulesi",
+ "format": "story",
+ "title": "Dizi: Galata Kulesi'nin Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Galata Tower",
+  "Istanbul",
+  "Golden Horn"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "İstanbul'un en ünlü kulesini *Türkler* yapmadı.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower Istanbul sunset",
+      "label": "GALATA KULESİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yıl *1348*: kuleyi Cenevizli tüccarlar dikti.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "GALATA KULESİ",
+      "value": "1348",
+      "unit": "YILI",
+      "sub": "CENEVİZ"
+     }
+    },
+    {
+     "say": "Galata o zaman surlarla çevrili bir *Ceneviz* kolonisiydi.",
+     "show": {
+      "type": "photo",
+      "search": "Genoese Galata colony medieval",
+      "label": "CENEVİZ GALATASI",
+      "extra": 2,
+      "ai": "medieval 14th century Genoese walled trading colony of Galata on a hill above the Golden Horn, a tall round stone tower with a conical roof rising above the walls, wooden merchant galleys in the harbor, documentary reenactment painting, realistic",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Adı da Türkçe değildi: *Christea Turris*, yani İsa Kulesi.",
+     "show": {
+      "type": "sign",
+      "text": "CHRISTEA TURRIS",
+      "style": "brown",
+      "tag": "İSA KULESİ"
+     }
+    },
+    {
+     "say": "Cenova'dan İstanbul'a uzanan bir *ticaret ağının* kalesiydi.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         8.93,
+         44.41
+        ],
+        "label": "Cenova"
+       },
+       {
+        "at": "İstanbul",
+        "label": "Galata"
+       }
+      ],
+      "route": {
+       "from": [
+        8.93,
+        44.41
+       ],
+       "to": "İstanbul"
+      },
+      "view": "wide",
+      "title": "CENOVA › GALATA"
+     }
+    },
+    {
+     "say": "Bitince şehrin *en yüksek* yapısı oldu.",
+     "show": {
+      "type": "rank",
+      "pos": "1",
+      "name": "GALATA KULESİ",
+      "title": "EN YÜKSEK YAPI · 1348"
+     }
+    },
+    {
+     "say": "Bugün yüksekliği *62,59 metre*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower from below",
+      "label": "62,59 METRE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Duvarları tam *3,75 metre* kalınlığında.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower stone wall closeup",
+      "label": "3,75 M DUVAR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Tepe zaten yüksek: kule deniz seviyesinden *61 metre* yukarıda başlıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower Golden Horn view",
+      "label": "GALATA SIRTI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Ama kuleyi asıl efsane yapan bir *adam* oldu.",
+     "show": {
+      "type": "qmark",
+      "word": "KİM?"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: kuleden *kanat takıp* atlayan adam.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "KANATLI",
+       "ADAM"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "1348'DEN",
+     "BERİ"
+    ],
+    "red": 1,
+    "photo_search": "Galata Tower Istanbul"
+   },
+   "broll": [
+    "Galata Tower",
+    "Galata Istanbul",
+    "Golden Horn Istanbul",
+    "Karakoy Istanbul"
+   ],
+   "publish": {
+    "title": "Galata Kulesi 678 Yaşında 🏰 Bölüm 1 #shorts",
+    "description": "Galata Kulesi 1348'de Cenevizliler tarafından 'Christea Turris' (İsa Kulesi) adıyla yapıldı; o dönem şehrin en yüksek yapısıydı. Bugün 62,59 m yüksekliğinde, duvarları 3,75 m kalınlığında.\n\nKaynak: Wikipedia (Galata Kulesi), Vakıflar Genel Müdürlüğü, Hürriyet Daily News, Evliya Çelebi Seyahatnamesi.\n\nDizi: Galata Kulesi'nin Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#galatakulesi",
+     "#istanbul",
+     "#beyoğlu",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bir adam Galata Kulesi'nden *Asya'ya* uçtu... anlatılana göre.",
+     "show": {
+      "type": "photo",
+      "search": "Hezarfen flight Galata",
+      "label": "HEZARFEN",
+      "extra": 2,
+      "ai": "oil painting in the style of a 19th-century orientalist artist, 1630s Constantinople: a man in a long kaftan and turban with large handmade wings of wooden ribs and canvas leaping from the top balcony of the round medieval stone Galata Tower with its pointed conical roof, below him the Golden Horn with wooden sailing galleons, Ottoman domes and minarets on the far shore, golden sunset light, dramatic wide shot, man small in frame",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Adı *Hezarfen Ahmed Çelebi*: bin fenni bilen adam.",
+     "show": {
+      "type": "sign",
+      "text": "HEZARFEN",
+      "style": "brown",
+      "tag": "BİN FEN BİLEN"
+     }
+    },
+    {
+     "say": "Önce kartalların *kanatlarını* inceledi.",
+     "show": {
+      "type": "photo",
+      "search": "eagle wings spread flight",
+      "label": "KARTAL KANADI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sonra kendine *kanat* yaptı ve kulenin tepesine çıktı.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower top balcony",
+      "label": "KULENİN TEPESİ",
+      "extra": 2,
+      "ai": "oil painting, 17th century Istanbul: a man in a kaftan with handmade wooden-and-canvas wings strapped to his arms standing on the stone parapet at the very top of the medieval round Galata Tower, its pointed conical stone roof right behind him, wind blowing his clothes, far below the Golden Horn with sailing ships and Ottoman domes, realistic documentary reenactment painting",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Rüzgârı arkasına alıp *Boğaz'ın* üstünden süzüldü.",
+     "show": {
+      "type": "photo",
+      "search": "Bosphorus aerial Istanbul",
+      "label": "BOĞAZ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Ve Üsküdar'da *Doğancılar'a* indi.",
+     "show": {
+      "type": "photo",
+      "search": "Uskudar Istanbul waterfront",
+      "label": "ÜSKÜDAR · DOĞANCILAR",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Yaklaşık *3,5 kilometre*, bir kıtadan ötekine.",
+     "show": {
+      "type": "split",
+      "top": "AVRUPA",
+      "bottom": "ASYA",
+      "badge": "3,5 KM"
+     }
+    },
+    {
+     "say": "Hikâyeyi anlatan tek kaynak *Evliya Çelebi*.",
+     "show": {
+      "type": "photo",
+      "search": "Evliya Celebi",
+      "label": "EVLİYA ÇELEBİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Anlatılana göre IV. Murad ona bir kese *altın* verdi...",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman gold coins pouch",
+      "label": "BİR KESE ALTIN",
+      "extra": 2,
+      "ai": "17th century Ottoman palace courtyard, a sultan's servant handing a small leather pouch of gold coins to a kneeling man in a kaftan, Topkapi style arcades, warm light, realistic documentary reenactment painting, faces not in close-up"
+     }
+    },
+    {
+     "say": "...sonra 'bu adam korkulur' deyip onu *Cezayir'e* sürdü.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İstanbul",
+        "label": "İstanbul"
+       },
+       {
+        "at": [
+         3.06,
+         36.75
+        ],
+        "label": "Cezayir"
+       }
+      ],
+      "route": {
+       "from": "İstanbul",
+       "to": [
+        3.06,
+        36.75
+       ]
+      },
+      "view": "wide",
+      "title": "SÜRGÜN"
+     }
+    },
+    {
+     "say": "Bölüm 3'te: kule neden *hapishane* oldu?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "KULE",
+       "HAPİSHANE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KITALAR ARASI",
+     "UÇUŞ?"
+    ],
+    "red": 1,
+    "photo_search": "Hezarfen Ahmed Celebi"
+   },
+   "broll": [
+    "Galata Tower",
+    "Bosphorus Istanbul",
+    "Uskudar Istanbul",
+    "Galata Tower view"
+   ],
+   "publish": {
+    "title": "Galata'dan Uçan Adam: Hezarfen 🪽 Bölüm 2 #shorts",
+    "description": "Evliya Çelebi'nin anlattığına göre Hezarfen Ahmed Çelebi 1630'larda (Wikipedia'ya göre 1638) Galata Kulesi'nden kanatlarla atlayıp Üsküdar Doğancılar'a indi. Anlatılana göre IV. Murad ona bir kese altın verdi, sonra Cezayir'e sürdü. Hikâyenin doğruluğu tartışmalı.\n\nKaynak: Wikipedia (Galata Kulesi), Vakıflar Genel Müdürlüğü, Hürriyet Daily News, Evliya Çelebi Seyahatnamesi.\n\nDizi: Galata Kulesi'nin Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#galatakulesi",
+     "#istanbul",
+     "#beyoğlu",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu kule yüzyıllarca *İstanbul'u yangından* korudu.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower night lights",
+      "label": "GALATA · GECE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1453*: İstanbul fethedildi, Ceneviz koloniyi teslim etti.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "GALATA TESLİM",
+      "value": "1453",
+      "unit": "YILI",
+      "sub": "FETİH"
+     }
+    },
+    {
+     "say": "Kule *yıkılmadı*, ama yeni bir işe başladı.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower medieval stone",
+      "label": "ESKİ TAŞLAR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Önce bir süre *hapishane* oldu.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman prison cell old",
+      "label": "HAPİSHANE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Asıl görevi ise *1717'de* geldi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "YANGIN KULESİ",
+      "value": "1717",
+      "unit": "YILI",
+      "sub": "GÖZETLEME"
+     }
+    },
+    {
+     "say": "Şehir *ahşap evlerle* doluydu; bir kıvılcım mahalleleri yakabilirdi.",
+     "show": {
+      "type": "photo",
+      "search": "Istanbul old wooden houses",
+      "label": "AHŞAP İSTANBUL",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Bekçiler gece gündüz tepeden *dumanı* gözledi.",
+     "show": {
+      "type": "photo",
+      "search": "fire watch Galata Tower night",
+      "label": "YANGIN NÖBETİ",
+      "extra": 2,
+      "ai": "night view from the top of an old stone tower over a 19th century city of wooden houses, a large fire glowing orange in the distance, a watchman in an Ottoman uniform pointing toward the flames, realistic documentary reenactment photograph",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Yangın görünce *davul* çalınır, haber şehre yayılırdı.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman drum lantern tower",
+      "label": "YANGIN VAR!",
+      "extra": 2,
+      "ai": "close-up of a large old Ottoman drum and a brass lantern on a stone parapet of a watchtower at dusk, city rooftops below, realistic documentary photograph, no people",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Ama kule de yandı: *1794'te* merdivenleri büyük zarar gördü.",
+     "show": {
+      "type": "tape",
+      "text": "1794 YANGINI · 1794 YANGINI"
+     }
+    },
+    {
+     "say": "*1831'de* bir yangın daha, yeni bir onarım.",
+     "show": {
+      "type": "split",
+      "top": "1794",
+      "bottom": "1831",
+      "badge": "İKİ YANGIN"
+     }
+    },
+    {
+     "say": "Bölüm 4'te: kulenin *şapkası* neden kayboldu?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "KAYIP",
+       "KÜLAH"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "YANGIN",
+     "VAR!"
+    ],
+    "red": 1,
+    "photo_search": "Galata Tower night"
+   },
+   "broll": [
+    "Galata Tower",
+    "Galata Tower night",
+    "Istanbul old wooden houses",
+    "Galata Istanbul street"
+   ],
+   "publish": {
+    "title": "Galata Kulesi Hapishane Oldu 🔥 Bölüm 3 #shorts",
+    "description": "1453'ten sonra Ceneviz kolonisi dağıtıldı, kule yıkılmadı ve hapishane olarak kullanıldı. 1717'den itibaren Osmanlılar kuleyi yangın gözetleme kulesi yaptı; 1794 ve 1831 yangınlarında kule de hasar gördü.\n\nKaynak: Wikipedia (Galata Kulesi), Vakıflar Genel Müdürlüğü, Hürriyet Daily News, Evliya Çelebi Seyahatnamesi.\n\nDizi: Galata Kulesi'nin Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#galatakulesi",
+     "#istanbul",
+     "#beyoğlu",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Galata Kulesi bir zamanlar *külahsızdı*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower 19th century photograph without cone",
+      "label": "KÜLAHSIZ KULE",
+      "extra": 2,
+      "ai": "sepia 1870s albumen photograph of a squat round medieval stone tower with a completely FLAT top: a flat stone terrace with a low wooden balustrade and a tiny wooden lookout hut, absolutely no conical roof, no spire, no pointed top, surrounded by old wooden houses of Istanbul, realistic historical photograph",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1854* fotoğraflarında sivri çatı yerinde.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower 19th century photograph",
+      "label": "1854",
+      "extra": 2,
+      "ai": "authentic 1850s sepia albumen photograph taken from across the Golden Horn: the medieval round stone Galata Tower in Istanbul with its tall pointed conical lead roof, rising above dense old wooden houses on the Galata hill, a few sailing boats in the foreground water, realistic historical photograph, no modern buildings",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Ama *1862'de* çekilen fotoğraflarda yok!",
+     "show": {
+      "type": "split",
+      "top": "1854",
+      "bottom": "1862",
+      "badge": "KAYBOLDU"
+     }
+    },
+    {
+     "say": "Bazı kaynaklara göre bir *fırtına* uçurdu.",
+     "show": {
+      "type": "photo",
+      "search": "storm clouds Istanbul",
+      "label": "FIRTINA?",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Kule neredeyse *100 yıl* düz çatıyla kaldı.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower early 20th century",
+      "label": "DÜZ ÇATI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*1965-67* restorasyonunda külah geri geldi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "KÜLAH GERİ",
+      "value": "1967",
+      "unit": "YILI",
+      "sub": "RESTORASYON"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "İçi *betonla* yenilendi ve kule halka açıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower inside museum",
+      "label": "İÇ MEKÂN",
+      "extra": 2,
+      "ai": "interior of the medieval round stone Galata Tower museum in Istanbul: thick curved stone walls, a wooden floor, glass display cases with Genoese and Ottoman artifacts, warm spotlights, realistic photograph"
+     }
+    },
+    {
+     "say": "*2020'de* müze olarak yeniden açıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower museum",
+      "label": "MÜZE · 2020",
+      "extra": 2
+     }
+    },
+    {
+     "say": "2023'te *deprem güçlendirmesi* için yine kapandı.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower restoration scaffolding",
+      "label": "GÜÇLENDİRME",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bugün kuleyi *Vakıflar Genel Müdürlüğü* yönetiyor.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower entrance",
+      "label": "VAKIFLAR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Şimdi saatte en fazla *100 ziyaretçi* alıyor.",
+     "show": {
+      "type": "number",
+      "value": "100",
+      "label": "ZİYARETÇİ / SAAT"
+     }
+    },
+    {
+     "say": "Bölüm 5'te: kulenin *aşk efsanesi*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "AŞK",
+       "EFSANESİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KÜLAHSIZ",
+     "GALATA"
+    ],
+    "red": 1,
+    "photo_search": "Galata Tower 19th century"
+   },
+   "broll": [
+    "Galata Tower",
+    "Galata Tower old photograph",
+    "Galata Tower cone roof",
+    "Istanbul skyline Galata"
+   ],
+   "publish": {
+    "title": "Galata Kulesi'nin Kayıp Külahı 🎩 Bölüm 4 #shorts",
+    "description": "Kulenin konik çatısı 19. yüzyılda kaldırıldı: 1854 fotoğraflarında var, 1862'de yok. 1965-67 restorasyonunda külah yeniden yapıldı ve kule halka açıldı. 2020'de müze olarak açıldı; 2023'te deprem güçlendirmesi başladı, kule 25 Mayıs 2024'te saatte 100 ziyaretçi sınırıyla yeniden açıldı.\n\nKaynak: Wikipedia (Galata Kulesi), Vakıflar Genel Müdürlüğü, Hürriyet Daily News, Evliya Çelebi Seyahatnamesi.\n\nDizi: Galata Kulesi'nin Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#galatakulesi",
+     "#istanbul",
+     "#beyoğlu",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu kuleye birlikte çıkan çiftler *evlenirmiş*.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower view Istanbul panorama",
+      "label": "GALATA'DAN MANZARA",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Halk arasında anlatılan en sevilen *efsane* bu.",
+     "show": {
+      "type": "sign",
+      "text": "AŞK EFSANESİ",
+      "style": "brown",
+      "tag": "ANLATILANA GÖRE"
+     }
+    },
+    {
+     "say": "Seyir terası *51,65 metre* yükseklikte.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower observation deck",
+      "label": "SEYİR TERASI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Oradan *Haliç*, Boğaz ve Tarihi Yarımada bir arada görünüyor.",
+     "show": {
+      "type": "photo",
+      "search": "Golden Horn Istanbul from Galata",
+      "label": "HALİÇ",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Karşıda *Süleymaniye* ve Topkapı Sarayı.",
+     "show": {
+      "type": "photo",
+      "search": "Suleymaniye Mosque view from Galata",
+      "label": "SÜLEYMANİYE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Kulenin hemen altında bir başka rekor var: *Tünel*.",
+     "show": {
+      "type": "photo",
+      "search": "Tunel funicular Istanbul",
+      "label": "TÜNEL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*1875'te* açıldı; dünyanın en eski yeraltı raylılarından biri.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "TÜNEL",
+      "value": "1875",
+      "unit": "YILI",
+      "sub": "KARAKÖY › BEYOĞLU"
+     }
+    },
+    {
+     "say": "Yukarıda ise *İstiklal Caddesi* ve nostaljik tramvay.",
+     "show": {
+      "type": "photo",
+      "search": "Istiklal Avenue nostalgic tram",
+      "label": "İSTİKLAL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "678 yıllık kule hâlâ şehrin *en sevilen* manzarası.",
+     "show": {
+      "type": "photo",
+      "search": "Galata Tower sunset seagulls",
+      "label": "GALATA · BUGÜN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dizinin sonu! Sen Galata Kulesi'ne *çıktın mı*? Yorumlara yaz.",
+     "show": {
+      "type": "split",
+      "top": "ÇIKTIM",
+      "bottom": "HENÜZ DEĞİL",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "BİRLİKTE",
+     "ÇIKARSAN..."
+    ],
+    "red": 1,
+    "photo_search": "Galata Tower view Istanbul"
+   },
+   "broll": [
+    "Galata Tower",
+    "Galata Tower view",
+    "Istanbul panorama Golden Horn",
+    "Tunel Istanbul funicular"
+   ],
+   "publish": {
+    "title": "Galata Kulesi'nin Aşk Efsanesi 💞 Bölüm 5 #shorts",
+    "description": "Halk arasında anlatılan efsaneye göre Galata Kulesi'ne ilk kez birlikte çıkan çiftler evlenir. Seyir terası 51,65 metrede; kulenin dibindeki Tünel (1875) dünyanın en eski yeraltı raylı sistemlerinden biri.\n\nKaynak: Wikipedia (Galata Kulesi), Vakıflar Genel Müdürlüğü, Hürriyet Daily News, Evliya Çelebi Seyahatnamesi.\n\nDizi: Galata Kulesi'nin Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#galatakulesi",
+     "#istanbul",
+     "#beyoğlu",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}

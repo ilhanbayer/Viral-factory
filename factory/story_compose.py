@@ -257,7 +257,11 @@ def render_chunk(args):
                     fr = np.clip(_bd_frame(bd, W, H, gt, t, D) + fr.astype(np.float32) * 0.55, 0, 255).astype(np.uint8)
             layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             if is_mg:
-                MG.draw(layer, show, t, D, u)
+                MG.DEFER_TITLE[0] = True
+                try:
+                    MG.draw(layer, show, t, D, u)
+                finally:
+                    MG.DEFER_TITLE[0] = False
             elif pfull:
                 if show.get("label"):
                     MG._stamp(layer, ST.up(show["label"]), W / 2, H * 0.17, u, MG.PAL["yellow"], rot=-3, size=40)
@@ -286,6 +290,12 @@ def render_chunk(args):
             fr = np.clip(f, 0, 255).astype(np.uint8)
             if is_mg and D > 2.2:
                 fr = _mg_reframe(fr, t, D, s["i"], cx, cy)
+            if is_mg and show.get("title"):
+                tl = MG.title_layer(show, t, W, H, u)
+                if tl is not None:
+                    ta = np.array(tl)
+                    al_t = ta[..., 3:4].astype(np.float32) / 255
+                    fr = (fr * (1 - al_t) + ta[..., :3] * al_t).astype(np.uint8)
             fr = ST.transition(fr, trans, t, s["i"]) if s["i"] > 0 else fr
             ST.hud(fr, gt, total, W, H, hu)
             ST.draw_caption(fr, s["kinds"], s["words"], t, W / 2, H * P["cap_y"], P["cap_u"])
