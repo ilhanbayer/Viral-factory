@@ -458,6 +458,9 @@ def fetch_extra(query, cache, n=2):
             USED_TITLES.add(tt)
             continue
         fn = _download(url, cache)
+        if fn and _exposure_bad(fn):
+            print("  [foto] pozlama kötü (beyaz/koyu), havuza alınmadı:", tt[:60])
+            continue
         if fn:
             out.append(fn)
             if credit and credit not in CREDITS:
@@ -510,6 +513,20 @@ def _ai_photo(sh, cache):
 
 
 AI_USED = [False]
+
+
+def _exposure_bad(path):
+    """12 Ara: patlamış (beyaz) ya da çok koyu fotoğrafı yakala. Zeugma B3'te aşırı pozlanmış beyaz bina
+    karesi neredeyse boş beyaz ekran, B5 kancasında ışık patlaması olan mozaik zemini çıkıyordu.
+    Döner: True (kullanma) / False."""
+    im = cv2.imread(path, cv2.IMREAD_GRAYSCALE)
+    if im is None:
+        return False
+    im = cv2.resize(im, (200, max(1, int(200 * im.shape[0] / max(1, im.shape[1])))))
+    n = float(im.size)
+    white = (im > 238).sum() / n
+    dark = (im < 22).sum() / n
+    return white > 0.30 or dark > 0.55 or im.std() < 18
 
 
 def _vivid_score(path):
@@ -593,7 +610,8 @@ def _vivid_pick(query, cache, n=5, require_subject=False):
         USED_TITLES.discard(tt)
         fn = _download(url, cache)
         if fn:
-            cands.append((_vivid_score(fn), tt, url, credit))
+            sc0 = _vivid_score(fn) - (60 if _exposure_bad(fn) else 0)   # 12 Ara: patlamış/koyu kanca adayı geride
+            cands.append((sc0, tt, url, credit))
     if not cands:
         return None, None
     cands.sort(key=lambda c: -c[0])
@@ -678,6 +696,13 @@ def fetch_photos(beats, cache):
                 except Exception as e:
                     print("  [foto] indirilemedi:", url[:80], type(e).__name__)
                     fn = None
+        if fn and sh.get("search") and not sh.get("commons") and _exposure_bad(fn):
+            # 12 Ara: ana sahne fotoğrafı patlamış/koyuysa aynı aramadan bir sonraki adaya geç
+            print("  [foto] pozlama kötü, sonraki aday deneniyor:", sh["search"][:60])
+            u2, c2 = commons_lookup(None, sh["search"])
+            f2 = _download(u2, cache) if u2 else None
+            if f2 and not _exposure_bad(f2):
+                fn, credit = f2, c2
         if not fn and sh.get("ai") and not sh.get("_ai_tried"):
             if _ai_photo(sh, cache):
                 continue
