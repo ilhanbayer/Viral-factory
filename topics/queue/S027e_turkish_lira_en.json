@@ -1,0 +1,755 @@
+{
+ "id": "S027e_turkish_lira_en",
+ "format": "story",
+ "title": "Series: Secrets of the Turkish Lira (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Turkish lira",
+  "Turkish lira banknotes",
+  "Istanbul"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Türkiye once had the *least valuable money* on Earth.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira banknotes old million",
+      "label": "OLD TURKISH LIRA",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "That's according to *Guinness World Records*.",
+     "show": {
+      "type": "sign",
+      "text": "GUINNESS",
+      "style": "blue",
+      "tag": "WORLD RECORDS"
+     }
+    },
+    {
+     "say": "In *1995, 1996*, and every year from 1999 to *2004*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "LEAST VALUABLE",
+      "value": "8",
+      "unit": "YEARS",
+      "sub": "1995-2004"
+     }
+    },
+    {
+     "say": "People carried *millions* in their pockets.",
+     "show": {
+      "type": "photo",
+      "search": "money stack market 1990s",
+      "label": "MILLIONS",
+      "extra": 2,
+      "ai": "1990s Turkey street market, a man's hands paying a vendor with a thick stack of old paper banknotes held by a rubber band, fruit stall, warm film photograph look, realistic documentary photo, faces not visible, no logos",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "In *2001*, one dollar averaged *1.25 million* lira.",
+     "show": {
+      "type": "number",
+      "value": "1,250,000",
+      "label": "LIRA = 1 DOLLAR"
+     }
+    },
+    {
+     "say": "Calculators ran out of room for the *zeros*.",
+     "show": {
+      "type": "photo",
+      "search": "calculator many zeros money",
+      "label": "THE ZEROS",
+      "extra": 2,
+      "ai": "close-up of an old 1990s electronic calculator display showing a long number with many zeros, next to a pile of old paper money on a wooden table, realistic photo, shallow depth of field",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Then came *January 1, 2005*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "NEW TURKISH LIRA",
+      "value": "2005",
+      "unit": "JAN 1",
+      "sub": "CENTRAL BANK"
+     }
+    },
+    {
+     "say": "The country deleted *six zeros* overnight.",
+     "show": {
+      "type": "split",
+      "top": "1,000,000 TL",
+      "bottom": "1 NEW LIRA",
+      "badge": "="
+     }
+    },
+    {
+     "say": "A million lira became just *one* new lira.",
+     "show": {
+      "type": "photo",
+      "search": "New Turkish lira banknotes 2005",
+      "label": "NEW TURKISH LIRA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In *2009*, the word 'new' was dropped too.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira banknotes 2009",
+      "label": "TURKISH LIRA · 2009",
+      "extra": 2
+     }
+    },
+    {
+     "say": "So what did the Republic's *first money* look like?",
+     "show": {
+      "type": "qmark",
+      "word": "FIRST MONEY?"
+     }
+    },
+    {
+     "say": "In Part 2: the first notes, printed in *England*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "FIRST",
+       "BANKNOTES"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "6 ZEROS",
+     "GONE"
+    ],
+    "red": 1,
+    "photo_search": "Turkish lira banknotes old"
+   },
+   "broll": [
+    "Turkish lira banknotes",
+    "Turkish lira coins",
+    "Istanbul bazaar money",
+    "Turkish banknote 1990s"
+   ],
+   "publish": {
+    "title": "The World's Least Valuable Money 💸 Part 1 #shorts",
+    "description": "Guinness World Records listed the Turkish lira as the world's least valuable currency in 1995, 1996 and from 1999 to 2004. In 2001, one US dollar averaged 1,250,000 lira. On January 1, 2005, Türkiye dropped six zeros: 1,000,000 TL became 1 new lira.\n\nSources: Central Bank of the Republic of Türkiye (Banknote Museum, TL sign, E9 banknote characters), Wikipedia (Turkish lira).\n\nSeries: Secrets of the Turkish Lira — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishlira",
+     "#money",
+     "#economy",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "The Turkish Republic's first money *wasn't printed in Türkiye*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkey 1 lira 1927 banknote",
+      "label": "1927 · 1 LIRA",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "On *December 5, 1927*, new banknotes went into circulation.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "FIRST ISSUE",
+      "value": "1927",
+      "unit": "DEC 5",
+      "sub": "CENTRAL BANK"
+     }
+    },
+    {
+     "say": "They were printed by the British firm *De La Rue*.",
+     "show": {
+      "type": "photo",
+      "search": "banknote printing press 1920s England",
+      "label": "DE LA RUE",
+      "extra": 2,
+      "ai": "1920s England, a large banknote printing press in a factory hall, workers in aprons checking freshly printed sheets of ornate banknotes with Arabic-script text, sepia documentary photograph, realistic, faces not in close-up",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The twist: the text was in *Ottoman script*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkey 1927 banknote Ottoman script",
+      "label": "OTTOMAN SCRIPT",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And the values were written in *French*.",
+     "show": {
+      "type": "split",
+      "top": "OTTOMAN",
+      "bottom": "FRENCH",
+      "badge": "SCRIPT"
+     }
+    },
+    {
+     "say": "Because the *Latin alphabet* only arrived in 1928.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "ALPHABET REFORM",
+      "value": "1928",
+      "unit": "NOV 1"
+     }
+    },
+    {
+     "say": "The 1 lira showed the first *parliament building*...",
+     "show": {
+      "type": "photo",
+      "search": "first Grand National Assembly building Ankara",
+      "label": "FIRST PARLIAMENT",
+      "extra": 2
+     }
+    },
+    {
+     "say": "...*Ankara Castle*, and a farmer ploughing his field.",
+     "show": {
+      "type": "photo",
+      "search": "Ankara Castle",
+      "label": "ANKARA CASTLE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The biggest, *1,000 lira*, carried Atatürk's portrait.",
+     "show": {
+      "type": "photo",
+      "search": "Turkey 1000 lira 1927 banknote Ataturk",
+      "label": "1,000 LIRA · 1927",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Today collectors pay a *fortune* for one.",
+     "show": {
+      "type": "sign",
+      "text": "COLLECTORS",
+      "style": "brown",
+      "tag": "RARE BANKNOTE"
+     }
+    },
+    {
+     "say": "In Part 3: who drew the *lira sign*?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "₺",
+       "SIGN"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "1927",
+     "FIRST NOTES"
+    ],
+    "red": 1,
+    "photo_search": "Turkey 1 lira 1927 banknote"
+   },
+   "broll": [
+    "Turkey banknote 1927",
+    "Ankara Castle",
+    "Grand National Assembly first building Ankara",
+    "Ottoman Turkish script"
+   ],
+   "publish": {
+    "title": "Türkiye's First Money Was Made in England 🏦 Part 2 #shorts",
+    "description": "The Republic's first banknotes entered circulation on December 5, 1927, printed by the British company De La Rue. Printed before the 1928 alphabet reform, their text was in Ottoman script and the values in French. The 1 lira showed the parliament building, Ankara Castle and a farmer ploughing; the 1,000 lira carried Atatürk's portrait.\n\nSources: Central Bank of the Republic of Türkiye (Banknote Museum, TL sign, E9 banknote characters), Wikipedia (Turkish lira).\n\nSeries: Secrets of the Turkish Lira — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishlira",
+     "#money",
+     "#economy",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "The *Turkish lira sign* was drawn by one person.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira sign symbol",
+      "label": "THE ₺ SIGN",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Türkiye's Central Bank held a *contest*.",
+     "show": {
+      "type": "sign",
+      "text": "CONTEST",
+      "style": "blue",
+      "tag": "CENTRAL BANK"
+     }
+    },
+    {
+     "say": "*8,362* designs came in.",
+     "show": {
+      "type": "number",
+      "value": "8,362",
+      "label": "ENTRIES"
+     }
+    },
+    {
+     "say": "Only *7* made the final.",
+     "show": {
+      "type": "photo",
+      "search": "designer sketches currency symbol",
+      "label": "THE FINALISTS",
+      "extra": 2,
+      "ai": "a graphic designer's desk with many hand-drawn sketches of a new currency symbol on paper, pencils, a ruler and a computer screen, warm light, realistic documentary photograph, no people, no logos",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "The winner: designer *Tülay Lale*.",
+     "show": {
+      "type": "sign",
+      "text": "TÜLAY LALE",
+      "style": "brown",
+      "tag": "DESIGNER"
+     }
+    },
+    {
+     "say": "It was unveiled on *March 1, 2012*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "LIRA SIGN",
+      "value": "2012",
+      "unit": "MARCH 1"
+     }
+    },
+    {
+     "say": "Hidden meaning: the L is actually half an *anchor*.",
+     "show": {
+      "type": "photo",
+      "search": "ship anchor harbour",
+      "label": "ANCHOR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The anchor says the lira is a *safe harbour*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish harbour boats",
+      "label": "SAFE HARBOUR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And the two lines tilt up *20 degrees*: rising value.",
+     "show": {
+      "type": "tape",
+      "text": "20 DEGREES · 20 DEGREES"
+     }
+    },
+    {
+     "say": "That same year it joined *Unicode* as U+20BA.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "UNICODE",
+      "value": "U+20BA",
+      "unit": "CODE",
+      "sub": "2012"
+     }
+    },
+    {
+     "say": "On a Turkish keyboard, it's just *AltGr + T*.",
+     "show": {
+      "type": "photo",
+      "search": "computer keyboard keys closeup",
+      "label": "ALTGR + T",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Part 4: when everyone was a *millionaire*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "MILLIONS",
+       "ERA"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "₺",
+     "8,362 ENTRIES"
+    ],
+    "red": 1,
+    "photo_search": "Turkish lira sign"
+   },
+   "broll": [
+    "Turkish lira sign",
+    "Turkish lira coins",
+    "Turkish lira banknotes",
+    "anchor harbour Turkey"
+   ],
+   "publish": {
+    "title": "One Designer Beat 8,362 Rivals to Draw ₺ ✏️ Part 3 #shorts",
+    "description": "The Turkish lira sign ₺ was chosen in a Central Bank contest from 8,362 entries and 7 finalists; the designer is Tülay Lale. It was unveiled on March 1, 2012. It combines an L shaped like half an anchor with a double-striped T tilted 20 degrees, and entered Unicode in 2012 as U+20BA.\n\nSources: Central Bank of the Republic of Türkiye (Banknote Museum, TL sign, E9 banknote characters), Wikipedia (Turkish lira).\n\nSeries: Secrets of the Turkish Lira — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishlira",
+     "#money",
+     "#economy",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Türkiye once printed a *20 million lira* banknote.",
+     "show": {
+      "type": "photo",
+      "search": "20000000 Turkish lira banknote",
+      "label": "20,000,000 LIRA",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It came out in *2001*: the biggest note of the old lira.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "BIGGEST NOTE",
+      "value": "2001",
+      "unit": "YEAR",
+      "sub": "7TH ISSUE"
+     }
+    },
+    {
+     "say": "Just a few years earlier, in *1995*, a dollar was 43,000 lira.",
+     "show": {
+      "type": "number",
+      "value": "43,000",
+      "label": "LIRA · 1995"
+     }
+    },
+    {
+     "say": "In *2000*, 620,000...",
+     "show": {
+      "type": "number",
+      "value": "620,000",
+      "label": "LIRA · 2000"
+     }
+    },
+    {
+     "say": "And in *2001*, 1.25 million.",
+     "show": {
+      "type": "number",
+      "value": "1,250,000",
+      "label": "LIRA · 2001"
+     }
+    },
+    {
+     "say": "People paid at the market with *thick stacks* of cash.",
+     "show": {
+      "type": "photo",
+      "search": "market money paying 1990s",
+      "label": "STACKS OF CASH",
+      "extra": 2,
+      "ai": "1990s Turkey street market, a man's hands paying a vendor with a thick stack of old paper banknotes held by a rubber band, fruit stall, warm film photograph look, realistic documentary photo, faces not visible, no logos",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "One *gold coin* was worth 154.4 million lira!",
+     "show": {
+      "type": "photo",
+      "search": "Turkish gold coin Cumhuriyet altini",
+      "label": "GOLD COIN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Then in 2005, the *great swap* began at the banks.",
+     "show": {
+      "type": "photo",
+      "search": "bank counter exchange money",
+      "label": "THE SWAP · 2005",
+      "extra": 2,
+      "ai": "January 2005 bank counter in Turkey, a teller's hands exchanging a pile of old high-denomination paper banknotes for a few new crisp banknotes and coins, realistic documentary photograph, faces not visible, no logos",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The 20 million note became *20 new lira*.",
+     "show": {
+      "type": "split",
+      "top": "20,000,000 TL",
+      "bottom": "20 NEW LIRA",
+      "badge": "="
+     }
+    },
+    {
+     "say": "Today collectors sell it for just *40 to 150 lira*.",
+     "show": {
+      "type": "sign",
+      "text": "COLLECTORS",
+      "style": "brown",
+      "tag": "2018 PRICE"
+     }
+    },
+    {
+     "say": "In Part 5: the *6 hidden heroes* on the back of the lira.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "6",
+       "HEROES"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "20,000,000",
+     "LIRA"
+    ],
+    "red": 1,
+    "photo_search": "20000000 Turkish lira banknote"
+   },
+   "broll": [
+    "Turkish lira banknotes",
+    "Turkish gold coin",
+    "Istanbul market",
+    "Turkish lira 1990s"
+   ],
+   "publish": {
+    "title": "Türkiye Had a 20 Million Lira Banknote 😮 Part 4 #shorts",
+    "description": "One US dollar averaged 43,000 lira in 1995, 620,000 in 2000 and 1,250,000 in 2001. The largest old banknote was the 20,000,000 lira note of 2001, later worth 20 new lira. Before 2005 a gold Republic coin could sell for 154,400,000 lira.\n\nSources: Central Bank of the Republic of Türkiye (Banknote Museum, TL sign, E9 banknote characters), Wikipedia (Turkish lira).\n\nSeries: Secrets of the Turkish Lira — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishlira",
+     "#money",
+     "#economy",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Ever looked at the *back* of a Turkish banknote?",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira banknotes 2009 reverse",
+      "label": "E9 BANKNOTES",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Since *2009*, six heroes have been hiding there.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "E9 SERIES",
+      "value": "2009",
+      "unit": "JAN 1",
+      "sub": "CENTRAL BANK"
+     }
+    },
+    {
+     "say": "On the 5 lira: science historian *Aydın Sayılı*.",
+     "show": {
+      "type": "photo",
+      "search": "Aydin Sayili",
+      "label": "5 TL · AYDIN SAYILI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "He earned Harvard's *first PhD* in the history of science.",
+     "show": {
+      "type": "sign",
+      "text": "HARVARD · 1942",
+      "style": "blue",
+      "tag": "FIRST PHD"
+     }
+    },
+    {
+     "say": "On the 10: mathematician *Cahit Arf*, of the 'Arf invariant'.",
+     "show": {
+      "type": "photo",
+      "search": "Cahit Arf",
+      "label": "10 TL · CAHIT ARF",
+      "extra": 2
+     }
+    },
+    {
+     "say": "On the 20: the architect *Mimar Kemaleddin*.",
+     "show": {
+      "type": "photo",
+      "search": "Mimar Kemaleddin",
+      "label": "20 TL · MIMAR KEMALEDDIN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "On the 50: *Fatma Aliye*, the first Turkish female philosopher.",
+     "show": {
+      "type": "photo",
+      "search": "Fatma Aliye",
+      "label": "50 TL · FATMA ALIYE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "On the 100: *Itri*, founder of Turkish classical music.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira 100 banknote Itri",
+      "label": "100 TL · ITRI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And on the 200: the poet *Yunus Emre*.",
+     "show": {
+      "type": "photo",
+      "search": "Yunus Emre tomb",
+      "label": "200 TL · YUNUS EMRE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Who would *you* put on money? Tell me below!",
+     "show": {
+      "type": "split",
+      "top": "SCIENCE",
+      "bottom": "ART",
+      "badge": "YOUR PICK?"
+     }
+    },
+    {
+     "say": "That's the series! *Follow* for the next one.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "6",
+     "HEROES"
+    ],
+    "red": 1,
+    "photo_search": "Turkish lira banknotes 2009"
+   },
+   "broll": [
+    "Turkish lira banknotes",
+    "Turkish lira 200 banknote",
+    "Turkish lira 10 banknote",
+    "Yunus Emre"
+   ],
+   "publish": {
+    "title": "The 6 Heroes on Türkiye's Money 🇹🇷 Part 5 #shorts",
+    "description": "The E9 banknotes, in circulation since January 1, 2009, show on the back: 5 TL Aydın Sayılı (historian of science), 10 TL Cahit Arf (mathematician, the Arf invariant), 20 TL architect Mimar Kemaleddin, 50 TL Fatma Aliye (first Turkish female philosopher), 100 TL Itri (Turkish classical music), 200 TL the poet Yunus Emre.\n\nSources: Central Bank of the Republic of Türkiye (Banknote Museum, TL sign, E9 banknote characters), Wikipedia (Turkish lira).\n\nSeries: Secrets of the Turkish Lira — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#turkishlira",
+     "#money",
+     "#economy",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}
