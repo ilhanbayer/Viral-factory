@@ -332,7 +332,7 @@
       "search": "1960s looters cutting Roman mosaic",
       "label": "ILLEGAL DIG",
       "extra": 2,
-      "ai": "1960s night scene, flashlights illuminating an ancient Roman floor mosaic in a dug pit, hands with chisels cutting a square piece of mosaic, dusty, realistic documentary reenactment photograph, faces not visible",
+      "ai": "1960s black-and-white documentary photograph, wide shot of two men in work clothes with chisels and crowbars kneeling in a dirt pit at night under a lantern, cutting a square section out of a colorful Roman floor mosaic, their faces turned away and not visible, ancient ruins on a hillside",
       "ai_first": true
      }
     },
@@ -358,7 +358,7 @@
      "say": "In *1965*, a university in Ohio bought them.",
      "show": {
       "type": "photo",
-      "search": "Bowling Green State University campus",
+      "search": "Bowling Green State University University Hall",
       "label": "BOWLING GREEN STATE U.",
       "extra": 2
      }
@@ -378,7 +378,7 @@
      "say": "For years they sat on display *under a glass floor*.",
      "show": {
       "type": "photo",
-      "search": "Bowling Green State University building",
+      "search": "Gypsy Girl mosaic fragments Zeugma",
       "label": "UNDER GLASS",
       "extra": 2
      }
@@ -396,7 +396,7 @@
      "say": "And in *November 2018*, they flew home to Türkiye.",
      "show": {
       "type": "photo",
-      "search": "Gaziantep city",
+      "search": "Zeugma Mosaic Museum Gaziantep",
       "label": "BACK IN GAZIANTEP",
       "extra": 2
      }
@@ -441,8 +441,8 @@
    },
    "broll": [
     "Zeugma mosaic",
-    "Bowling Green State University",
-    "Gaziantep",
+    "Gypsy Girl mosaic Zeugma",
+    "Gaziantep castle",
     "Zeugma Mosaic Museum"
    ],
    "publish": {
@@ -464,8 +464,8 @@
      "say": "Part of this ancient city now lies *underwater*.",
      "show": {
       "type": "photo",
-      "search": "Zeugma Euphrates Birecik Dam lake",
-      "label": "BIRECIK DAM LAKE",
+      "search": "Zeugma ancient city Euphrates",
+      "label": "ZEUGMA · EUPHRATES",
       "extra": 2
      },
      "sfx": "hit"
@@ -488,7 +488,7 @@
       "search": "Sasanian army siege Roman city",
       "label": "SASANIAN ATTACK",
       "extra": 2,
-      "ai": "3rd century AD siege: Sasanian Persian cavalry with armor and banners attacking a Roman city on the Euphrates, smoke rising from burning houses, dramatic sky, realistic documentary reenactment oil painting, wide shot, faces small",
+      "ai": "historical documentary painting, 3rd century AD: Sasanian Persian heavy cavalry in scale armour and rounded Persian helmets with long lances riding toward a burning Roman hillside city with terracotta-tiled villas above the Euphrates river, thick smoke, dusk; ancient Near East, no medieval European knights, no plate armour",
       "ai_first": true
      }
     },
@@ -527,7 +527,7 @@
       "search": "rescue excavation flooding Roman villa",
       "label": "RESCUE DIG",
       "extra": 2,
-      "ai": "year 2000 rescue excavation: muddy brown river water rising into a half excavated Roman villa with mosaic floors, archaeologists in hats carrying buckets and lifting a rolled mosaic panel, urgent atmosphere, realistic documentary photograph, faces small",
+      "ai": "color news photograph from the year 2000: modern archaeologists in t-shirts and caps hurriedly lifting a large colorful Roman floor mosaic panel with wooden frames and straps, brown river water flooding the edge of the excavation trench, hills of the Euphrates valley behind, overcast",
       "ai_first": true
      }
     },
@@ -546,7 +546,7 @@
      "say": "They saved mosaics, frescoes and a bronze *statue of Mars*.",
      "show": {
       "type": "photo",
-      "search": "Mars statue Zeugma bronze",
+      "search": "Zeugma Mars bronze statue Gaziantep",
       "label": "STATUE OF MARS",
       "extra": 2
      }
@@ -614,8 +614,8 @@
      "say": "Five treasures saved from the water: which is *your favourite*?",
      "show": {
       "type": "photo",
-      "search": "Zeugma Mosaic Museum hall",
-      "label": "ZEUGMA MUSEUM",
+      "search": "Gypsy Girl mosaic Zeugma museum",
+      "label": "ZEUGMA MOSAIC MUSEUM",
       "extra": 2
      },
      "sfx": "hit"
@@ -624,7 +624,7 @@
      "say": "One: *Poseidon*, god of the seas.",
      "show": {
       "type": "photo",
-      "search": "Poseidon mosaic Zeugma",
+      "search": "Poseidon mosaic Gaziantep Zeugma",
       "label": "POSEIDON",
       "extra": 2
      }
@@ -652,7 +652,7 @@
      "say": "Four: a bronze statue of *Mars*, god of war.",
      "show": {
       "type": "photo",
-      "search": "Mars statue Zeugma Mosaic Museum",
+      "search": "bronze Mars statue Zeugma Gaziantep museum",
       "label": "STATUE OF MARS",
       "extra": 2
      }
@@ -688,7 +688,7 @@
      "say": "And the museum survived even the huge *2023 earthquake*.",
      "show": {
       "type": "photo",
-      "search": "Zeugma Mosaic Museum building",
+      "search": "Gaziantep Zeugma Mosaic Museum exterior building",
       "label": "THE MUSEUM",
       "extra": 2
      }

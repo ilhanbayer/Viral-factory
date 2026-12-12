@@ -159,11 +159,9 @@
      "say": "An *iron chain* once ran from this tower to the other shore.",
      "show": {
       "type": "photo",
-      "search": "Byzantine chain Bosphorus tower",
-      "label": "IRON CHAIN",
-      "extra": 2,
-      "ai": "documentary reenactment painting, foreground dominated by a massive rusty iron chain with huge links rising out of the Bosphorus water, stretching from a small medieval Byzantine stone tower on a rocky islet toward the walls of Constantinople, 12th century, ships, overcast sky, realistic",
-      "ai_first": true
+      "search": "Golden Horn chain Byzantine Istanbul Military Museum",
+      "label": "BYZANTINE CHAIN",
+      "extra": 1
      },
      "sfx": "hit"
     },
@@ -228,10 +226,9 @@
      "say": "Its remains are still visible *under the water*.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Istanbul rocks water",
+      "search": "Maiden's Tower Istanbul islet rocks foundation",
       "label": "UNDERWATER",
-      "extra": 2,
-      "ai": "underwater-looking view of large old stone blocks and rocks of a submerged medieval sea wall just below clear Bosphorus water surface, small tower visible above, realistic photo"
+      "extra": 2
      }
     },
     {
@@ -454,7 +451,7 @@
      "say": "A princess was locked in the *middle of the sea* to escape her fate.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Istanbul Kiz Kulesi",
+      "search": "Maiden's Tower Istanbul daytime Bosphorus Bridge",
       "label": "MAIDEN'S TOWER",
       "extra": 2
      },
@@ -526,11 +523,9 @@
      "say": "Leander *swam* to his lover Hero every night.",
      "show": {
       "type": "photo",
-      "search": "Hero and Leander swimming lamp tower",
-      "label": "LEANDER",
-      "extra": 2,
-      "ai": "ancient Greek legend scene at night, a young man swimming across a dark strait toward a stone tower with a single burning lamp in its window, moonlight on the waves, realistic documentary reenactment painting, wide shot, swimmer small in frame",
-      "ai_first": true
+      "search": "Hero and Leander painting Etty",
+      "label": "HERO AND LEANDER · PAINTING",
+      "extra": 2
      }
     },
     {
@@ -608,11 +603,9 @@
      "say": "Workers pulled *500 tons of concrete* out of this tower.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Istanbul restoration concrete",
-      "label": "REMOVING CONCRETE",
-      "extra": 2,
-      "ai": "restoration workers in hard hats carefully removing grey concrete blocks with a small crane from the roof of a historic white stone tower on a small islet in the sea, scaffolding, realistic documentary photograph",
-      "ai_first": true
+      "search": "Maiden's Tower Istanbul Kiz Kulesi close",
+      "label": "MAIDEN'S TOWER",
+      "extra": 2
      },
      "sfx": "hit"
     },
@@ -649,10 +642,9 @@
      "say": "In *2021* a major restoration began.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Istanbul scaffolding",
+      "search": "Kiz Kulesi restorasyon iskele",
       "label": "RESTORATION",
-      "extra": 2,
-      "ai": "realistic photo of the small white historic Maiden's Tower lighthouse on an islet in the Bosphorus in Istanbul covered with scaffolding and green safety nets during restoration, workers, 2022"
+      "extra": 2
      },
      "sfx": "riser"
     },
@@ -681,7 +673,7 @@
      "say": "Off the islet's northwest corner, the sea is *30 meters* deep.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Istanbul aerial Bosphorus",
+      "search": "Maiden's Tower Istanbul from above drone",
       "label": "30 M DEEP",
       "extra": 2
      }
