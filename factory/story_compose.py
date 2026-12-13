@@ -553,12 +553,43 @@ ART_WORDS = ("sketch", "drawing", "zeichnung", "dessin", "engraving", "gravure",
 # Aramada açıkça geçmiyorsa bu adları taşıyan dosyalar −6 puan alır.
 FOREIGN_TRAPS = ("tallinn", "estonia", "neitsitorn", "kiek in de", "baku", "bakı", "azerbaijan", "qız qalası",
                  "new york", "manhattan", "brooklyn", "world trade", "nyc", "yerevan", "armenia", "victoria, australia",
-                 "ararat, victoria", "kansas", "chicago", "los angeles", "las vegas", "dubai", "shanghai", "hong kong")
+                 "ararat, victoria", "kansas", "chicago", "los angeles", "las vegas", "dubai", "shanghai", "hong kong",
+                 # 13 Ara: 'Grand Bazaar ceiling/roof/interior' aramaları İran/Orta Asya/Balkan çarşılarını getiriyordu
+                 "isfahan", "esfahan", "tehran", "tabriz", "kashan", "shiraz", "iran", "qeysarie", "vakil", "kerman",
+                 "yazd", "bukhara", "samarkand", "uzbekistan", "marrakech", "morocco", "khan el-khalili", "cairo",
+                 "sarajevo", "bascarsija", "baščaršija", "skopje", "aleppo", "damascus", "jerusalem", "kuwait",
+                 "lennon wall", "cevahir mall", "cevahir avm", "cevahir shopping", "mecidiyek")
+
+# 13 Ara: yer adı kilidi — arama bilinen bir yeri adlandırıyorsa (Grand Bazaar, Maiden's Tower, Zeugma…)
+# dosya adında o yerin hiçbir karşılığı geçmeyen sonuçlar geriye itilir ve b-roll havuzuna alınmaz.
+# ('Cevahir Bedesten Grand Bazaar' → Şişli'deki Cevahir AVM gökdelenleri; 'Sandal Bedesten' → tişörtlü adam;
+#  'Grand Bazaar shops street' → Hong Kong not duvarı; 'Grand Bazaar ceiling' → İran çarşı tavanları geliyordu.)
+PLACE_ANCHORS = [
+    (("grand bazaar", "kapalıçarşı", "kapalicarsi", "kapali carsi", "kapalı çarşı", "bedesten"),
+     ("grand bazaar", "grand_bazaar", "grand-bazaar", "grandbazaar", "kapalıçarşı", "kapalicarsi", "kapali carsi",
+      "kapalı çarşı", "kapali_carsi", "kapalı_çarşı", "kapalı-çarşı", "kapali-carsi", "kapalıcarsi", "bedesten",
+      "nuruosmaniye", "beyazit", "beyazıt", "büyük çarşı", "great bazaar", "covered bazaar", "covered market istanbul")),
+    (("maiden's tower", "maidens tower", "maiden tower", "kız kulesi", "kiz kulesi", "kizkulesi"),
+     ("maiden", "kız kulesi", "kiz kulesi", "kızkulesi", "kizkulesi", "kiz_kulesi", "kız_kulesi", "leander", "leandros")),
+    (("zeugma",), ("zeugma", "gaziantep", "belkis", "belkıs", "birecik", "gypsy girl")),
+    (("galata tower", "galata kulesi"), ("galata",)),
+    (("basilica cistern", "yerebatan"), ("cistern", "yerebatan", "sarnıç", "sarnic", "medusa")),
+    (("pamukkale",), ("pamukkale", "hierapolis", "travertin")),
+    (("mount ararat", "ağrı dağı", "agri dagi"), ("ararat", "ağrı", "agri", "doğubayazıt", "dogubayazit", "ishak pasha")),
+]
+
+
+def _anchor_penalty(query, title):
+    q, t = query.lower(), title.lower().replace("_", " ")
+    for trig, aliases in PLACE_ANCHORS:
+        if any(w in q for w in trig):
+            return 0 if any(a.replace("_", " ") in t for a in aliases) else -7
+    return 0
 
 
 def _foreign_penalty(query, title):
     q, t = query.lower(), title.lower()
-    return -6 if any(w in t and w not in q for w in FOREIGN_TRAPS) else 0
+    return (-6 if any(w in t and w not in q for w in FOREIGN_TRAPS) else 0) + _anchor_penalty(query, title)
 
 
 def _art_penalty(query, title):
@@ -682,6 +713,15 @@ def fetch_photos(beats, cache):
                 url, credit = None, None
                 if _ai_photo(sh, cache):
                     continue
+        if not url and sh.get("ai") and sh.get("_ai_tried") and sh.get("search") and not sh.get("commons"):
+            # 13 Ara: AI üretilemediyse (Pollinations 402/503) betimleyici AI aramasını gevşetip rastgele kare
+            # almak yerine ('1960s looters cutting Roman mosaic' → '1960s' → Cadillac'lı ABD sokağı) alaka
+            # süzgecinden geçir; konu kelimesi yoksa konu havuzundan gerçek fotoğraf (fill_missing_photos).
+            url, credit = _relevant_lookup(sh)
+            if url == "AI" or not url:
+                print(f"  [foto] AI yok, '{sh['search'][:50]}' alakasız → konu havuzundan fotoğraf")
+                url, credit = None, None
+                sh = dict(sh, search=None)
         if not url and (sh.get("commons") or sh.get("search")):
             url, credit = commons_lookup(sh.get("commons"), sh.get("search"))
             if not url and sh.get("commons") and sh.get("search"):

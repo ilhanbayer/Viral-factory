@@ -451,7 +451,7 @@
      "say": "A princess was locked in the *middle of the sea* to escape her fate.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Istanbul daytime Bosphorus Bridge",
+      "search": "Maiden's Tower Istanbul sunset",
       "label": "MAIDEN'S TOWER",
       "extra": 2
      },
@@ -663,10 +663,9 @@
      "say": "*120 tons* of mortar were injected into the walls.",
      "show": {
       "type": "photo",
-      "search": "Maiden's Tower Istanbul walls",
+      "search": "Maiden's Tower Istanbul close up",
       "label": "120 TONS OF MORTAR",
-      "extra": 2,
-      "ai": "close-up realistic photo of restoration workers injecting lime mortar into the old stone walls of a small historic tower on an islet in the Bosphorus, Istanbul, hard hats, 2022"
+      "extra": 2
      }
     },
     {
