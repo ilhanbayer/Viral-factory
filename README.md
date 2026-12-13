@@ -4,9 +4,9 @@
 
 **533 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** Dizi: Paramızın Sırları → Series: Secrets of the Turkish Lira (EN)
+**Sıradaki konular:** Dizi: Kız Kulesi'nin Sırları → Series: Secrets of Maiden's Tower (EN) → Dizi: Zeugma'nın Sırları → Series: Secrets of Zeugma (EN) → Dizi: Kapalıçarşı'nın Sırları → Series: Secrets of the Grand Bazaar (EN) → Dizi: Paramızın Sırları → Series: Secrets of the Turkish Lira (EN)
 
-Zapier yükleme çağrısı (toplam): 74 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 75 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|
