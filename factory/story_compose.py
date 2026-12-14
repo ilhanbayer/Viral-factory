@@ -587,6 +587,9 @@ PLACE_ANCHORS = [
     (("basilica cistern", "yerebatan"), ("cistern", "yerebatan", "sarnıç", "sarnic", "medusa")),
     (("pamukkale",), ("pamukkale", "hierapolis", "travertin")),
     (("mount ararat", "ağrı dağı", "agri dagi"), ("ararat", "ağrı", "agri", "doğubayazıt", "dogubayazit", "ishak pasha")),
+    (("çatalhöyük", "catalhoyuk", "catal huyuk", "çatal höyük"),
+     ("çatalhöyük", "catalhoyuk", "çatal", "catal", "höyük", "hoyuk", "huyuk", "seated woman", "mother goddess",
+      "ana tanrıça", "anatolian civilizations", "konya")),
     # 14 Ara: 'Hagia Sophia Istanbul exterior' → Sultanahmet (Mavi) Camii fotoğrafı 'AYASOFYA' etiketiyle çıktı
     (("hagia sophia", "ayasofya", "aya sofya"),
      ("hagia sophia", "hagia_sophia", "haghia sophia", "ayasofya", "aya sofya", "aya_sofya", "agia sofia", "ayasofia")),
