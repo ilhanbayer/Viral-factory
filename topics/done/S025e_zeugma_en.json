@@ -465,7 +465,7 @@
      "show": {
       "type": "photo",
       "search": "Zeugma ancient city Euphrates",
-      "label": "ZEUGMA · EUPHRATES",
+      "label": "ZEUGMA",
       "extra": 2
      },
      "sfx": "hit"
@@ -522,7 +522,7 @@
      "say": "As the water rose, archaeologists *raced the clock*.",
      "show": {
       "type": "photo",
-      "search": "Zeugma excavation archaeologists",
+      "search": "Zeugma ancient city excavation site",
       "label": "RESCUE DIG",
       "extra": 2
      }

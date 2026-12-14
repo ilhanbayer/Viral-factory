@@ -145,7 +145,7 @@
     "Grand Bazaar Istanbul",
     "Kapalicarsi Istanbul",
     "Grand Bazaar lamps",
-    "Grand Bazaar Istanbul ceiling"
+    "Kapalicarsi Istanbul gate"
    ],
    "publish": {
     "title": "The World's 565-Year-Old Shopping Mall 🏛️ Part 1 #shorts",
@@ -176,9 +176,10 @@
      "say": "But first: the bazaar was built to pay for *Hagia Sophia*.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia Istanbul exterior",
+      "search": "Hagia Sophia Istanbul",
       "label": "HAGIA SOPHIA",
-      "extra": 2
+      "extra": 2,
+      "commons": "Hagia Sophia Mars 2013.jpg"
      }
     },
     {
@@ -392,9 +393,11 @@
      "say": "Two more fires came in 1943 and *1954*.",
      "show": {
       "type": "photo",
-      "search": "Grand Bazaar Istanbul domes",
+      "search": "Grand Bazaar Istanbul fire 1954",
       "label": "1954",
-      "extra": 2
+      "extra": 2,
+      "ai": "1954 Istanbul, black and white press photograph: firefighters with canvas hoses spraying water into the smoking arched stone entrance of the Ottoman Grand Bazaar, shopkeepers in 1950s suits and flat caps carrying goods out, smoke in the air, realistic documentary photo, faces small, no text",
+      "ai_first": true
      }
     },
     {
@@ -439,7 +442,7 @@
     "Grand Bazaar Istanbul",
     "Grand Bazaar old photograph",
     "Nuruosmaniye Mosque",
-    "Grand Bazaar roof"
+    "Nuruosmaniye gate Grand Bazaar"
    ],
    "publish": {
     "title": "The Grand Bazaar Burned Again and Again 🔥 Part 3 #shorts",
@@ -675,9 +678,10 @@
      "say": "Its roof is covered with hundreds of small *domes*.",
      "show": {
       "type": "photo",
-      "search": "Grand Bazaar roof domes Istanbul",
+      "search": "Grand Bazaar Istanbul roof",
       "label": "THE DOMES",
-      "extra": 2
+      "extra": 2,
+      "ai": "aerial photograph of the Grand Bazaar in Istanbul: a sea of small grey lead-covered domes and vaults over the old market, the Nuruosmaniye Mosque dome and minarets beside it, red tile roofs of the historic peninsula around, daylight, realistic documentary photo, no text"
      }
     },
     {

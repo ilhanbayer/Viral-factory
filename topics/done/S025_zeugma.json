@@ -465,7 +465,7 @@
      "show": {
       "type": "photo",
       "search": "Zeugma ancient city Euphrates",
-      "label": "ZEUGMA · FIRAT KIYISI",
+      "label": "ZEUGMA",
       "extra": 2
      },
      "sfx": "hit"
@@ -522,7 +522,7 @@
      "say": "Sular yükselirken arkeologlar *zamana karşı* yarıştı.",
      "show": {
       "type": "photo",
-      "search": "Zeugma excavation archaeologists",
+      "search": "Zeugma ancient city excavation site",
       "label": "KURTARMA KAZISI",
       "extra": 2
      }

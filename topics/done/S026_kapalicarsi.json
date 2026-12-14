@@ -145,7 +145,7 @@
     "Grand Bazaar Istanbul",
     "Kapalicarsi Istanbul",
     "Grand Bazaar lamps",
-    "Grand Bazaar Istanbul ceiling"
+    "Kapalicarsi Istanbul gate"
    ],
    "publish": {
     "title": "565 Yıllık Alışveriş Merkezi 🏛️ Bölüm 1 #shorts",
@@ -176,9 +176,10 @@
      "say": "Ama önce başa dönelim: çarşı *Ayasofya* için yapıldı.",
      "show": {
       "type": "photo",
-      "search": "Hagia Sophia Istanbul exterior",
+      "search": "Hagia Sophia Istanbul",
       "label": "AYASOFYA",
-      "extra": 2
+      "extra": 2,
+      "commons": "Hagia Sophia Mars 2013.jpg"
      }
     },
     {
@@ -392,9 +393,11 @@
      "say": "1943 ve *1954'te* iki yangın daha.",
      "show": {
       "type": "photo",
-      "search": "Grand Bazaar Istanbul domes",
+      "search": "Grand Bazaar Istanbul fire 1954",
       "label": "1954",
-      "extra": 2
+      "extra": 2,
+      "ai": "1954 Istanbul, black and white press photograph: firefighters with canvas hoses spraying water into the smoking arched stone entrance of the Ottoman Grand Bazaar, shopkeepers in 1950s suits and flat caps carrying goods out, smoke in the air, realistic documentary photo, faces small, no text",
+      "ai_first": true
      }
     },
     {
@@ -439,7 +442,7 @@
     "Grand Bazaar Istanbul",
     "Grand Bazaar old photograph",
     "Nuruosmaniye Mosque",
-    "Grand Bazaar roof"
+    "Nuruosmaniye gate Grand Bazaar"
    ],
    "publish": {
     "title": "Kapalıçarşı Defalarca Yandı 🔥 Bölüm 3 #shorts",
@@ -675,9 +678,10 @@
      "say": "Çarşının çatısında yüzlerce küçük *kubbe* var.",
      "show": {
       "type": "photo",
-      "search": "Grand Bazaar roof domes Istanbul",
+      "search": "Grand Bazaar Istanbul roof",
       "label": "KUBBELER",
-      "extra": 2
+      "extra": 2,
+      "ai": "aerial photograph of the Grand Bazaar in Istanbul: a sea of small grey lead-covered domes and vaults over the old market, the Nuruosmaniye Mosque dome and minarets beside it, red tile roofs of the historic peninsula around, daylight, realistic documentary photo, no text"
      }
     },
     {
