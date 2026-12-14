@@ -396,6 +396,13 @@ def commons_lookup(title=None, query=None, min_w=700):
             titles = _rank_titles(query, titles)[0]
         except Exception:
             pass
+        # 14 Ara: yabancı yer / yer adı kilidi cezası alan dosyalar ANA SAHNE olarak hiç kullanılmaz
+        # (sıralamada geriye itilmeleri yetmiyordu: tüm adaylar cezalıysa yine İran çarşısı/Mavi Cami seçiliyordu).
+        # Hepsi cezalıysa (None) döner → sahne konu havuzundan gerçek fotoğrafla ya da AI yedeğiyle dolar.
+        clean = [t for t in titles if _foreign_penalty(query, t) == 0]
+        if len(clean) < len(titles):
+            print(f"  [alaka] '{query[:50]}': {len(titles) - len(clean)} yabancı/yer dışı aday elendi")
+        titles = clean
     for tt in titles:
         if tt in USED_TITLES and not title:
             continue
@@ -558,7 +565,11 @@ FOREIGN_TRAPS = ("tallinn", "estonia", "neitsitorn", "kiek in de", "baku", "bak�
                  "isfahan", "esfahan", "tehran", "tabriz", "kashan", "shiraz", "iran", "qeysarie", "vakil", "kerman",
                  "yazd", "bukhara", "samarkand", "uzbekistan", "marrakech", "morocco", "khan el-khalili", "cairo",
                  "sarajevo", "bascarsija", "baščaršija", "skopje", "aleppo", "damascus", "jerusalem", "kuwait",
-                 "lennon wall", "cevahir mall", "cevahir avm", "cevahir shopping", "mecidiyek")
+                 "lennon wall", "cevahir mall", "cevahir avm", "cevahir shopping", "mecidiyek",
+                 # 14 Ara: 'Grand Bazaar domes/interior' aramaları yine İran çarşı kubbe/tonozlarını getirdi
+                 "qazvin", "zanjan", "ardabil", "rasht", "qom", "hamadan", "kermanshah", "mashhad", "tajrish",
+                 "ganjali", "bazar-e", "bazaar-e", "timcheh", "timche", "saray-e", "semnan", "urmia", "persian",
+                 "persia", "chador", "muqarnas", "qajar", "safavid")
 
 # 13 Ara: yer adı kilidi — arama bilinen bir yeri adlandırıyorsa (Grand Bazaar, Maiden's Tower, Zeugma…)
 # dosya adında o yerin hiçbir karşılığı geçmeyen sonuçlar geriye itilir ve b-roll havuzuna alınmaz.
@@ -576,6 +587,9 @@ PLACE_ANCHORS = [
     (("basilica cistern", "yerebatan"), ("cistern", "yerebatan", "sarnıç", "sarnic", "medusa")),
     (("pamukkale",), ("pamukkale", "hierapolis", "travertin")),
     (("mount ararat", "ağrı dağı", "agri dagi"), ("ararat", "ağrı", "agri", "doğubayazıt", "dogubayazit", "ishak pasha")),
+    # 14 Ara: 'Hagia Sophia Istanbul exterior' → Sultanahmet (Mavi) Camii fotoğrafı 'AYASOFYA' etiketiyle çıktı
+    (("hagia sophia", "ayasofya", "aya sofya"),
+     ("hagia sophia", "hagia_sophia", "haghia sophia", "ayasofya", "aya sofya", "aya_sofya", "agia sofia", "ayasofia")),
 ]
 
 
@@ -681,7 +695,7 @@ def _relevant_lookup(sh):
     if missing:
         print(f"  [alaka] '{q}': konu kelimesi hiçbir Commons adayında yok → AI temsili")
         return "AI", None
-    for tt in ranked[:8]:
+    for tt in [t for t in ranked if _foreign_penalty(q, t) == 0][:8]:   # 14 Ara: cezalı adaylar elenir
         url, credit = commons_lookup(title=tt)
         if url:
             USED_TITLES.add(tt)
