@@ -650,7 +650,8 @@
       "type": "photo",
       "search": "Sandal Bedesteni Grand Bazaar Istanbul",
       "label": "SANDAL BEDESTENİ",
-      "extra": 2
+      "extra": 2,
+      "commons": "Sandal Bedesten DSCF1148.jpg"
      }
     },
     {
@@ -670,7 +671,8 @@
       "type": "photo",
       "search": "Grand Bazaar fountain Istanbul",
       "label": "ÇEŞME · 1738",
-      "extra": 2
+      "extra": 2,
+      "commons": "Drinking Fountain, Grand Bazaar, Istanbul.jpg"
      },
      "sfx": "riser"
     },
@@ -681,7 +683,8 @@
       "search": "Grand Bazaar Istanbul roof",
       "label": "KUBBELER",
       "extra": 2,
-      "ai": "aerial photograph of the Grand Bazaar in Istanbul: a sea of small grey lead-covered domes and vaults over the old market, the Nuruosmaniye Mosque dome and minarets beside it, red tile roofs of the historic peninsula around, daylight, realistic documentary photo, no text"
+      "ai": "aerial photograph of the Grand Bazaar in Istanbul: a sea of small grey lead-covered domes and vaults over the old market, the Nuruosmaniye Mosque dome and minarets beside it, red tile roofs of the historic peninsula around, daylight, realistic documentary photo, no text",
+      "commons": "Roof of Grand Bazaar in Istanbul 01.JPG"
      }
     },
     {

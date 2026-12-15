@@ -13,8 +13,7 @@
  },
  "broll": [
   "Turkish lira",
-  "Turkish lira banknotes",
-  "Istanbul"
+  "Turkish lira banknotes"
  ],
  "parts": [
   {
@@ -23,9 +22,10 @@
      "say": "Türkiye once had the *least valuable money* on Earth.",
      "show": {
       "type": "photo",
-      "search": "Turkish lira banknotes old million",
+      "search": "Turkish lira banknote million",
       "label": "OLD TURKISH LIRA",
-      "extra": 2
+      "extra": 2,
+      "commons": "1.000.000 Old Turkish Lira, 1995.jpg"
      },
      "sfx": "hit"
     },
@@ -103,18 +103,20 @@
      "say": "A million lira became just *one* new lira.",
      "show": {
       "type": "photo",
-      "search": "New Turkish lira banknotes 2005",
+      "search": "New Turkish Lira",
       "label": "NEW TURKISH LIRA",
-      "extra": 2
+      "extra": 2,
+      "commons": "New Turkish Lira-set.jpg"
      }
     },
     {
      "say": "In *2009*, the word 'new' was dropped too.",
      "show": {
       "type": "photo",
-      "search": "Turkish lira banknotes 2009",
+      "search": "Turkish lira banknotes",
       "label": "TURKISH LIRA · 2009",
-      "extra": 2
+      "extra": 2,
+      "commons": "50 Türk Lirası front.jpg"
      }
     },
     {
@@ -154,10 +156,13 @@
     "photo_search": "Turkish lira banknotes old"
    },
    "broll": [
+    "Turkish lira",
     "Turkish lira banknotes",
     "Turkish lira coins",
-    "Istanbul bazaar money",
-    "Turkish banknote 1990s"
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "The World's Least Valuable Money 💸 Part 1 #shorts",
@@ -178,9 +183,13 @@
      "say": "The Turkish Republic's first money *wasn't printed in Türkiye*.",
      "show": {
       "type": "photo",
-      "search": "Turkey 1 lira 1927 banknote",
-      "label": "1927 · 1 LIRA",
-      "extra": 2
+      "search": "Turkish lira 1927",
+      "label": "1927 · 5 LIRA",
+      "extra": 2,
+      "commons": "5 Turkish Liras (1927).jpg",
+      "must": [
+       "1927"
+      ]
      },
      "sfx": "hit"
     },
@@ -211,9 +220,13 @@
      "say": "The twist: the text was in *Ottoman script*.",
      "show": {
       "type": "photo",
-      "search": "Turkey 1927 banknote Ottoman script",
+      "search": "Turkish lira 1927",
       "label": "OTTOMAN SCRIPT",
-      "extra": 2
+      "extra": 2,
+      "commons": "5 Liras 1927.jpg",
+      "must": [
+       "1927"
+      ]
      }
     },
     {
@@ -250,16 +263,21 @@
       "type": "photo",
       "search": "Ankara Castle",
       "label": "ANKARA CASTLE",
-      "extra": 2
+      "extra": 2,
+      "must": [
+       "castle",
+       "kalesi",
+       "citadel",
+       "hisar"
+      ]
      }
     },
     {
      "say": "The biggest, *1,000 lira*, carried Atatürk's portrait.",
      "show": {
-      "type": "photo",
-      "search": "Turkey 1000 lira 1927 banknote Ataturk",
-      "label": "1,000 LIRA · 1927",
-      "extra": 2
+      "type": "number",
+      "value": "1,000",
+      "label": "LIRA · 1927"
      }
     },
     {
@@ -301,10 +319,13 @@
     "photo_search": "Turkey 1 lira 1927 banknote"
    },
    "broll": [
-    "Turkey banknote 1927",
-    "Ankara Castle",
-    "Grand National Assembly first building Ankara",
-    "Ottoman Turkish script"
+    "Turkish lira",
+    "Turkish lira banknotes",
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "Türkiye's First Money Was Made in England 🏦 Part 2 #shorts",
@@ -325,9 +346,10 @@
      "say": "The *Turkish lira sign* was drawn by one person.",
      "show": {
       "type": "photo",
-      "search": "Turkish lira sign symbol",
-      "label": "THE ₺ SIGN",
-      "extra": 2
+      "search": "Turkish lira coins banknotes",
+      "label": "TURKISH LIRA ₺",
+      "extra": 2,
+      "commons": "100 Turkish lira and 50 kuruş.jpg"
      },
      "sfx": "hit"
     },
@@ -382,18 +404,30 @@
      "say": "Hidden meaning: the L is actually half an *anchor*.",
      "show": {
       "type": "photo",
-      "search": "ship anchor harbour",
+      "search": "ship anchor",
       "label": "ANCHOR",
-      "extra": 2
+      "extra": 2,
+      "commons": "Ancla, Anchor Bay, Malta, Malta, 2021-08-24, DD 12.jpg",
+      "must": [
+       "anchor",
+       "ancla"
+      ]
      }
     },
     {
      "say": "The anchor says the lira is a *safe harbour*.",
      "show": {
       "type": "photo",
-      "search": "Turkish harbour boats",
+      "search": "Bodrum harbour",
       "label": "SAFE HARBOUR",
-      "extra": 2
+      "extra": 2,
+      "must": [
+       "harbour",
+       "harbor",
+       "marina",
+       "liman",
+       "port"
+      ]
      }
     },
     {
@@ -453,10 +487,13 @@
     "photo_search": "Turkish lira sign"
    },
    "broll": [
-    "Turkish lira sign",
-    "Turkish lira coins",
+    "Turkish lira",
     "Turkish lira banknotes",
-    "anchor harbour Turkey"
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "One Designer Beat 8,362 Rivals to Draw ₺ ✏️ Part 3 #shorts",
@@ -479,7 +516,8 @@
       "type": "photo",
       "search": "20000000 Turkish lira banknote",
       "label": "20,000,000 LIRA",
-      "extra": 2
+      "extra": 2,
+      "commons": "E7 20.000.000 ön yüz.jpg"
      },
      "sfx": "hit"
     },
@@ -533,9 +571,16 @@
      "say": "One *gold coin* was worth 154.4 million lira!",
      "show": {
       "type": "photo",
-      "search": "Turkish gold coin Cumhuriyet altini",
+      "search": "Cumhuriyet altını",
       "label": "GOLD COIN",
-      "extra": 2
+      "extra": 2,
+      "must": [
+       "cumhuriyet alt",
+       "ata alt",
+       "republic gold",
+       "çeyrek"
+      ],
+      "ai": "close-up of a few shiny plain gold coins on dark red velvet in a jeweller shop window, warm light, realistic documentary photograph, no people, no readable text, no logos"
      }
     },
     {
@@ -598,10 +643,13 @@
     "photo_search": "20000000 Turkish lira banknote"
    },
    "broll": [
+    "Turkish lira",
     "Turkish lira banknotes",
-    "Turkish gold coin",
-    "Istanbul market",
-    "Turkish lira 1990s"
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "Türkiye Had a 20 Million Lira Banknote 😮 Part 4 #shorts",
@@ -622,9 +670,10 @@
      "say": "Ever looked at the *back* of a Turkish banknote?",
      "show": {
       "type": "photo",
-      "search": "Turkish lira banknotes 2009 reverse",
+      "search": "Turkish lira banknotes",
       "label": "E9 BANKNOTES",
-      "extra": 2
+      "extra": 2,
+      "commons": "200 Türk Lirası reverse.jpg"
      },
      "sfx": "hit"
     },
@@ -643,9 +692,13 @@
      "say": "On the 5 lira: science historian *Aydın Sayılı*.",
      "show": {
       "type": "photo",
-      "search": "Aydin Sayili",
+      "search": "Aydın Sayılı",
       "label": "5 TL · AYDIN SAYILI",
-      "extra": 2
+      "extra": 2,
+      "commons": "5-II Türk Lirası reverse.jpg",
+      "must": [
+       "sayılı"
+      ]
      }
     },
     {
@@ -663,7 +716,11 @@
       "type": "photo",
       "search": "Cahit Arf",
       "label": "10 TL · CAHIT ARF",
-      "extra": 2
+      "extra": 2,
+      "commons": "10 Türk Lirası reverse.jpg",
+      "must": [
+       "arf"
+      ]
      }
     },
     {
@@ -672,7 +729,11 @@
       "type": "photo",
       "search": "Mimar Kemaleddin",
       "label": "20 TL · MIMAR KEMALEDDIN",
-      "extra": 2
+      "extra": 2,
+      "commons": "20 Türk Lirası reverse.jpg",
+      "must": [
+       "kemaled"
+      ]
      }
     },
     {
@@ -681,25 +742,34 @@
       "type": "photo",
       "search": "Fatma Aliye",
       "label": "50 TL · FATMA ALIYE",
-      "extra": 2
+      "extra": 2,
+      "commons": "50 Türk Lirası reverse.jpg",
+      "must": [
+       "aliye"
+      ]
      }
     },
     {
      "say": "On the 100: *Itri*, founder of Turkish classical music.",
      "show": {
       "type": "photo",
-      "search": "Turkish lira 100 banknote Itri",
+      "search": "100 Türk Lirası",
       "label": "100 TL · ITRI",
-      "extra": 2
+      "extra": 2,
+      "commons": "100 Türk Lirası reverse.jpg",
+      "must": [
+       "100 türk"
+      ]
      }
     },
     {
      "say": "And on the 200: the poet *Yunus Emre*.",
      "show": {
       "type": "photo",
-      "search": "Yunus Emre tomb",
+      "search": "Yunus Emre monument",
       "label": "200 TL · YUNUS EMRE",
-      "extra": 2
+      "extra": 2,
+      "commons": "Karaman Yunus Emre monument 4725.jpg"
      }
     },
     {
@@ -729,10 +799,13 @@
     "photo_search": "Turkish lira banknotes 2009"
    },
    "broll": [
+    "Turkish lira",
     "Turkish lira banknotes",
-    "Turkish lira 200 banknote",
-    "Turkish lira 10 banknote",
-    "Yunus Emre"
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "The 6 Heroes on Türkiye's Money 🇹🇷 Part 5 #shorts",

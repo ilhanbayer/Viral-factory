@@ -45,8 +45,8 @@
       "pins": [
        {
         "at": [
-         37.67,
-         32.83
+         32.83,
+         37.67
         ],
         "label": "Çatalhöyük · Konya"
        }
@@ -98,7 +98,8 @@
       "type": "photo",
       "search": "Catalhoyuk excavation layers",
       "label": "LAYER ON LAYER",
-      "extra": 2
+      "extra": 2,
+      "commons": "Çatalhöyük excavations ..jpg"
      }
     },
     {
@@ -107,7 +108,8 @@
       "type": "photo",
       "search": "Çatalhöyük mound aerial",
       "label": "37 HECTARES",
-      "extra": 2
+      "extra": 2,
+      "commons": "Çatalhöyük with surroundings..jpg"
      }
     },
     {
@@ -157,8 +159,7 @@
    "broll": [
     "Çatalhöyük",
     "Catalhoyuk excavation",
-    "Catalhoyuk houses",
-    "Konya plain"
+    "Catalhoyuk houses"
    ],
    "publish": {
     "title": "A 9,400-Year-Old Town in Türkiye 🏘️ Part 1 #shorts",
@@ -181,7 +182,8 @@
       "type": "photo",
       "search": "Catalhoyuk reconstructed houses",
       "label": "ÇATALHÖYÜK HOMES",
-      "extra": 2
+      "extra": 2,
+      "commons": "Museum of Anatolian Civilizations Çatalhöyük reconstructed room in 2018 10.jpg"
      },
      "sfx": "hit"
     },
@@ -191,7 +193,8 @@
       "type": "photo",
       "search": "Catalhoyuk replica house",
       "label": "WALL TO WALL",
-      "extra": 2
+      "extra": 2,
+      "commons": "Çatalhöyük view 7.jpg"
      }
     },
     {
@@ -209,7 +212,7 @@
       "search": "Catalhoyuk house interior ladder",
       "label": "THE LADDER",
       "extra": 2,
-      "ai": "interior of a Neolithic mud-brick house at Catalhoyuk: a wooden ladder descending from a square hole in the roof, light beam falling on a white plastered floor, a clay oven beside the ladder, red painted wall panel, raised platforms, realistic documentary reenactment photograph, no faces",
+      "ai": "bright sunlit interior of a Neolithic mud-brick house with white plastered walls, a simple wooden pole ladder rising to a square opening in the roof with strong daylight pouring through, clay hearth below the opening, clearly lit, high key realistic documentary photograph, no people, no furniture, no chairs",
       "ai_first": true
      }
     },
@@ -372,7 +375,7 @@
       "search": "lime plaster Neolithic wall",
       "label": "PLASTER LAYERS",
       "extra": 2,
-      "ai": "close up of hands smoothing a fresh layer of white lime-clay plaster on a mud-brick wall inside a Neolithic house, older layers visible at a broken edge, warm light, realistic documentary photograph",
+      "ai": "close-up of weathered hands smoothing wet white lime plaster onto a rough mud-brick wall, bright daylight, realistic documentary photograph, only hands and forearms visible, no face",
       "ai_first": true
      }
     },
@@ -392,7 +395,7 @@
       "search": "Catalhoyuk bull horns bucrania",
       "label": "BULL HORNS",
       "extra": 2,
-      "ai": "interior wall of a Neolithic shrine-like room at Catalhoyuk with several real wild bull horns (bucrania) set into white plastered clay pillars and benches, red ochre paintings, dim oil-lamp light, realistic museum reconstruction photograph, no people"
+      "commons": "Museum of Anatolian Civilizations Çatalhöyük reconstructed room in 2019 12.jpg"
      }
     },
     {
@@ -480,7 +483,8 @@
       "type": "photo",
       "search": "Catalhoyuk map mural volcano",
       "label": "ÇATALHÖYÜK MURAL",
-      "extra": 2
+      "extra": 2,
+      "commons": "Konya Archaeological Museum Catalhöyük wall painting 4612.jpg"
      },
      "sfx": "hit"
     },
@@ -499,9 +503,13 @@
      "say": "Below: rows of *houses*. Above: a twin-peaked *mountain*.",
      "show": {
       "type": "photo",
-      "search": "Neolithic mural painting volcano houses",
+      "search": "Catalhoyuk wall painting",
       "label": "THE MURAL",
       "extra": 2,
+      "must": [
+       "wall painting",
+       "mural"
+      ],
       "ai": "Neolithic artist painting a wall mural with red ochre inside a mud-brick house at Catalhoyuk, the mural shows rows of houses and a twin-peaked erupting volcano above them, oil lamp light, realistic documentary reenactment, face not visible",
       "ai_first": true
      }
@@ -512,7 +520,8 @@
       "type": "photo",
       "search": "Hasan Dağı Aksaray",
       "label": "HASAN DAĞI",
-      "extra": 2
+      "extra": 2,
+      "commons": "Hasan Dağı volcano.jpg"
      }
     },
     {
@@ -521,7 +530,8 @@
       "type": "photo",
       "search": "Mount Hasan twin peaks",
       "label": "TWO PEAKS",
-      "extra": 2
+      "extra": 2,
+      "commons": "Hasan Dagi volcano near Aksaray in Turkey 20140220.jpg"
      }
     },
     {
@@ -567,9 +577,12 @@
      "say": "And polished it into some of the oldest *mirrors* on Earth.",
      "show": {
       "type": "photo",
-      "search": "obsidian mirror Catalhoyuk",
+      "search": "obsidian polished",
       "label": "OBSIDIAN MIRROR",
       "extra": 2,
+      "must": [
+       "obsidian"
+      ],
       "ai": "Neolithic craftsman's hands polishing a round black obsidian mirror on a stone, shiny volcanic glass reflecting light, obsidian blades nearby, realistic documentary close-up photograph"
      }
     },
@@ -629,7 +642,8 @@
       "type": "photo",
       "search": "Seated Woman of Çatalhöyük",
       "label": "THE SEATED WOMAN",
-      "extra": 2
+      "extra": 2,
+      "commons": "Ankara Seated Woman of Çatalhöyük Front side in 2012 06.jpg"
      },
      "sfx": "hit"
     },
@@ -658,7 +672,8 @@
       "type": "photo",
       "search": "Seated Woman Catalhoyuk felines",
       "label": "BIG-CAT ARMRESTS",
-      "extra": 2
+      "extra": 2,
+      "commons": "Ankara Seated Woman of Çatalhöyük Front side in 2011 01.jpg"
      }
     },
     {
@@ -675,7 +690,8 @@
       "type": "photo",
       "search": "Seated Woman of Çatalhöyük museum",
       "label": "A NEW HEAD",
-      "extra": 2
+      "extra": 2,
+      "commons": "Seated Goddess figurine, Çatalhöyük.jpg"
      }
     },
     {
@@ -710,8 +726,9 @@
      "show": {
       "type": "photo",
       "search": "Catalhoyuk figurine 2016",
-      "label": "2016 FIND",
-      "extra": 2
+      "label": "FEMALE FIGURINE",
+      "extra": 2,
+      "commons": "Mother goddess from Çatalhöyük.jpg"
      }
     },
     {
@@ -741,7 +758,7 @@
     "photo_search": "Seated Woman of Çatalhöyük"
    },
    "broll": [
-    "Seated Woman of Çatalhöyük",
+    "Çatalhöyük Seated Woman Ankara",
     "Museum of Anatolian Civilizations",
     "Catalhoyuk figurine",
     "Ankara museum"

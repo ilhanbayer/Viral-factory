@@ -13,8 +13,7 @@
  },
  "broll": [
   "Turkish lira",
-  "Turkish lira banknotes",
-  "Istanbul"
+  "Turkish lira banknotes"
  ],
  "parts": [
   {
@@ -23,9 +22,10 @@
      "say": "Bir zamanlar *dünyanın en değersiz parası* bizimdi.",
      "show": {
       "type": "photo",
-      "search": "Turkish lira banknotes old million",
+      "search": "Turkish lira banknote million",
       "label": "ESKİ TÜRK LİRASI",
-      "extra": 2
+      "extra": 2,
+      "commons": "1.000.000 Old Turkish Lira, 1995.jpg"
      },
      "sfx": "hit"
     },
@@ -103,18 +103,20 @@
      "say": "Bir milyon lira, bir anda *1 Yeni Türk Lirası* oldu.",
      "show": {
       "type": "photo",
-      "search": "New Turkish lira banknotes 2005",
+      "search": "New Turkish Lira",
       "label": "YENİ TÜRK LİRASI",
-      "extra": 2
+      "extra": 2,
+      "commons": "New Turkish Lira-set.jpg"
      }
     },
     {
      "say": "*2009'da* 'Yeni' kelimesi de kalktı, adı yine *Türk lirası* oldu.",
      "show": {
       "type": "photo",
-      "search": "Turkish lira banknotes 2009",
+      "search": "Turkish lira banknotes",
       "label": "TÜRK LİRASI · 2009",
-      "extra": 2
+      "extra": 2,
+      "commons": "50 Türk Lirası front.jpg"
      }
     },
     {
@@ -154,10 +156,13 @@
     "photo_search": "Turkish lira banknotes old"
    },
    "broll": [
+    "Turkish lira",
     "Turkish lira banknotes",
     "Turkish lira coins",
-    "Istanbul bazaar money",
-    "Turkish banknote 1990s"
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "Dünyanın En Değersiz Parası Bizimdi 💸 Bölüm 1 #shorts",
@@ -178,9 +183,13 @@
      "say": "Cumhuriyet'in ilk parası *Türkiye'de basılmadı*.",
      "show": {
       "type": "photo",
-      "search": "Turkey 1 lira 1927 banknote",
-      "label": "1927 · 1 LİRA",
-      "extra": 2
+      "search": "Turkish lira 1927",
+      "label": "1927 · 5 LİRA",
+      "extra": 2,
+      "commons": "5 Turkish Liras (1927).jpg",
+      "must": [
+       "1927"
+      ]
      },
      "sfx": "hit"
     },
@@ -211,9 +220,13 @@
      "say": "İşin ilginci: üzerindeki yazılar *Osmanlıca*.",
      "show": {
       "type": "photo",
-      "search": "Turkey 1927 banknote Ottoman script",
+      "search": "Turkish lira 1927",
       "label": "OSMANLICA YAZI",
-      "extra": 2
+      "extra": 2,
+      "commons": "5 Liras 1927.jpg",
+      "must": [
+       "1927"
+      ]
      }
     },
     {
@@ -250,16 +263,21 @@
       "type": "photo",
       "search": "Ankara Castle",
       "label": "ANKARA KALESİ",
-      "extra": 2
+      "extra": 2,
+      "must": [
+       "castle",
+       "kalesi",
+       "citadel",
+       "hisar"
+      ]
      }
     },
     {
      "say": "En büyüğü *1.000 lira*: ön yüzünde Atatürk portresi.",
      "show": {
-      "type": "photo",
-      "search": "Turkey 1000 lira 1927 banknote Ataturk",
-      "label": "1.000 LİRA · 1927",
-      "extra": 2
+      "type": "number",
+      "value": "1.000",
+      "label": "LİRA · 1927"
      }
     },
     {
@@ -301,10 +319,13 @@
     "photo_search": "Turkey 1 lira 1927 banknote"
    },
    "broll": [
-    "Turkey banknote 1927",
-    "Ankara Castle",
-    "Grand National Assembly first building Ankara",
-    "Ottoman Turkish script"
+    "Turkish lira",
+    "Turkish lira banknotes",
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "İlk Paramız İngiltere'de Basıldı 🏦 Bölüm 2 #shorts",
@@ -325,9 +346,10 @@
      "say": "Her gün gördüğün *TL işaretini* aslında bir kişi çizdi.",
      "show": {
       "type": "photo",
-      "search": "Turkish lira sign symbol",
-      "label": "₺ SİMGESİ",
-      "extra": 2
+      "search": "Turkish lira coins banknotes",
+      "label": "TÜRK LİRASI ₺",
+      "extra": 2,
+      "commons": "100 Turkish lira and 50 kuruş.jpg"
      },
      "sfx": "hit"
     },
@@ -382,18 +404,30 @@
      "say": "Gizli anlamı: L harfi aslında yarım bir *çapa*.",
      "show": {
       "type": "photo",
-      "search": "ship anchor harbour",
+      "search": "ship anchor",
       "label": "ÇAPA",
-      "extra": 2
+      "extra": 2,
+      "commons": "Ancla, Anchor Bay, Malta, Malta, 2021-08-24, DD 12.jpg",
+      "must": [
+       "anchor",
+       "ancla"
+      ]
      }
     },
     {
      "say": "Çapa, paranın *güvenli liman* olduğunu anlatıyor.",
      "show": {
       "type": "photo",
-      "search": "Turkish harbour boats",
+      "search": "Bodrum harbour",
       "label": "GÜVENLİ LİMAN",
-      "extra": 2
+      "extra": 2,
+      "must": [
+       "harbour",
+       "harbor",
+       "marina",
+       "liman",
+       "port"
+      ]
      }
     },
     {
@@ -453,10 +487,13 @@
     "photo_search": "Turkish lira sign"
    },
    "broll": [
-    "Turkish lira sign",
-    "Turkish lira coins",
+    "Turkish lira",
     "Turkish lira banknotes",
-    "anchor harbour Turkey"
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "₺ İşaretini 8.362 Kişi Arasından O Çizdi ✏️ Bölüm 3 #shorts",
@@ -479,7 +516,8 @@
       "type": "photo",
       "search": "20000000 Turkish lira banknote",
       "label": "20.000.000 LİRA",
-      "extra": 2
+      "extra": 2,
+      "commons": "E7 20.000.000 ön yüz.jpg"
      },
      "sfx": "hit"
     },
@@ -533,9 +571,16 @@
      "say": "Bir *Cumhuriyet altını*, 154 milyon 400 bin lira ediyordu!",
      "show": {
       "type": "photo",
-      "search": "Turkish gold coin Cumhuriyet altini",
+      "search": "Cumhuriyet altını",
       "label": "CUMHURİYET ALTINI",
-      "extra": 2
+      "extra": 2,
+      "must": [
+       "cumhuriyet alt",
+       "ata alt",
+       "republic gold",
+       "çeyrek"
+      ],
+      "ai": "close-up of a few shiny plain gold coins on dark red velvet in a jeweller shop window, warm light, realistic documentary photograph, no people, no readable text, no logos"
      }
     },
     {
@@ -598,10 +643,13 @@
     "photo_search": "20000000 Turkish lira banknote"
    },
    "broll": [
+    "Turkish lira",
     "Turkish lira banknotes",
-    "Turkish gold coin",
-    "Istanbul market",
-    "Turkish lira 1990s"
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "20 Milyon Liralık Banknot Vardı 😮 Bölüm 4 #shorts",
@@ -622,9 +670,10 @@
      "say": "Cebindeki paranın *arka yüzüne* hiç baktın mı?",
      "show": {
       "type": "photo",
-      "search": "Turkish lira banknotes 2009 reverse",
+      "search": "Turkish lira banknotes",
       "label": "E9 BANKNOTLAR",
-      "extra": 2
+      "extra": 2,
+      "commons": "200 Türk Lirası reverse.jpg"
      },
      "sfx": "hit"
     },
@@ -643,9 +692,13 @@
      "say": "5 lirada bilim tarihçisi *Aydın Sayılı*.",
      "show": {
       "type": "photo",
-      "search": "Aydin Sayili",
+      "search": "Aydın Sayılı",
       "label": "5 TL · AYDIN SAYILI",
-      "extra": 2
+      "extra": 2,
+      "commons": "5-II Türk Lirası reverse.jpg",
+      "must": [
+       "sayılı"
+      ]
      }
     },
     {
@@ -663,7 +716,11 @@
       "type": "photo",
       "search": "Cahit Arf",
       "label": "10 TL · CAHİT ARF",
-      "extra": 2
+      "extra": 2,
+      "commons": "10 Türk Lirası reverse.jpg",
+      "must": [
+       "arf"
+      ]
      }
     },
     {
@@ -672,7 +729,11 @@
       "type": "photo",
       "search": "Mimar Kemaleddin",
       "label": "20 TL · MİMAR KEMALEDDİN",
-      "extra": 2
+      "extra": 2,
+      "commons": "20 Türk Lirası reverse.jpg",
+      "must": [
+       "kemaled"
+      ]
      }
     },
     {
@@ -681,25 +742,34 @@
       "type": "photo",
       "search": "Fatma Aliye",
       "label": "50 TL · FATMA ALİYE",
-      "extra": 2
+      "extra": 2,
+      "commons": "50 Türk Lirası reverse.jpg",
+      "must": [
+       "aliye"
+      ]
      }
     },
     {
      "say": "100 lirada Türk klasik müziğinin kurucusu *Itri*.",
      "show": {
       "type": "photo",
-      "search": "Turkish lira 100 banknote Itri",
+      "search": "100 Türk Lirası",
       "label": "100 TL · ITRİ",
-      "extra": 2
+      "extra": 2,
+      "commons": "100 Türk Lirası reverse.jpg",
+      "must": [
+       "100 türk"
+      ]
      }
     },
     {
      "say": "200 lirada ise ozan *Yunus Emre*.",
      "show": {
       "type": "photo",
-      "search": "Yunus Emre tomb",
+      "search": "Yunus Emre monument",
       "label": "200 TL · YUNUS EMRE",
-      "extra": 2
+      "extra": 2,
+      "commons": "Karaman Yunus Emre monument 4725.jpg"
      }
     },
     {
@@ -729,10 +799,13 @@
     "photo_search": "Turkish lira banknotes 2009"
    },
    "broll": [
+    "Turkish lira",
     "Turkish lira banknotes",
-    "Turkish lira 200 banknote",
-    "Turkish lira 10 banknote",
-    "Yunus Emre"
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
    ],
    "publish": {
     "title": "Paramızın Arkasındaki 6 Kahraman 🇹🇷 Bölüm 5 #shorts",
