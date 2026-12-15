@@ -11,10 +11,12 @@ AI görseli (P(..., ai="...", ai_first=True)) yalnızca gerçekten gerekli 1-2 s
 Örnek: s_yerebatan.py, s_pamukkale.py (TR) ve *_en.py (EN).
 """
 import json
-def P(search, label, fb=None, extra=2, ai=None, ai_first=False):
+def P(search, label, fb=None, extra=2, ai=None, ai_first=False, commons=None, must=None):
     """Commons fotoğrafı; ai=İngilizce sahne tarifi verilirse fotoğraf bulunamazsa (ai_first=True ise doğrudan)
     yapay zekâ ile belgesel tarzı temsili canlandırma üretilir (etikete 'AI · TEMSİLİ' eklenir)."""
     d={"type":"photo","search":search,"label":label,"extra":extra,**({"fallback_show":fb} if fb else {})}
+    if commons: d["commons"]=commons   # bilinen Commons dosya adı (yoksa aramaya düşer)
+    if must: d["must"]=[must] if isinstance(must,str) else list(must)   # dosya adında en az biri geçmeli
     if ai:
         d["ai"]=ai
         if ai_first: d["ai_first"]=True

@@ -3,7 +3,7 @@ from series import *
 from s_catalhoyuk_ai import *
 TAGS=["#çatalhöyük","#konya","#arkeoloji","#tarih","#ilginçbilgiler","#shorts"]
 KAY="\n\nKaynak: UNESCO Dünya Mirası Merkezi, T.C. Kültür ve Turizm Bakanlığı, Britannica."
-PIN=[{"at":[37.67,32.83],"label":"Çatalhöyük · Konya"}]
+PIN=[{"at":[32.83,37.67],"label":"Çatalhöyük · Konya"}]
 parts=[
 dict(title="9.400 Yıllık Şehir Konya'da Çıktı 🏘️ Bölüm 1 #shorts",desc="Çatalhöyük, Konya Ovası'nda MÖ 7400-6200 arasında yaşanmış bir Neolitik yerleşim. Doğu höyükte 18 yerleşim katı var; alan yaklaşık 37 hektar. 1958'de keşfedildi, 2012'de UNESCO Dünya Mirası Listesi'ne girdi."+KAY,tags=TAGS,
  thumb={"lines":["9.400","YILLIK ŞEHİR"],"red":1,"photo_search":"Çatalhöyük excavation"},

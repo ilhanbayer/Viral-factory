@@ -1,0 +1,824 @@
+{
+ "id": "S027_para",
+ "format": "story",
+ "title": "Dizi: Paramızın Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Turkish lira",
+  "Turkish lira banknotes"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Bir zamanlar *dünyanın en değersiz parası* bizimdi.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira banknote million",
+      "label": "ESKİ TÜRK LİRASI",
+      "extra": 2,
+      "commons": "1.000.000 Old Turkish Lira, 1995.jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Bunu *Guinness Rekorlar Kitabı* yazdı.",
+     "show": {
+      "type": "sign",
+      "text": "GUINNESS",
+      "style": "blue",
+      "tag": "REKORLAR KİTABI"
+     }
+    },
+    {
+     "say": "Hem de *1995, 1996* ve 1999'dan *2004'e* kadar.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "EN DEĞERSİZ PARA",
+      "value": "8",
+      "unit": "YIL",
+      "sub": "1995-2004"
+     }
+    },
+    {
+     "say": "Cebimizde *milyonlar* taşıyorduk.",
+     "show": {
+      "type": "photo",
+      "search": "money stack market 1990s",
+      "label": "MİLYONLAR",
+      "extra": 2,
+      "ai": "1990s Turkey street market, a man's hands paying a vendor with a thick stack of old paper banknotes held by a rubber band, fruit stall, warm film photograph look, realistic documentary photo, faces not visible, no logos",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "*2001'de* ortalama 1 dolar tam *1 milyon 250 bin* liraydı.",
+     "show": {
+      "type": "number",
+      "value": "1.250.000",
+      "label": "LİRA = 1 DOLAR"
+     }
+    },
+    {
+     "say": "Hesap makineleri *sıfırlara* yetişemiyordu.",
+     "show": {
+      "type": "photo",
+      "search": "calculator many zeros money",
+      "label": "SIFIRLAR",
+      "extra": 2,
+      "ai": "close-up of an old 1990s electronic calculator display showing a long number with many zeros, next to a pile of old paper money on a wooden table, realistic photo, shallow depth of field",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Sonra *1 Ocak 2005* geldi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "YENİ TÜRK LİRASI",
+      "value": "2005",
+      "unit": "1 OCAK",
+      "sub": "TCMB"
+     }
+    },
+    {
+     "say": "Paradan tam *altı sıfır* atıldı.",
+     "show": {
+      "type": "split",
+      "top": "1.000.000 TL",
+      "bottom": "1 YTL",
+      "badge": "= "
+     }
+    },
+    {
+     "say": "Bir milyon lira, bir anda *1 Yeni Türk Lirası* oldu.",
+     "show": {
+      "type": "photo",
+      "search": "New Turkish Lira",
+      "label": "YENİ TÜRK LİRASI",
+      "extra": 2,
+      "commons": "New Turkish Lira-set.jpg"
+     }
+    },
+    {
+     "say": "*2009'da* 'Yeni' kelimesi de kalktı, adı yine *Türk lirası* oldu.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira banknotes",
+      "label": "TÜRK LİRASI · 2009",
+      "extra": 2,
+      "commons": "50 Türk Lirası front.jpg"
+     }
+    },
+    {
+     "say": "Peki Cumhuriyet'in *ilk parası* nasıldı?",
+     "show": {
+      "type": "qmark",
+      "word": "İLK PARA?"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: *İngiltere'de* basılan ilk banknotlar.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "İLK",
+       "BANKNOTLAR"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "6 SIFIR",
+     "ATILDI"
+    ],
+    "red": 1,
+    "photo_search": "Turkish lira banknotes old"
+   },
+   "broll": [
+    "Turkish lira",
+    "Turkish lira banknotes",
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
+   ],
+   "publish": {
+    "title": "Dünyanın En Değersiz Parası Bizimdi 💸 Bölüm 1 #shorts",
+    "description": "Guinness Rekorlar Kitabı, Türk lirasını 1995, 1996 ve 1999-2004 yıllarında dünyanın en değersiz parası olarak listeledi. 2001'de ortalama 1 dolar 1.250.000 liraydı. 1 Ocak 2005'te altı sıfır atıldı: 1.000.000 TL = 1 YTL.\n\nKaynak: TCMB (Banknot Müzesi, TL Simgesi, E9 Banknot Şahsiyetleri), Wikipedia (Türk lirası).\n\nDizi: Paramızın Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türklirası",
+     "#para",
+     "#ekonomi",
+     "#nostalji",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Cumhuriyet'in ilk parası *Türkiye'de basılmadı*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira 1927",
+      "label": "1927 · 5 LİRA",
+      "extra": 2,
+      "commons": "5 Turkish Liras (1927).jpg",
+      "must": [
+       "1927"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Tarih *5 Aralık 1927*: yeni banknotlar tedavüle girdi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "1. EMİSYON",
+      "value": "1927",
+      "unit": "5 ARALIK",
+      "sub": "TCMB"
+     }
+    },
+    {
+     "say": "Onları İngiliz *De La Rue* şirketi bastı.",
+     "show": {
+      "type": "photo",
+      "search": "banknote printing press 1920s England",
+      "label": "DE LA RUE",
+      "extra": 2,
+      "ai": "1920s England, a large banknote printing press in a factory hall, workers in aprons checking freshly printed sheets of ornate banknotes with Arabic-script text, sepia documentary photograph, realistic, faces not in close-up",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "İşin ilginci: üzerindeki yazılar *Osmanlıca*.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira 1927",
+      "label": "OSMANLICA YAZI",
+      "extra": 2,
+      "commons": "5 Liras 1927.jpg",
+      "must": [
+       "1927"
+      ]
+     }
+    },
+    {
+     "say": "Değerleri ise *Fransızca* yazılıydı.",
+     "show": {
+      "type": "split",
+      "top": "OSMANLICA",
+      "bottom": "FRANSIZCA",
+      "badge": "YAZI"
+     }
+    },
+    {
+     "say": "Çünkü *Harf Devrimi* bir yıl sonra, 1928'de geldi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "HARF DEVRİMİ",
+      "value": "1928",
+      "unit": "1 KASIM"
+     }
+    },
+    {
+     "say": "1 liranın ön yüzünde *Meclis binası*...",
+     "show": {
+      "type": "photo",
+      "search": "first Grand National Assembly building Ankara",
+      "label": "İLK MECLİS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "...*Ankara Kalesi* ve tarlasını süren bir çiftçi vardı.",
+     "show": {
+      "type": "photo",
+      "search": "Ankara Castle",
+      "label": "ANKARA KALESİ",
+      "extra": 2,
+      "must": [
+       "castle",
+       "kalesi",
+       "citadel",
+       "hisar"
+      ]
+     }
+    },
+    {
+     "say": "En büyüğü *1.000 lira*: ön yüzünde Atatürk portresi.",
+     "show": {
+      "type": "number",
+      "value": "1.000",
+      "label": "LİRA · 1927"
+     }
+    },
+    {
+     "say": "Bugün koleksiyoncular bu banknot için *servet* ödüyor.",
+     "show": {
+      "type": "sign",
+      "text": "KOLEKSİYON",
+      "style": "brown",
+      "tag": "NADİR BANKNOT"
+     }
+    },
+    {
+     "say": "Bölüm 3'te: *TL simgesini* kim çizdi?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "₺",
+       "SİMGESİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "1927",
+     "İLK PARA"
+    ],
+    "red": 1,
+    "photo_search": "Turkey 1 lira 1927 banknote"
+   },
+   "broll": [
+    "Turkish lira",
+    "Turkish lira banknotes",
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
+   ],
+   "publish": {
+    "title": "İlk Paramız İngiltere'de Basıldı 🏦 Bölüm 2 #shorts",
+    "description": "Cumhuriyet'in ilk banknotları (1. emisyon) 5 Aralık 1927'de tedavüle girdi ve İngiliz De La Rue şirketine bastırıldı. Harf Devrimi'nden (1 Kasım 1928) önce basıldıkları için yazılar Osmanlıca, değerler Fransızcaydı. 1 liranın ön yüzünde Meclis binası, Ankara Kalesi ve çift süren bir çiftçi; 1.000 liranın ön yüzünde Atatürk portresi vardı.\n\nKaynak: TCMB (Banknot Müzesi, TL Simgesi, E9 Banknot Şahsiyetleri), Wikipedia (Türk lirası).\n\nDizi: Paramızın Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türklirası",
+     "#para",
+     "#ekonomi",
+     "#nostalji",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Her gün gördüğün *TL işaretini* aslında bir kişi çizdi.",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira coins banknotes",
+      "label": "TÜRK LİRASI ₺",
+      "extra": 2,
+      "commons": "100 Turkish lira and 50 kuruş.jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Merkez Bankası bir *yarışma* açtı.",
+     "show": {
+      "type": "sign",
+      "text": "YARIŞMA",
+      "style": "blue",
+      "tag": "MERKEZ BANKASI"
+     }
+    },
+    {
+     "say": "Tam *8.362* başvuru geldi.",
+     "show": {
+      "type": "number",
+      "value": "8.362",
+      "label": "BAŞVURU"
+     }
+    },
+    {
+     "say": "Bunlardan sadece *7 tanesi* finale kaldı.",
+     "show": {
+      "type": "photo",
+      "search": "designer sketches currency symbol",
+      "label": "FİNALİSTLER",
+      "extra": 2,
+      "ai": "a graphic designer's desk with many hand-drawn sketches of a new currency symbol on paper, pencils, a ruler and a computer screen, warm light, realistic documentary photograph, no people, no logos",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Kazanan: tasarımcı *Tülay Lale*.",
+     "show": {
+      "type": "sign",
+      "text": "TÜLAY LALE",
+      "style": "brown",
+      "tag": "TASARIMCI"
+     }
+    },
+    {
+     "say": "*1 Mart 2012'de* tanıtıldı.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "TL SİMGESİ",
+      "value": "2012",
+      "unit": "1 MART"
+     }
+    },
+    {
+     "say": "Gizli anlamı: L harfi aslında yarım bir *çapa*.",
+     "show": {
+      "type": "photo",
+      "search": "ship anchor",
+      "label": "ÇAPA",
+      "extra": 2,
+      "commons": "Ancla, Anchor Bay, Malta, Malta, 2021-08-24, DD 12.jpg",
+      "must": [
+       "anchor",
+       "ancla"
+      ]
+     }
+    },
+    {
+     "say": "Çapa, paranın *güvenli liman* olduğunu anlatıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Bodrum harbour",
+      "label": "GÜVENLİ LİMAN",
+      "extra": 2,
+      "must": [
+       "harbour",
+       "harbor",
+       "marina",
+       "liman",
+       "port"
+      ]
+     }
+    },
+    {
+     "say": "İki çizgi ise *20 derece* yukarı eğik: yükselen değer.",
+     "show": {
+      "type": "tape",
+      "text": "20 DERECE · 20 DERECE"
+     }
+    },
+    {
+     "say": "Aynı yıl dünya standardı *Unicode'a* girdi: U+20BA.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "UNICODE",
+      "value": "U+20BA",
+      "unit": "KOD",
+      "sub": "2012"
+     }
+    },
+    {
+     "say": "Klavyende *AltGr + T* ile hemen yazabilirsin.",
+     "show": {
+      "type": "photo",
+      "search": "computer keyboard keys closeup",
+      "label": "ALTGR + T",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 4'te: *milyonlarla* yaşadığımız yıllar.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "MİLYONLAR",
+       "DEVRİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "₺",
+     "8.362 ADAY"
+    ],
+    "red": 1,
+    "photo_search": "Turkish lira sign"
+   },
+   "broll": [
+    "Turkish lira",
+    "Turkish lira banknotes",
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
+   ],
+   "publish": {
+    "title": "₺ İşaretini 8.362 Kişi Arasından O Çizdi ✏️ Bölüm 3 #shorts",
+    "description": "TL simgesi ₺, TCMB'nin açtığı yarışmada 8.362 başvuru ve 7 finalist arasından seçildi; tasarımcısı Tülay Lale. 1 Mart 2012'de tanıtıldı. Yarım çapa biçimli bir L ile 20 derece eğik, çift çizgili bir T'den oluşur. Unicode'da U+20BA olarak 2012'de yer aldı.\n\nKaynak: TCMB (Banknot Müzesi, TL Simgesi, E9 Banknot Şahsiyetleri), Wikipedia (Türk lirası).\n\nDizi: Paramızın Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türklirası",
+     "#para",
+     "#ekonomi",
+     "#nostalji",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Türkiye'de bir zamanlar *20 milyon liralık* banknot vardı.",
+     "show": {
+      "type": "photo",
+      "search": "20000000 Turkish lira banknote",
+      "label": "20.000.000 LİRA",
+      "extra": 2,
+      "commons": "E7 20.000.000 ön yüz.jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*2001'de* basıldı; eski paranın en büyüğüydü.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "EN BÜYÜK BANKNOT",
+      "value": "2001",
+      "unit": "YILI",
+      "sub": "7. EMİSYON"
+     }
+    },
+    {
+     "say": "Sadece birkaç yıl önce, *1995'te*, 1 dolar 43 bin liraydı.",
+     "show": {
+      "type": "number",
+      "value": "43.000",
+      "label": "LİRA · 1995"
+     }
+    },
+    {
+     "say": "*2000'de* 620 bin...",
+     "show": {
+      "type": "number",
+      "value": "620.000",
+      "label": "LİRA · 2000"
+     }
+    },
+    {
+     "say": "*2001'de* ise 1 milyon 250 bin.",
+     "show": {
+      "type": "number",
+      "value": "1.250.000",
+      "label": "LİRA · 2001"
+     }
+    },
+    {
+     "say": "Pazarda alışveriş *deste deste* parayla yapılıyordu.",
+     "show": {
+      "type": "photo",
+      "search": "market money paying 1990s",
+      "label": "DESTE DESTE",
+      "extra": 2,
+      "ai": "1990s Turkey street market, a man's hands paying a vendor with a thick stack of old paper banknotes held by a rubber band, fruit stall, warm film photograph look, realistic documentary photo, faces not visible, no logos",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Bir *Cumhuriyet altını*, 154 milyon 400 bin lira ediyordu!",
+     "show": {
+      "type": "photo",
+      "search": "Cumhuriyet altını",
+      "label": "CUMHURİYET ALTINI",
+      "extra": 2,
+      "must": [
+       "cumhuriyet alt",
+       "ata alt",
+       "republic gold",
+       "çeyrek"
+      ],
+      "ai": "close-up of a few shiny plain gold coins on dark red velvet in a jeweller shop window, warm light, realistic documentary photograph, no people, no readable text, no logos"
+     }
+    },
+    {
+     "say": "Sonra 2005'te bankalarda *büyük takas* başladı.",
+     "show": {
+      "type": "photo",
+      "search": "bank counter exchange money",
+      "label": "TAKAS · 2005",
+      "extra": 2,
+      "ai": "January 2005 bank counter in Turkey, a teller's hands exchanging a pile of old high-denomination paper banknotes for a few new crisp banknotes and coins, realistic documentary photograph, faces not visible, no logos",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "20 milyonluk banknot, *20 YTL* oldu.",
+     "show": {
+      "type": "split",
+      "top": "20.000.000 TL",
+      "bottom": "20 YTL",
+      "badge": "="
+     }
+    },
+    {
+     "say": "Bugün koleksiyoncular onu *40-150 liraya* satıyor.",
+     "show": {
+      "type": "sign",
+      "text": "KOLEKSİYON",
+      "style": "brown",
+      "tag": "2018 FİYATI"
+     }
+    },
+    {
+     "say": "Bölüm 5'te: paramızın arkasındaki *6 gizli kahraman*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "6",
+       "KAHRAMAN"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "20.000.000",
+     "LİRA"
+    ],
+    "red": 1,
+    "photo_search": "20000000 Turkish lira banknote"
+   },
+   "broll": [
+    "Turkish lira",
+    "Turkish lira banknotes",
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
+   ],
+   "publish": {
+    "title": "20 Milyon Liralık Banknot Vardı 😮 Bölüm 4 #shorts",
+    "description": "1995'te ortalama 1 dolar 43.000 lira, 2000'de 620.000 lira, 2001'de 1.250.000 liraydı. Eski paranın en büyük banknotu 2001'de çıkan 20.000.000 liraydı (sonradan 20 YTL'ye denk). 2005 öncesi bir Cumhuriyet altını 154.400.000 liraya satılabiliyordu.\n\nKaynak: TCMB (Banknot Müzesi, TL Simgesi, E9 Banknot Şahsiyetleri), Wikipedia (Türk lirası).\n\nDizi: Paramızın Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türklirası",
+     "#para",
+     "#ekonomi",
+     "#nostalji",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Cebindeki paranın *arka yüzüne* hiç baktın mı?",
+     "show": {
+      "type": "photo",
+      "search": "Turkish lira banknotes",
+      "label": "E9 BANKNOTLAR",
+      "extra": 2,
+      "commons": "200 Türk Lirası reverse.jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*2009'dan* beri orada 6 kahraman var.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "E9 EMİSYON",
+      "value": "2009",
+      "unit": "1 OCAK",
+      "sub": "TCMB"
+     }
+    },
+    {
+     "say": "5 lirada bilim tarihçisi *Aydın Sayılı*.",
+     "show": {
+      "type": "photo",
+      "search": "Aydın Sayılı",
+      "label": "5 TL · AYDIN SAYILI",
+      "extra": 2,
+      "commons": "5-II Türk Lirası reverse.jpg",
+      "must": [
+       "sayılı"
+      ]
+     }
+    },
+    {
+     "say": "Harvard'da bu alanda verilen *ilk doktora* onundu.",
+     "show": {
+      "type": "sign",
+      "text": "HARVARD · 1942",
+      "style": "blue",
+      "tag": "İLK DOKTORA"
+     }
+    },
+    {
+     "say": "10 lirada matematikçi *Cahit Arf*: 'Arf değişmezi' onun adını taşıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Cahit Arf",
+      "label": "10 TL · CAHİT ARF",
+      "extra": 2,
+      "commons": "10 Türk Lirası reverse.jpg",
+      "must": [
+       "arf"
+      ]
+     }
+    },
+    {
+     "say": "20 lirada *Mimar Kemaleddin*.",
+     "show": {
+      "type": "photo",
+      "search": "Mimar Kemaleddin",
+      "label": "20 TL · MİMAR KEMALEDDİN",
+      "extra": 2,
+      "commons": "20 Türk Lirası reverse.jpg",
+      "must": [
+       "kemaled"
+      ]
+     }
+    },
+    {
+     "say": "50 lirada *Fatma Aliye*: ilk Türk kadın filozof.",
+     "show": {
+      "type": "photo",
+      "search": "Fatma Aliye",
+      "label": "50 TL · FATMA ALİYE",
+      "extra": 2,
+      "commons": "50 Türk Lirası reverse.jpg",
+      "must": [
+       "aliye"
+      ]
+     }
+    },
+    {
+     "say": "100 lirada Türk klasik müziğinin kurucusu *Itri*.",
+     "show": {
+      "type": "photo",
+      "search": "100 Türk Lirası",
+      "label": "100 TL · ITRİ",
+      "extra": 2,
+      "commons": "100 Türk Lirası reverse.jpg",
+      "must": [
+       "100 türk"
+      ]
+     }
+    },
+    {
+     "say": "200 lirada ise ozan *Yunus Emre*.",
+     "show": {
+      "type": "photo",
+      "search": "Yunus Emre monument",
+      "label": "200 TL · YUNUS EMRE",
+      "extra": 2,
+      "commons": "Karaman Yunus Emre monument 4725.jpg"
+     }
+    },
+    {
+     "say": "Sence paraya *kim* girmeli? Yorumlara yaz!",
+     "show": {
+      "type": "split",
+      "top": "BİLİM",
+      "bottom": "SANAT",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Dizinin sonu! Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "6",
+     "KAHRAMAN"
+    ],
+    "red": 1,
+    "photo_search": "Turkish lira banknotes 2009"
+   },
+   "broll": [
+    "Turkish lira",
+    "Turkish lira banknotes",
+    "Turkish lira coins",
+    "Türk Lirası",
+    "Old Turkish lira",
+    "New Turkish lira",
+    "Türk Lirası reverse"
+   ],
+   "publish": {
+    "title": "Paramızın Arkasındaki 6 Kahraman 🇹🇷 Bölüm 5 #shorts",
+    "description": "1 Ocak 2009'da tedavüle giren E9 banknotların arka yüzünde: 5 TL Aydın Sayılı (bilim tarihçisi), 10 TL Cahit Arf (matematikçi, Arf değişmezi), 20 TL Mimar Kemaleddin, 50 TL Fatma Aliye (ilk Türk kadın filozof ve ilk kadın romancılarımızdan), 100 TL Itri (Türk klasik müziği), 200 TL Yunus Emre.\n\nKaynak: TCMB (Banknot Müzesi, TL Simgesi, E9 Banknot Şahsiyetleri), Wikipedia (Türk lirası).\n\nDizi: Paramızın Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#türklirası",
+     "#para",
+     "#ekonomi",
+     "#nostalji",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}

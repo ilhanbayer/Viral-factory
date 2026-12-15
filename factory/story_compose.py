@@ -569,7 +569,9 @@ FOREIGN_TRAPS = ("tallinn", "estonia", "neitsitorn", "kiek in de", "baku", "bak�
                  # 14 Ara: 'Grand Bazaar domes/interior' aramaları yine İran çarşı kubbe/tonozlarını getirdi
                  "qazvin", "zanjan", "ardabil", "rasht", "qom", "hamadan", "kermanshah", "mashhad", "tajrish",
                  "ganjali", "bazar-e", "bazaar-e", "timcheh", "timche", "saray-e", "semnan", "urmia", "persian",
-                 "persia", "chador", "muqarnas", "qajar", "safavid")
+                 "persia", "chador", "muqarnas", "qajar", "safavid",
+                 # 15 Ara: aynı adlı siyasetçiler
+                 "politician", "siyasetçi")
 
 # 13 Ara: yer adı kilidi — arama bilinen bir yeri adlandırıyorsa (Grand Bazaar, Maiden's Tower, Zeugma…)
 # dosya adında o yerin hiçbir karşılığı geçmeyen sonuçlar geriye itilir ve b-roll havuzuna alınmaz.
@@ -593,11 +595,24 @@ PLACE_ANCHORS = [
     # 14 Ara: 'Hagia Sophia Istanbul exterior' → Sultanahmet (Mavi) Camii fotoğrafı 'AYASOFYA' etiketiyle çıktı
     (("hagia sophia", "ayasofya", "aya sofya"),
      ("hagia sophia", "hagia_sophia", "haghia sophia", "ayasofya", "aya sofya", "aya_sofya", "agia sofia", "ayasofia")),
+    # 15 Ara: para dizisinde 'Turkish lira banknotes 2009' → Selçuk Müzesi kabartmaları, 'New Turkish lira' →
+    # New York inşaatı, 'lira sign' → parfüm afişi geldi
+    (("turkish lira", "türk lirası", "turkish banknote", "lira banknote", "turkey banknote"),
+     ("lira", "banknot", "kuruş", "kurus", "ytl", "emisyon")),
+    (("yunus emre",), ("yunus emre",)),
+    (("kangal", "anatolian shepherd"), ("kangal", "karabaş", "karabas", "anatolian shepherd")),
 ]
+
+
+# 15 Ara: senaryodan gelen zorunlu kelime kilidi: P(..., must=["anchor"]) → dosya adında bu kelimelerden
+# hiçbiri yoksa aday ana sahnede de ek karelerde de kullanılmaz ('lira sign' → parfüm afişi, 'anchor' → uçak).
+MUST = {}
 
 
 def _anchor_penalty(query, title):
     q, t = query.lower(), title.lower().replace("_", " ")
+    if MUST.get(query):
+        return 0 if any(w.lower() in t for w in MUST[query]) else -7
     for trig, aliases in PLACE_ANCHORS:
         if any(w in q for w in trig):
             return 0 if any(a.replace("_", " ") in t for a in aliases) else -7
@@ -624,7 +639,8 @@ GENERIC_WORDS = {"aerial", "view", "ancient", "ruins", "photo", "image", "panora
 def _vivid_pick(query, cache, n=5, require_subject=False):
     """Kanca fotoğrafı: aramanın ilk n uygun sonucundan en çarpıcı olanı seç; seçilmeyenler havuza açık kalır."""
     try:
-        titles = [t for t in _commons_search(query) if t not in USED_TITLES]
+        # 15 Ara: kanca adaylarında da yabancı yer / yer adı / zorunlu kelime cezası alanlar baştan elenir
+        titles = [t for t in _commons_search(query) if t not in USED_TITLES and _foreign_penalty(query, t) == 0]
     except Exception:
         return None, None
     # 29 Kas: alaka süzgeci — dosya adı aramadaki anahtar kelimelerden en az birini içermeli
@@ -716,6 +732,8 @@ def fetch_photos(beats, cache):
         sh = b.get("show", {})
         if sh.get("type") != "photo" or sh.get("_local"):
             continue
+        if sh.get("must") and sh.get("search"):
+            MUST[sh["search"]] = list(sh["must"])
         url, credit = sh.get("url"), sh.get("credit")
         if sh.get("ai") and (sh.get("ai_first") or not (sh.get("commons") or sh.get("search") or url)):
             if _ai_photo(sh, cache):

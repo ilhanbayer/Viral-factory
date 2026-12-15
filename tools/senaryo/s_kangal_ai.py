@@ -1,0 +1,3 @@
+AI_PUPPY="a fawn livestock guardian puppy with a black muzzle mask lying calmly among small white lambs in a stone sheepfold in central Anatolia, soft morning light, realistic documentary photograph, no people, no text"
+AI_NIGHT="night on a snowy Anatolian plateau under moonlight, a large fawn livestock guardian dog with a black face mask standing alert in front of a flock of sheep, two wolves watching from a distant ridge, realistic documentary photograph, bright enough to see clearly, no people, no text"
+AI_FARM="a large fawn livestock guardian dog with a black muzzle walking beside a herd of goats in the dry savanna of Namibia, golden hour, acacia trees, realistic documentary photograph, no people, no text"

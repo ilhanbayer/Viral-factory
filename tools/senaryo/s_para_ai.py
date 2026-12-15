@@ -3,3 +3,4 @@ AI_PRESS="1920s England, a large banknote printing press in a factory hall, work
 AI_BANK="January 2005 bank counter in Turkey, a teller's hands exchanging a pile of old high-denomination paper banknotes for a few new crisp banknotes and coins, realistic documentary photograph, faces not visible, no logos"
 AI_CALC="close-up of an old 1990s electronic calculator display showing a long number with many zeros, next to a pile of old paper money on a wooden table, realistic photo, shallow depth of field"
 AI_DESIGN="a graphic designer's desk with many hand-drawn sketches of a new currency symbol on paper, pencils, a ruler and a computer screen, warm light, realistic documentary photograph, no people, no logos"
+AI_GOLD="close-up of a few shiny plain gold coins on dark red velvet in a jeweller shop window, warm light, realistic documentary photograph, no people, no readable text, no logos"

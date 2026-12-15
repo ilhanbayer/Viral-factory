@@ -4,7 +4,7 @@ from s_catalhoyuk_ai import *
 KAY="\n\nSources: UNESCO World Heritage Centre, Ministry of Culture and Tourism of Türkiye, Britannica."
 FOL={"type":"icon","name":"eye","label":"FOLLOW · TURN ON NOTIFICATIONS"}
 TAGS=["#catalhoyuk","#turkey","#archaeology","#history","#neolithic","#shorts"]
-PIN=[{"at":[37.67,32.83],"label":"Çatalhöyük · Konya"}]
+PIN=[{"at":[32.83,37.67],"label":"Çatalhöyük · Konya"}]
 parts=[
 dict(title="A 9,400-Year-Old Town in Türkiye 🏘️ Part 1 #shorts",desc="Çatalhöyük, on the Konya Plain in Türkiye, was inhabited from about 7400 to 6200 BC. The eastern mound holds 18 levels of Neolithic settlement over a site of about 37 hectares. It was discovered in 1958 and added to the UNESCO World Heritage List in 2012."+KAY,tags=TAGS,
  thumb={"lines":["9,400","YEARS OLD"],"red":1,"photo_search":"Çatalhöyük excavation"},

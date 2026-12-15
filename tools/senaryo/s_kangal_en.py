@@ -1,0 +1,87 @@
+import sys; sys.path.insert(0,'.')
+from series import *
+from s_kangal_ai import *
+TAGS=["#kangal","#dogs","#wolves","#animals","#turkiye","#shorts"]
+KAY="\n\nSources: PBS Nature, Cheetah Conservation Fund, AP, High Country News, Farm Progress, Wikipedia (Kangal)."
+FOL={"type":"icon","name":"eye","label":"FOLLOW · TURN ON NOTIFICATIONS"}
+BR=["Kangal dog","Kangal","Kangal köpeği","Anatolian shepherd dog","Kangal Sivas"]
+PIN=[{"at":"Sivas","label":"Kangal · Sivas"}]
+parts=[
+dict(title="The Dog That Walks Toward Wolves 🐺 Part 1 #shorts",desc="The Kangal is a livestock guardian dog named after the Kangal district of Sivas, Türkiye. Males stand about 70-80 cm and weigh 48-60 kg. PBS calls it Türkiye's national dog."+KAY,tags=TAGS,
+ thumb={"lines":["WOLVES","BEWARE"],"red":1,"photo_search":"Kangal dog"},broll=BR+["Grey wolf"],
+ beats=[
+ ("This dog doesn't run from wolves. It walks *toward* them.",P("Kangal dog","KANGAL"),"hit"),
+ ("It's named after *Kangal*, a district in Sivas, Türkiye.",MAP(pins=PIN,x=["Sivas"],fill=["Sivas"],title="SIVAS",sub="TÜRKİYE"),"riser"),
+ ("Males can stand *80 centimeters* at the shoulder.",NU("80","CENTIMETERS")),
+ ("And weigh up to *60 kilos*, about 130 pounds.",DOC("RECORD","MALE KANGAL","60","KILOS",sub="130 POUNDS")),
+ ("That dark mask gave it a nickname: Karabaş, or *black head*.",P("Kangal dog head","THE BLACK MASK")),
+ ("Its short coat is actually *two coats* in one.",P("Kangal dog standing","DOUBLE COAT")),
+ ("Summer or winter, it stays with the *flock*.",P("Kangal dog sheep","WITH THE FLOCK")),
+ ("Its old enemy: the *wolf*.",P("Grey wolf Canis lupus","THE WOLF",must=["wolf","lupus"])),
+ ("They say the *Ottoman army* used them too.",SIGN("THE ARMY","brown",tag="OTTOMAN ERA")),
+ ("But its secret weapon is around its *neck*.",QM("THE COLLAR?")),
+ ("In Part 2: why it wears *iron spikes*.",T(["PART 2","IRON","SPIKES"])),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="Why This Dog Wears Iron Spikes ⚙️ Part 2 #shorts",desc="A working Kangal's spiked collar protects its vulnerable neck from bites. Puppies grow up with lambs and, according to PBS, meet wolf pelts from the age of five months. The dog guards the flock independently of the shepherd."+KAY,tags=TAGS,
+ thumb={"lines":["IRON","SPIKES"],"red":1,"photo_search":"Kangal spiked collar"},broll=BR+["Sheep flock Turkey"],
+ beats=[
+ ("These spikes aren't for show. They *save its life*.",P("Kangal collar","SPIKED COLLAR"),"hit"),
+ ("A wolf goes for the *neck*.",P("Grey wolf Canis lupus","THE WOLF",must=["wolf","lupus"])),
+ ("The spiked collar shields *exactly that spot*.",TAPE("NECK · SHIELD")),
+ ("But the training starts as a *puppy*.",P("Kangal puppy","KANGAL PUPPY"),"riser"),
+ ("Puppies grow up side by side with *lambs*.",P("Kangal puppy lambs","WITH LAMBS",ai=AI_PUPPY,ai_first=True)),
+ ("So the flock becomes its *family*.",SPLIT("FLOCK","FAMILY","=")),
+ ("At *five months*, it meets the scent of a wolf pelt.",DOC("RECORD","WOLF PELT","5","MONTHS",sub="TRAINING")),
+ ("And here's the odd part: it never *barks* at the sheep.",P("Kangal sheep flock","THE FLOCK")),
+ ("Its job isn't herding. It's *guarding*.",SIGN("GUARD","blue",tag="THE JOB")),
+ ("Even while the shepherd sleeps, it decides *on its own*.",P("wolves sheep night","NIGHT WATCH",ai=AI_NIGHT,ai_first=True)),
+ ("In Part 3: how it's saving *cheetahs* in Africa.",T(["PART 3","AFRICA","MISSION"])),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="These Turkish Dogs Are Saving Cheetahs 🐆 Part 3 #shorts",desc="Since 1994 the Cheetah Conservation Fund has given Kangal and Anatolian shepherd dogs to farmers in Namibia. Between 1994 and 2018, 634 dogs were placed, and 91% of farmers reported lower livestock losses."+KAY,tags=TAGS,
+ thumb={"lines":["SAVING","CHEETAHS"],"red":1,"photo_search":"Cheetah Namibia"},broll=["Cheetah Namibia","Kangal dog","Namibia savanna","Goats Namibia","Anatolian shepherd dog"],
+ beats=[
+ ("A Turkish sheepdog is saving *cheetahs* in Africa.",P("Cheetah Namibia","CHEETAH · NAMIBIA",must="cheetah"),"hit"),
+ ("How? Cheetahs were attacking *goats*.",P("Goats Namibia","GOAT HERD",must="goat")),
+ ("So farmers were *shooting* the cheetahs.",TAPE("CHEETAHS · IN DANGER")),
+ ("In *1994*, a conservation fund tried guard dogs.",DOC("RECORD","DOG PROGRAM","1994","YEAR",sub="NAMIBIA"),"riser"),
+ ("*Kangals* and Anatolian shepherds got the job.",P("Anatolian shepherd dog","GUARD DOG")),
+ ("By 2018, *634 dogs* were working on farms.",NU("634","DOGS")),
+ ("The dog barks, steps in, and the cheetah *backs off*.",P("guard dog goats Namibia","ON DUTY",ai=AI_FARM,ai_first=True)),
+ ("*91 percent* of farmers reported fewer losses.",NU("91","PERCENT")),
+ ("The goats are safe, and the cheetah *lives*.",SPLIT("GOAT","CHEETAH","BOTH WIN")),
+ ("A guard dog that protects its *rival*, too.",P("Cheetah","CHEETAH",must="cheetah")),
+ ("In Part 4: Kangals versus *grizzly* country.",T(["PART 4","AMERICAN","TEST"])),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="America Tested Turkish Dogs on Bears 🐻 Part 4 #shorts",desc="In a 4-year US study, Kangals, Karakachans and Transmontanos guarded sheep in five states. Kangals decreased attacks by cougars, black bears and coyotes, and were more likely to investigate a decoy than common white guard dogs."+KAY,tags=TAGS,
+ thumb={"lines":["BEAR","COUNTRY"],"red":1,"photo_search":"Grizzly bear"},broll=["Grizzly bear","Kangal dog","Montana mountains","Cougar","Sheep flock Montana"],
+ beats=[
+ ("To protect its sheep, America called in *Turkish dogs*.",P("Grizzly bear","GRIZZLY BEAR",must=["grizzly","bear"]),"hit"),
+ ("Because wolves and bears were *coming back*.",P("Grey wolf Canis lupus","THE WOLF",must=["wolf","lupus"])),
+ ("Scientists ran a *four-year* field test.",DOC("RECORD","FIELD TEST","4","YEARS",sub="USA")),
+ ("Five states: *Montana*, Idaho, Oregon, Washington, Wyoming.",P("Montana mountains","MONTANA",must="montana")),
+ ("Nearly *120 dogs*, from three breeds.",NU("120","DOGS"),"riser"),
+ ("So what made the Kangal *different*?",QM("DIFFERENT?")),
+ ("It was more likely to *check out* a strange decoy.",P("Kangal dog running","KANGAL")),
+ ("Attacks by cougars, black bears and coyotes *went down*.",P("Cougar Puma concolor","COUGAR",must=["cougar","puma","mountain lion"])),
+ ("One Montana ranch with three Kangals lost *no sheep* to grizzlies.",SIGN("0 LOST","blue",tag="PILOT STUDY")),
+ ("But is it really the world's *strongest biter*?",SPLIT("FACT","MYTH","WHICH?")),
+ ("In Part 5: the Kangal *myths*.",T(["PART 5","KANGAL","MYTHS"])),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="5 Kangal Claims: Fact or Myth? 🤔 Part 5 #shorts",desc="The popular 743 PSI bite force claim comes without a scientific source, and the 56 km/h top speed is also unsourced. The postage stamp is real, taking a Kangal out of Türkiye is tightly regulated, and the UK Kennel Club recognized the breed in 2013."+KAY,tags=TAGS,
+ thumb={"lines":["FACT OR","MYTH?"],"red":1,"photo_search":"Kangal dog portrait"},broll=BR,
+ beats=[
+ ("Some famous Kangal facts have *no proof* at all.",P("Kangal dog portrait","KANGAL"),"hit"),
+ ("One: a bite force of *743 PSI*.",NU("743","PSI · CLAIM")),
+ ("It's everywhere online, but *no study* is cited.",TAPE("NO PROOF · NO PROOF"),"riser"),
+ ("Two: it runs *56 kilometers* an hour. Also unsourced.",P("Kangal dog running field","SPEED CLAIM")),
+ ("Three: it's on a *postage stamp*. That one's true!",SIGN("TRUE","blue",tag="POSTAGE STAMP")),
+ ("Four: you can't just take one *out of Türkiye*.",P("Kangal Sivas","SIVAS")),
+ ("True again: exports are *tightly regulated*.",SIGN("STRICT RULES","brown",tag="EXPORT")),
+ ("Five: nobody sees it as a *separate breed*. False!",P("Kangal dog show","ITS OWN BREED")),
+ ("The UK Kennel Club recognized it in *2013*.",DOC("RECORD","TURKISH KANGAL","2013","YEAR",sub="KENNEL CLUB")),
+ ("Would you trust one with *your* flock? Tell me below!",SPLIT("YES","NO WAY","YOUR VOTE?")),
+ ("That's the series! *Follow* for the next one.",FOL)]),
+]
+build("S029e_kangal_en","Series: Secrets of the Kangal (EN)","HIDDEN TÜRKİYE","dosya",["Kangal dog","Kangal","Anatolian shepherd dog"],parts,"Secrets of the Kangal",
+      lang="en",voice={"engine":"edge","speaker":"christopher","rate":"+0%","pitch":"-2Hz"},logo={"brand":"HIDDEN TÜRKİYE","mono":"HT"},
+      tail=lambda k,n: f"\n\nSeries: Secrets of the Kangal — Part {k}/{n}. Watch all parts on the channel.")
