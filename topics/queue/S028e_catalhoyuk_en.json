@@ -1,0 +1,784 @@
+{
+ "id": "S028e_catalhoyuk_en",
+ "format": "story",
+ "title": "Series: Secrets of Çatalhöyük (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Çatalhöyük",
+  "Catalhoyuk",
+  "Konya"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "More than *4,000 years* before the pyramids, this town already existed.",
+     "show": {
+      "type": "photo",
+      "search": "Çatalhöyük excavation shelter",
+      "label": "ÇATALHÖYÜK",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Its name is *Çatalhöyük*, one of the oldest towns on Earth.",
+     "show": {
+      "type": "sign",
+      "text": "ÇATALHÖYÜK",
+      "style": "brown",
+      "tag": "NEOLITHIC TOWN"
+     }
+    },
+    {
+     "say": "It lies on the Konya Plain in *central Türkiye*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         32.83,
+         37.67
+        ],
+        "label": "Çatalhöyük · Konya"
+       }
+      ],
+      "title": "KONYA PLAIN"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "According to UNESCO, people lived here from *7400 BC*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "FIRST SETTLERS",
+      "value": "7400 BC",
+      "sub": "UNESCO"
+     }
+    },
+    {
+     "say": "That's about *9,400 years* ago.",
+     "show": {
+      "type": "number",
+      "value": "9,400",
+      "label": "YEARS AGO"
+     }
+    },
+    {
+     "say": "Hunters had just become some of the world's *first farmers*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk village reconstruction",
+      "label": "FIRST FARMERS",
+      "extra": 2,
+      "ai": "aerial view of Neolithic Catalhoyuk around 7000 BC on a flat green plain in central Anatolia: hundreds of mud-brick houses packed wall to wall with flat roofs and no streets, wooden ladders sticking out of roof holes, people walking on the rooftops, smoke from hearths, a distant twin-peaked volcano on the horizon, realistic documentary reenactment, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Archaeologists found *18 settlement levels* stacked up.",
+     "show": {
+      "type": "number",
+      "value": "18",
+      "label": "SETTLEMENT LEVELS"
+     }
+    },
+    {
+     "say": "Each generation built new homes *on top* of the old ones.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk excavation layers",
+      "label": "LAYER ON LAYER",
+      "extra": 2,
+      "commons": "Çatalhöyük excavations ..jpg"
+     }
+    },
+    {
+     "say": "The site covers about *37 hectares*, around 50 football fields.",
+     "show": {
+      "type": "photo",
+      "search": "Çatalhöyük mound aerial",
+      "label": "37 HECTARES",
+      "extra": 2,
+      "commons": "Çatalhöyük with surroundings..jpg"
+     }
+    },
+    {
+     "say": "Found in *1958*, a UNESCO World Heritage Site since *2012*.",
+     "show": {
+      "type": "split",
+      "top": "1958 · FOUND",
+      "bottom": "2012 · UNESCO"
+     }
+    },
+    {
+     "say": "But this town was missing something strange: *streets*!",
+     "show": {
+      "type": "qmark",
+      "word": "STREETS?"
+     }
+    },
+    {
+     "say": "Part 2: so how did people *get home*?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "A TOWN",
+       "WITHOUT STREETS"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "9,400",
+     "YEARS OLD"
+    ],
+    "red": 1,
+    "photo_search": "Çatalhöyük excavation"
+   },
+   "broll": [
+    "Çatalhöyük",
+    "Catalhoyuk excavation",
+    "Catalhoyuk houses"
+   ],
+   "publish": {
+    "title": "A 9,400-Year-Old Town in Türkiye 🏘️ Part 1 #shorts",
+    "description": "Çatalhöyük, on the Konya Plain in Türkiye, was inhabited from about 7400 to 6200 BC. The eastern mound holds 18 levels of Neolithic settlement over a site of about 37 hectares. It was discovered in 1958 and added to the UNESCO World Heritage List in 2012.\n\nSources: UNESCO World Heritage Centre, Ministry of Culture and Tourism of Türkiye, Britannica.\n\nSeries: Secrets of Çatalhöyük — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#catalhoyuk",
+     "#turkey",
+     "#archaeology",
+     "#history",
+     "#neolithic",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "This town had no *streets* and no front doors.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk reconstructed houses",
+      "label": "ÇATALHÖYÜK HOMES",
+      "extra": 2,
+      "commons": "Museum of Anatolian Civilizations Çatalhöyük reconstructed room in 2018 10.jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The houses were packed *back to back*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk replica house",
+      "label": "WALL TO WALL",
+      "extra": 2,
+      "commons": "Çatalhöyük view 7.jpg"
+     }
+    },
+    {
+     "say": "So how did you get inside? *Through the roof!*",
+     "show": {
+      "type": "qmark",
+      "word": "HOW?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "You climbed down a *wooden ladder* through a hole.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk house interior ladder",
+      "label": "THE LADDER",
+      "extra": 2,
+      "ai": "bright sunlit interior of a Neolithic mud-brick house with white plastered walls, a simple wooden pole ladder rising to a square opening in the roof with strong daylight pouring through, clay hearth below the opening, clearly lit, high key realistic documentary photograph, no people, no furniture, no chairs",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Smoke from the oven escaped through the *same hole*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk house interior oven",
+      "label": "THE OVEN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The rooftops were the *streets*: everyone walked up there.",
+     "show": {
+      "type": "photo",
+      "search": "Neolithic rooftops village",
+      "label": "ROOFTOP STREETS",
+      "extra": 2,
+      "ai": "Neolithic villagers in simple woven clothing working on the flat mud roofs of Catalhoyuk, grinding grain and drying reeds, ladders leading down into houses, wide plain behind, morning light, realistic documentary reenactment, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Homes were made of *mud brick*: clay mixed with straw.",
+     "show": {
+      "type": "photo",
+      "search": "mud brick Catalhoyuk wall",
+      "label": "MUD BRICK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Inside were raised *platforms* for sitting and sleeping.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk house platforms interior",
+      "label": "PLATFORMS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Some rooms had walls painted bright *red*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk wall painting red",
+      "label": "WALL PAINTING",
+      "extra": 2
+     }
+    },
+    {
+     "say": "One theory: the layout made the town easier to *defend*.",
+     "show": {
+      "type": "sign",
+      "text": "DEFENSE?",
+      "style": "blue",
+      "tag": "ONE THEORY"
+     }
+    },
+    {
+     "say": "But the real surprise was *under the floor*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "UNDER",
+       "THE FLOOR"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Part 3: where did they bury their dead? *Follow*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "NO",
+     "STREETS!"
+    ],
+    "red": 1,
+    "photo_search": "Catalhoyuk house reconstruction"
+   },
+   "broll": [
+    "Catalhoyuk house",
+    "Catalhoyuk replica house",
+    "Çatalhöyük",
+    "mud brick house"
+   ],
+   "publish": {
+    "title": "The Town Where You Entered Through the Roof 🪜 Part 2 #shorts",
+    "description": "UNESCO describes Çatalhöyük as a unique streetless settlement of houses clustered back to back, entered through the roof. People climbed down wooden ladders into mud-brick homes, and the rooftops worked as the town's streets.\n\nSources: UNESCO World Heritage Centre, Ministry of Culture and Tourism of Türkiye, Britannica.\n\nSeries: Secrets of Çatalhöyük — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#catalhoyuk",
+     "#turkey",
+     "#archaeology",
+     "#history",
+     "#neolithic",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "People here slept right *above their dead*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk burial excavation",
+      "label": "ÇATALHÖYÜK",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The dead were buried *beneath the house floor*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk house floor excavation",
+      "label": "UNDER THE FLOOR",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Often under the very *platforms* they slept on.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk house platforms",
+      "label": "PLATFORMS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Families lived in the *same room* as their ancestors.",
+     "show": {
+      "type": "split",
+      "top": "THE LIVING",
+      "bottom": "THE ANCESTORS",
+      "badge": "SAME ROOM"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "According to the excavators, it kept the ancestors *close*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk excavation house",
+      "label": "ANCESTORS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Walls were coated again and again with *white plaster*.",
+     "show": {
+      "type": "photo",
+      "search": "lime plaster Neolithic wall",
+      "label": "PLASTER LAYERS",
+      "extra": 2,
+      "ai": "close-up of weathered hands smoothing wet white lime plaster onto a rough mud-brick wall, bright daylight, realistic documentary photograph, only hands and forearms visible, no face",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Some walls have dozens of *plaster layers*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk wall plaster layers",
+      "label": "LAYER ON LAYER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And on the walls: real *wild bull horns*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk bull horns bucrania",
+      "label": "BULL HORNS",
+      "extra": 2,
+      "commons": "Museum of Anatolian Civilizations Çatalhöyük reconstructed room in 2019 12.jpg"
+     }
+    },
+    {
+     "say": "For these people, the bull was a symbol of *power*.",
+     "show": {
+      "type": "sign",
+      "text": "POWER",
+      "style": "brown",
+      "tag": "THE BULL"
+     }
+    },
+    {
+     "say": "A house was a *home*, a sacred space and a *tomb*.",
+     "show": {
+      "type": "list",
+      "items": [
+       "HOME",
+       "SACRED SPACE",
+       "TOMB"
+      ]
+     }
+    },
+    {
+     "say": "When it got old, it was filled in and a *new one* built on top.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk excavation layers trench",
+      "label": "A NEW LAYER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Part 4: a wall painting of an *erupting volcano*!",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "THE VOLCANO",
+       "PAINTING"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "UNDER",
+     "THE FLOOR"
+    ],
+    "red": 1,
+    "photo_search": "Catalhoyuk bull horns"
+   },
+   "broll": [
+    "Catalhoyuk bull horns",
+    "Catalhoyuk excavation",
+    "Çatalhöyük museum",
+    "Catalhoyuk wall painting"
+   ],
+   "publish": {
+    "title": "They Buried Their Dead Under the Floor 💀 Part 3 #shorts",
+    "description": "According to Türkiye's Ministry of Culture and Tourism, the people of Çatalhöyük buried their dead beneath their homes. Walls were re-plastered again and again, and some rooms had the horns of wild bulls set into the walls.\n\nSources: UNESCO World Heritage Centre, Ministry of Culture and Tourism of Türkiye, Britannica.\n\nSeries: Secrets of Çatalhöyük — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#catalhoyuk",
+     "#turkey",
+     "#archaeology",
+     "#history",
+     "#neolithic",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "This wall painting may be the *world's oldest map*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk map mural volcano",
+      "label": "ÇATALHÖYÜK MURAL",
+      "extra": 2,
+      "commons": "Konya Archaeological Museum Catalhöyük wall painting 4612.jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It was found on a house wall in the *1960s*.",
+     "show": {
+      "type": "photo",
+      "search": "archaeological excavation 1960s Anatolia mound",
+      "label": "1960s DIG",
+      "extra": 2,
+      "ai": "1960s archaeological excavation in central Anatolia, black and white photograph, workers with baskets and wheelbarrows on a large mound, exposed mud-brick walls in a deep trench, wooden stakes and measuring tapes, faces small and not identifiable",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Below: rows of *houses*. Above: a twin-peaked *mountain*.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk wall painting",
+      "label": "THE MURAL",
+      "extra": 2,
+      "must": [
+       "wall painting",
+       "mural"
+      ],
+      "ai": "Neolithic artist painting a wall mural with red ochre inside a mud-brick house at Catalhoyuk, the mural shows rows of houses and a twin-peaked erupting volcano above them, oil lamp light, realistic documentary reenactment, face not visible",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Some researchers say it's the volcano *Hasan Dağı*.",
+     "show": {
+      "type": "photo",
+      "search": "Hasan Dağı Aksaray",
+      "label": "HASAN DAĞI",
+      "extra": 2,
+      "commons": "Hasan Dağı volcano.jpg"
+     }
+    },
+    {
+     "say": "And it really does have *two peaks*.",
+     "show": {
+      "type": "photo",
+      "search": "Mount Hasan twin peaks",
+      "label": "TWO PEAKS",
+      "extra": 2,
+      "commons": "Hasan Dagi volcano near Aksaray in Turkey 20140220.jpg"
+     }
+    },
+    {
+     "say": "One study suggests it erupted about *9,000 years* ago.",
+     "show": {
+      "type": "photo",
+      "search": "volcano eruption Anatolia Neolithic",
+      "label": "ERUPTION",
+      "extra": 2,
+      "ai": "a twin-peaked volcano erupting at dusk over a wide Anatolian plain around 7000 BC, ash cloud and glowing lava, tiny Neolithic village in the foreground, realistic documentary reenactment painting",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "But careful: this reading is still *debated*.",
+     "show": {
+      "type": "split",
+      "top": "MAP",
+      "bottom": "DECORATION",
+      "badge": "YOUR VOTE?"
+     }
+    },
+    {
+     "say": "The volcano also gave them *obsidian*: black volcanic glass.",
+     "show": {
+      "type": "photo",
+      "search": "obsidian volcanic glass",
+      "label": "OBSIDIAN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "They turned it into razor-sharp *blades*.",
+     "show": {
+      "type": "photo",
+      "search": "obsidian blade Neolithic",
+      "label": "OBSIDIAN BLADE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "And polished it into some of the oldest *mirrors* on Earth.",
+     "show": {
+      "type": "photo",
+      "search": "obsidian polished",
+      "label": "OBSIDIAN MIRROR",
+      "extra": 2,
+      "must": [
+       "obsidian"
+      ],
+      "ai": "Neolithic craftsman's hands polishing a round black obsidian mirror on a stone, shiny volcanic glass reflecting light, obsidian blades nearby, realistic documentary close-up photograph"
+     }
+    },
+    {
+     "say": "Part 5: the famous 12-centimeter *Mother Goddess*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "THE MOTHER",
+       "GODDESS"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "OLDEST",
+     "MAP?"
+    ],
+    "red": 1,
+    "photo_search": "Catalhoyuk map mural"
+   },
+   "broll": [
+    "Hasan Dağı",
+    "Mount Hasan volcano",
+    "obsidian",
+    "Museum of Anatolian Civilizations"
+   ],
+   "publish": {
+    "title": "The World's Oldest Map? 🌋 Part 4 #shorts",
+    "description": "A wall painting found in the 1960s shows rows of houses below a twin-peaked mountain. Some researchers think it shows the Hasan Dağı volcano and call it one of the oldest maps in the world, but the reading is debated. Obsidian (volcanic glass) tools and mirrors were also found at Çatalhöyük.\n\nSources: UNESCO World Heritage Centre, Ministry of Culture and Tourism of Türkiye, Britannica.\n\nSeries: Secrets of Çatalhöyük — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#catalhoyuk",
+     "#turkey",
+     "#archaeology",
+     "#history",
+     "#neolithic",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "This tiny statue is *8,000 years old*.",
+     "show": {
+      "type": "photo",
+      "search": "Seated Woman of Çatalhöyük",
+      "label": "THE SEATED WOMAN",
+      "extra": 2,
+      "commons": "Ankara Seated Woman of Çatalhöyük Front side in 2012 06.jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It was found at Çatalhöyük in *1961*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "SEATED WOMAN",
+      "value": "1961",
+      "unit": "FOUND",
+      "sub": "ÇATALHÖYÜK"
+     }
+    },
+    {
+     "say": "It's only *12 centimeters* tall, made of baked clay.",
+     "show": {
+      "type": "number",
+      "value": "12",
+      "label": "CENTIMETERS"
+     }
+    },
+    {
+     "say": "Her armrests look like two *big cats*.",
+     "show": {
+      "type": "photo",
+      "search": "Seated Woman Catalhoyuk felines",
+      "label": "BIG-CAT ARMRESTS",
+      "extra": 2,
+      "commons": "Ankara Seated Woman of Çatalhöyük Front side in 2011 01.jpg"
+     }
+    },
+    {
+     "say": "But here's a secret: when found, it had *no head*.",
+     "show": {
+      "type": "qmark",
+      "word": "HEAD?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The head you see today was *added later*.",
+     "show": {
+      "type": "photo",
+      "search": "Seated Woman of Çatalhöyük museum",
+      "label": "A NEW HEAD",
+      "extra": 2,
+      "commons": "Seated Goddess figurine, Çatalhöyük.jpg"
+     }
+    },
+    {
+     "say": "Today it's in Ankara's *Museum of Anatolian Civilizations*.",
+     "show": {
+      "type": "photo",
+      "search": "Museum of Anatolian Civilizations Ankara",
+      "label": "MUSEUM OF ANATOLIAN CIVILIZATIONS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The excavator called her a *Mother Goddess*.",
+     "show": {
+      "type": "sign",
+      "text": "MOTHER GODDESS?",
+      "style": "brown",
+      "tag": "ONE READING"
+     }
+    },
+    {
+     "say": "Other experts see a respected *elderly woman*.",
+     "show": {
+      "type": "split",
+      "top": "GODDESS",
+      "bottom": "ELDER WOMAN",
+      "badge": "YOUR VOTE?"
+     }
+    },
+    {
+     "say": "In *2016*, another intact female figurine was found.",
+     "show": {
+      "type": "photo",
+      "search": "Catalhoyuk figurine 2016",
+      "label": "FEMALE FIGURINE",
+      "extra": 2,
+      "commons": "Mother goddess from Çatalhöyük.jpg"
+     }
+    },
+    {
+     "say": "End of the series! Goddess or *mother*? Tell me in the comments.",
+     "show": {
+      "type": "split",
+      "top": "GODDESS",
+      "bottom": "MOTHER",
+      "badge": "YOUR VOTE?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "MOTHER",
+     "GODDESS"
+    ],
+    "red": 1,
+    "photo_search": "Seated Woman of Çatalhöyük"
+   },
+   "broll": [
+    "Çatalhöyük Seated Woman Ankara",
+    "Museum of Anatolian Civilizations",
+    "Catalhoyuk figurine",
+    "Ankara museum"
+   ],
+   "publish": {
+    "title": "Secret of the 12 cm Mother Goddess 🗿 Part 5 #shorts",
+    "description": "The 'Seated Woman of Çatalhöyük' was found in 1961 in James Mellaart's excavation. Dated to around 6000 BC, it is made of baked clay and is about 12 cm tall. Its head was missing when found; today's head is a modern replacement. It is in the Museum of Anatolian Civilizations in Ankara. Another intact female figurine was found at Çatalhöyük in 2016.\n\nSources: UNESCO World Heritage Centre, Ministry of Culture and Tourism of Türkiye, Britannica. Stanford News.\n\nSeries: Secrets of Çatalhöyük — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#catalhoyuk",
+     "#turkey",
+     "#archaeology",
+     "#history",
+     "#neolithic",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}

@@ -10,7 +10,7 @@ dict(title="Kurdun Üstüne Yürüyen Köpek 🐺 Bölüm 1 #shorts",desc="Kanga
  thumb={"lines":["KURTTAN","KORKMAYAN"],"red":1,"photo_search":"Kangal dog"},broll=BR+["Grey wolf"],
  beats=[
  ("Bu köpek kurttan kaçmaz, *kurdun üstüne* yürür.",P("Kangal dog","KANGAL"),"hit"),
- ("Adını *Sivas'ın Kangal* ilçesinden alıyor.",MAP(pins=PIN,x=["Sivas"],fill=["Sivas"],title="SİVAS",sub="KANGAL İLÇESİ"),"riser"),
+ ("Adını *Sivas'ın Kangal* ilçesinden alıyor.",MAP(pins=PIN,fill=["Sivas"],title="SİVAS",sub="KANGAL İLÇESİ"),"riser"),
  ("Erkeklerin omuz yüksekliği *80 santime* ulaşabiliyor.",NU("80","SANTİM")),
  ("Ağırlığı ise *60 kiloya* kadar.",DOC("KAYIT","ERKEK KANGAL","60","KİLO",sub="48-60 KG")),
  ("Yüzündeki *kara maske* yüzünden adı Karabaş da oldu.",P("Kangal dog head","KARABAŞ")),

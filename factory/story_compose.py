@@ -590,7 +590,7 @@ PLACE_ANCHORS = [
     (("pamukkale",), ("pamukkale", "hierapolis", "travertin")),
     (("mount ararat", "ağrı dağı", "agri dagi"), ("ararat", "ağrı", "agri", "doğubayazıt", "dogubayazit", "ishak pasha")),
     (("çatalhöyük", "catalhoyuk", "catal huyuk", "çatal höyük"),
-     ("çatalhöyük", "catalhoyuk", "çatal", "catal", "höyük", "hoyuk", "huyuk", "seated woman", "mother goddess",
+     ("çatalhöyük", "catalhoyuk", "çatal", "catal", "höyük", "hoyuk", "huyuk", "mother goddess",
       "ana tanrıça", "anatolian civilizations", "konya")),
     # 14 Ara: 'Hagia Sophia Istanbul exterior' → Sultanahmet (Mavi) Camii fotoğrafı 'AYASOFYA' etiketiyle çıktı
     (("hagia sophia", "ayasofya", "aya sofya"),
@@ -600,6 +600,7 @@ PLACE_ANCHORS = [
     (("turkish lira", "türk lirası", "turkish banknote", "lira banknote", "turkey banknote"),
      ("lira", "banknot", "kuruş", "kurus", "ytl", "emisyon")),
     (("yunus emre",), ("yunus emre",)),
+    (("hasan dağı", "hasan dagi", "mount hasan"), ("hasan da", "mount hasan")),   # → 'Abu'l Hasan' minyatürü
     (("kangal", "anatolian shepherd"), ("kangal", "karabaş", "karabas", "anatolian shepherd")),
 ]
 

@@ -4,9 +4,9 @@
 
 **603 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** kuyruk boş
+**Sıradaki konular:** Dizi: Kapalıçarşı'nın Sırları → Series: Secrets of the Grand Bazaar (EN) → Dizi: Paramızın Sırları → Series: Secrets of the Turkish Lira (EN) → Dizi: Çatalhöyük'ün Sırları → Series: Secrets of Çatalhöyük (EN) → Dizi: Kangal'ın Sırları → Series: Secrets of the Kangal (EN)
 
-Zapier yükleme çağrısı (toplam): 77 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 79 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|

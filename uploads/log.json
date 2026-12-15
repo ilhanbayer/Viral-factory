@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 32,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı); 12 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P1 (vwTOTZL_TNg); 13 Ara: TR S012 B3 (8bDKBSkRTJw; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ); 14 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P2 (H_nITcSz_Ho)"
+   "uploads": 34,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı); 12 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P1 (vwTOTZL_TNg); 13 Ara: TR S012 B3 (8bDKBSkRTJw; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ); 14 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P2 (H_nITcSz_Ho); 15 Ara: TR S012 B4 (MsYvLar4SXo; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ) + 1 doğrulama hatası (eksik parametreli deneme, video yüklenmedi — güvenli tarafta sayıldı)"
   }
  },
  "uploaded": {
@@ -591,12 +591,13 @@
    "video-13-S011_dunyaya_turkiyeden_yayilanlar_part6": "QTHdbv0jtb8",
    "video-14-S012_truva_part1": "-brtYBR4TYo",
    "video-14-S012_truva_part2": "z7tEMS7b1dc",
-   "video-14-S012_truva_part3": "8bDKBSkRTJw"
+   "video-14-S012_truva_part3": "8bDKBSkRTJw",
+   "video-14-S012_truva_part4": "MsYvLar4SXo"
   },
   "zapier_pending": [
-   "S012 Truva B3-B5 + yatay",
+   "S012 Truva B5 + yatay",
    "yatay-S010_derinkuyu_urgup (uzun)",
-   "yatay-S011 (uzun)",
+   "yatay-S011 (uzun: Metricool 20 Ara)",
    "S013 Yerebatan B1-B5 + yatay"
   ],
   "stats_2026-12-01": {
@@ -617,6 +618,12 @@
    "subscribers": 53,
    "views": 40400,
    "videos": 76
+  },
+  "stats_2026-12-15": {
+   "subscribers": 53,
+   "views_8_12_ara": 131,
+   "ig_followers": 34,
+   "note": "Metricool analitiği: YouTube 8-12 Ara günlük 59/20/14/10/28 izlenme; IG Reels 8-14 Ara günlük 108-135 izlenme"
   }
  },
  "note_yon": "26 Kas: kullanıcı isteği — Shorts dikey, normal videolar gerçek yatay (yatay.yml). Eski birlestir.yml çıktıları (Tarsus TR vK2BinGNMCM, Göbekli Tepe EN VHKSKHNlxus) dikey görünümlü yayınlandı.",
@@ -656,7 +663,8 @@
   },
   "note_10_ara": "TikTok 4 Ara'dan beri bağlantısız (hata veren gönderiler kotaya sayılmıyor varsayımıyla): 11-16 Ara taslakları YALNIZ Instagram olarak taslaktan çıkarıldı (Aralık kullanımı tahmini IG 16 + TT 3 = 19/20).",
   "published_ig": {
-   "S013_part2": "https://www.instagram.com/reel/Dg5RMcSswBa/"
+   "S013_part2": "https://www.instagram.com/reel/Dg5RMcSswBa/",
+   "S013_part3": "https://www.instagram.com/reel/Dg72YlahEFd/"
   }
  },
  "quality_ok_unpublished": {
@@ -687,7 +695,11 @@
   "S026_kapalicarsi (video-54)": "B1 8,6 ('CEVAHİR BEDESTENİ'nde Şişli Cevahir gökdelenleri, '30.700 m²'de İran çarşı tavanı) · B2 8,5 ('1591 HIRSIZ'da Raffles kitap kapağı) · B3 8,6 (1954/1959'da İran çarşısı) · B4 8,0 (kanca 'KURAL'da Hong Kong not duvarı) · B5 8,4 ('SANDAL BEDESTENİ'nde tişörtlü adam) — PAYLAŞILMADI; yer adı kilidiyle yeniden üretimde",
   "S024_kiz_kulesi (video-55)": "TR/EN B4 9,0 (gün batımı gerçek kule kancası, Etty tablosu) · B5 9,0 (gerçek kule, restorasyon/harç gerçek) — S024 DİZİSİ ONAYLI (B1,B3 video-51; B2 video-53; B4,B5 video-55)",
   "S025_zeugma (video-55)": "B3 9,0 ONAYLI (AI kaçak kazı, Bowling Green binası) · B4 8,7 ('KURTARMA KAZISI'nda modern beyaz gömlekli adam portresi) — S025: B1,B2,B3,B5 onaylı; B4 araması düzeltildi, yeniden üretimde (14 Ara dispatch)",
-  "S026_kapalicarsi (video-55)": "B1 9,0 · B4 9,0 ONAYLI · B2 8,7 ('AYASOFYA' etiketinde Sultanahmet/Mavi Cami) · B3 8,6 ('1954'te İran çarşısı, çarşaflı kadın) · B5 8,7 ('KUBBELER'de İran mukarnas tavanı) — düzeltildi, yeniden üretimde (14 Ara dispatch)"
+  "S026_kapalicarsi (video-55)": "B1 9,0 · B4 9,0 ONAYLI · B2 8,7 ('AYASOFYA' etiketinde Sultanahmet/Mavi Cami) · B3 8,6 ('1954'te İran çarşısı, çarşaflı kadın) · B5 8,7 ('KUBBELER'de İran mukarnas tavanı) — düzeltildi, yeniden üretimde (14 Ara dispatch)",
+  "S026_kapalicarsi (video-57)": "TR B2 9,0 · B3 9,0 ONAYLI · B5 8,8 ('ÇEŞME'de dükkân, 'SANDAL BEDESTENİ'nde çeşme) / EN B2 9,0 · B3 8,8 · B5 8,7 — B5 (ve EN B3) sabit Commons dosyasıyla yeniden üretimde (15 Ara dispatch)",
+  "S025_zeugma (video-57)": "TR/EN B4 9,0 — S025 DİZİSİ ONAYLI (B1,B2 video-52; B5 video-53; B3 video-55; B4 video-57)",
+  "S027_para (video-56)": "B1 8,0 · B2 8,2 · B3 7,0 · B4 8,0 · B5 6,5 — PAYLAŞILMADI (Selçuk kabartmaları, inşaat, uçak, parfüm afişi); sabit dosya + zorunlu kelimeyle yeniden üretimde",
+  "S028_catalhoyuk (video-58)": "B1 8,4 (harita iğnesi Türkiye dışında) · B2 8,4 · B3 8,5 · B4 7,6 (Hasan Dağı'nda minyatür) · B5 7,8 (kancada Henry Moore heykeli) — PAYLAŞILMADI; düzeltildi, yeniden üretimde"
  },
  "note_zapier_pace": "Aralık: 7 Ara sonrası 26 çağrı / 24 gün → günde ~1 çağrı: TR YouTube ve EN dönüşümlü (EN günü: find_channel + 1-2 yükleme). Öncelik: TR Shorts sırası, sonra uzun yatay videolar (izlenme saati).",
  "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı.",

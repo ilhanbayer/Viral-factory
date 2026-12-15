@@ -11,7 +11,7 @@ dict(title="The Dog That Walks Toward Wolves 🐺 Part 1 #shorts",desc="The Kang
  thumb={"lines":["WOLVES","BEWARE"],"red":1,"photo_search":"Kangal dog"},broll=BR+["Grey wolf"],
  beats=[
  ("This dog doesn't run from wolves. It walks *toward* them.",P("Kangal dog","KANGAL"),"hit"),
- ("It's named after *Kangal*, a district in Sivas, Türkiye.",MAP(pins=PIN,x=["Sivas"],fill=["Sivas"],title="SIVAS",sub="TÜRKİYE"),"riser"),
+ ("It's named after *Kangal*, a district in Sivas, Türkiye.",MAP(pins=PIN,fill=["Sivas"],title="SIVAS",sub="TÜRKİYE"),"riser"),
  ("Males can stand *80 centimeters* at the shoulder.",NU("80","CENTIMETERS")),
  ("And weigh up to *60 kilos*, about 130 pounds.",DOC("RECORD","MALE KANGAL","60","KILOS",sub="130 POUNDS")),
  ("That dark mask gave it a nickname: Karabaş, or *black head*.",P("Kangal dog head","THE BLACK MASK")),
