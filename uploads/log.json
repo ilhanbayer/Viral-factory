@@ -311,14 +311,15 @@
    ]
   },
   "video-13-S011_dunyaya_turkiyeden_yayilanlar_full": {
-   "post_id": 443321689,
-   "at": "2026-12-02T15:00+03:00",
+   "post_id": 469540554,
+   "at": "2026-12-20T15:00+03:00",
    "networks": [
     "youtube"
    ],
    "type": "video",
    "media": "yatay-S011_dunyaya_turkiyeden_yayilanlar",
-   "format": "yatay 1920x1080"
+   "format": "yatay 1920x1080",
+   "status": "15 Ara: taslaktan çıkarıldı, zamanlandı (Aralık kotası tahmini 20/20; ffprobe 1920x1080 ✔)"
   },
   "video-14-S012_truva_part1": {
    "post_id": 444416680,
