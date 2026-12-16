@@ -86,9 +86,16 @@ def shot_frame(bd, W, H, t, dur, seed):
     z0, z1 = (1.0, 1.14) if zin else (1.14, 1.0)
     z = z0 + (z1 - z0) * (0.5 - 0.5 * math.cos(math.pi * p))
     ax, ay = rng.uniform(-1, 1), rng.uniform(-1, 1)
-    cw, ch = ww / z / 1.25 * 1.0, hh / z / 1.25
-    cx = ww / 2 + ax * (ww - cw) * 0.45 * (p - 0.5) * 2
-    cy = hh / 2 + ay * (hh - ch) * 0.45 * (p - 0.5) * 2
+    # 16 Ara DÜZELTME: kadraj eskiden fotoğrafın KENDİ oranında (ör. 3:2) alınıp 9:16 ekrana geriliyordu; insanlar,
+    # hayvanlar ve yapılar yatayda ~2,5 kat sıkışık/uzun görünüyordu. Kadraj artık her zaman ekran oranında (W:H).
+    base_h = min(hh, ww * H / W) / 1.12
+    ch = base_h / z
+    cw = ch * W / H
+    rx = min((ww - cw) / 2, cw * 0.28)     # geniş fotoğrafta belirgin yatay kaydırma: konunun tamamı kadrajdan geçer
+    ry = min((hh - ch) / 2, ch * 0.07)
+    ax = math.copysign(0.55 + 0.45 * abs(ax), ax)
+    cx = ww / 2 + ax * rx * (p - 0.5) * 2
+    cy = hh / 2 + ay * ry * (p - 0.5) * 2
     tilt = (rng.uniform(0.02, 0.05) * (1 if rng.random() < 0.5 else -1)) * math.sin(math.pi * p)
     x0, y0, x1, y1 = cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2
     dx = tilt * cw

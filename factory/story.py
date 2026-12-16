@@ -482,7 +482,10 @@ def draw_visual(img, show, t, dur, cx, cy, u):
         icon(d, show.get("name", "question"), cx, cy + bob, 560 * u * (0.92 + 0.08 * eo(t / 0.4)) * (1 + 0.02 * math.sin(t * 3)),
              t, txt, red)
         if show.get("label"):
-            d.text((cx, cy + 420 * u), up(show["label"]), font=F(70 * u, 800), fill=org, anchor="mm")
+            lab_, sz_ = up(show["label"]), 70 * u   # 16 Ara: uzun EN etiketi ('FOLLOW · TURN ON NOTIFICATIONS') kenardan taşıyordu
+            while sz_ > 30 * u and F(sz_, 800).getlength(lab_) > 860 * u:
+                sz_ -= 2 * u
+            d.text((cx, cy + 420 * u), lab_, font=F(sz_, 800), fill=org, anchor="mm")
 
     elif typ == "quote":
         d.text((cx, cy - 260 * u), "“", font=F(300 * u, 900), fill=red, anchor="mm")

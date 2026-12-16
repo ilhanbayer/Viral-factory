@@ -344,6 +344,7 @@ def _strip_html(s):
 
 
 USED_TITLES = set()
+LOOSE = {}   # 16 Ara: gevşetilen arama → atılan kelimeler ('mud brick house' → 'mud' → çamurda domuz fotoğrafı)
 
 
 def _commons_search(query):
@@ -374,6 +375,7 @@ def _commons_search(query):
         if len([t for t in res if t not in USED_TITLES]) >= 1:
             if len(tried) > 1:
                 print("  [commons] gevşetilmiş arama:", qq)
+                LOOSE[query.lower()] = [w.lower() for w in query.split()[len(words):]] if len(words) == 1 else []
             return res
         if len(words) <= 1:
             break
@@ -601,6 +603,10 @@ PLACE_ANCHORS = [
      ("lira", "banknot", "kuruş", "kurus", "ytl", "emisyon")),
     (("yunus emre",), ("yunus emre",)),
     (("hasan dağı", "hasan dagi", "mount hasan"), ("hasan da", "mount hasan")),   # → 'Abu'l Hasan' minyatürü
+    # 16 Ara: 'St. Nicholas Church Demre' → İngiltere'deki köy kilisesi 'AZİZ NİKOLAOS KİLİSESİ' etiketiyle çıkmıştı
+    (("demre", "myra"), ("demre", "myra", "kale antalya")),
+    (("patara",), ("patara",)),
+    (("basilica di san nicola", "bari italy"), ("bari", "san nicola")),
     (("kangal", "anatolian shepherd"), ("kangal", "karabaş", "karabas", "anatolian shepherd")),
 ]
 
@@ -617,6 +623,11 @@ def _anchor_penalty(query, title):
     for trig, aliases in PLACE_ANCHORS:
         if any(w in q for w in trig):
             return 0 if any(a.replace("_", " ") in t for a in aliases) else -7
+    # 16 Ara: tek kelimeye kadar gevşeyen aramada dosya adı atılan kelimelerden en az birini taşımalı
+    # ('Montana mountains' → 'Montana' → Hooded mountain tanager kuşu; 'Goats Namibia' → Laos'ta keçi)
+    drop = [w for w in LOOSE.get(q, []) if len(w) >= 4 and w not in GENERIC_WORDS]
+    if drop and not any(w.rstrip("s")[:6] in t for w in drop):
+        return -7
     return 0
 
 

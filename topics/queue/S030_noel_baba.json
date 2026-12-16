@@ -1,0 +1,800 @@
+{
+ "id": "S030_noel_baba",
+ "format": "story",
+ "title": "Dizi: Noel Baba'nın Gerçek Hikâyesi",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "St. Nicholas Church Demre",
+  "Myra rock tombs",
+  "Saint Nicholas icon"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Noel Baba Kuzey Kutbu'ndan değil, *Antalya'dan*!",
+     "show": {
+      "type": "photo",
+      "search": "Saint Nicholas icon",
+      "label": "AZİZ NİKOLAOS",
+      "extra": 2,
+      "commons": "Saint Nicholas icon (2024-02-06).jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Gerçek adı *Nikolaos*. Yaklaşık 1.700 yıl önce yaşadı.",
+     "show": {
+      "type": "number",
+      "value": "1.700",
+      "label": "YIL ÖNCE"
+     }
+    },
+    {
+     "say": "Bugünkü Antalya'da, *Patara'da* doğdu.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         29.32,
+         36.26
+        ],
+        "label": "Patara"
+       },
+       {
+        "at": [
+         29.99,
+         36.24
+        ],
+        "label": "Demre · Myra"
+       }
+      ],
+      "fill": [
+       "Antalya"
+      ],
+      "title": "ANTALYA"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Ren geyiği yok; *deniz, kum* ve portakal ağaçları var.",
+     "show": {
+      "type": "photo",
+      "search": "Patara beach Turkey",
+      "label": "PATARA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sonra *Myra'nın* piskoposu oldu.",
+     "show": {
+      "type": "photo",
+      "search": "Ancient Myra city 4th century",
+      "label": "MYRA",
+      "extra": 2,
+      "ai": "ancient Lycian port city of Myra in the 4th century, Roman theatre and stone houses below cliffs carved with rock tombs, people in tunics on a street, bright daylight, realistic documentary reconstruction, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Myra, bugünkü *Demre*: kayalara oyulmuş mezarlarıyla ünlü.",
+     "show": {
+      "type": "photo",
+      "search": "Myra rock tombs",
+      "label": "MYRA KAYA MEZARLARI",
+      "extra": 2,
+      "commons": "Myra Rock Tombs.jpg"
+     }
+    },
+    {
+     "say": "Annesini babasını *genç yaşta* kaybetti.",
+     "show": {
+      "type": "photo",
+      "search": "Saint Nicholas icon",
+      "label": "AZİZ NİKOLAOS",
+      "extra": 2,
+      "commons": "Icon of Saint Nicholas, Saint Nicholas' church in Brașov.jpg"
+     }
+    },
+    {
+     "say": "Anlatılana göre mirasını *yoksullara* dağıttı.",
+     "show": {
+      "type": "sign",
+      "text": "YOKSULLARA",
+      "style": "brown",
+      "tag": "MİRASI"
+     }
+    },
+    {
+     "say": "Ölüm tarihi: *6 Aralık 343*.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "AZİZ NİKOLAOS",
+      "value": "343",
+      "unit": "6 ARALIK",
+      "sub": "MYRA"
+     }
+    },
+    {
+     "say": "Avrupa'da çocuklar hâlâ *6 Aralık'ta* hediye bekliyor.",
+     "show": {
+      "type": "photo",
+      "search": "St. Nicholas Church Demre",
+      "label": "DEMRE · KİLİSESİ",
+      "extra": 2,
+      "commons": "St. Nicholas Church, Demre 5509.jpg"
+     }
+    },
+    {
+     "say": "Peki hediye işi *nereden* çıktı?",
+     "show": {
+      "type": "qmark",
+      "word": "HEDİYE?"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: gece gelen *altın keseleri*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "ALTIN",
+       "KESELERİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "NOEL BABA",
+     "ANTALYALI"
+    ],
+    "red": 1,
+    "photo_search": "Saint Nicholas icon"
+   },
+   "broll": [
+    "St. Nicholas Church Demre",
+    "Myra rock tombs",
+    "Myra theatre Demre",
+    "Saint Nicholas icon",
+    "Patara beach Turkey"
+   ],
+   "publish": {
+    "title": "Noel Baba Kuzey Kutbu'ndan Değil! 🎅 Bölüm 1 #shorts",
+    "description": "Noel Baba'nın ilham kaynağı Aziz Nikolaos, bugünkü Antalya sınırlarındaki Patara'da doğdu (yaklaşık 270-280) ve Myra'da, yani bugünkü Demre'de piskoposluk yaptı. Birçok kaynağa göre 6 Aralık 343'te öldü.\n\nKaynak: Oxford Üniversitesi, Daily Sabah/AA, Euronews, Biography.com, TheCollector, Wikipedia (Aziz Nikolaos Kilisesi).\n\nDizi: Noel Baba'nın Gerçek Hikâyesi — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#noelbaba",
+     "#antalya",
+     "#demre",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Noel çorabı, bir gece atılan *altın* yüzünden var.",
+     "show": {
+      "type": "photo",
+      "search": "Christmas stocking fireplace gold",
+      "label": "NOEL ÇORABI",
+      "extra": 2,
+      "ai": "woolen stockings hanging to dry by a stone fireplace in an old house, a few gold coins spilling out of one stocking, warm firelight, realistic documentary photograph, no people, no text",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Efsane *Myra'da*, yoksul bir evde başlıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Myra ruins Demre",
+      "label": "MYRA · DEMRE",
+      "extra": 2,
+      "commons": "Myra Rock tombs south side in 2012 5583.jpg"
+     }
+    },
+    {
+     "say": "Bir babanın *üç kızı* vardı ama çeyiz parası yoktu.",
+     "show": {
+      "type": "photo",
+      "search": "poor father three daughters",
+      "label": "ÜÇ KIZ KARDEŞ",
+      "extra": 2,
+      "ai": "interior of a humble Roman-era stone house in Lycia, a worried father and his three grown daughters in modest long robes sitting around an oil lamp at a wooden table, warm light, clearly lit, realistic documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "O dönemde bu, kızların *satılması* demek olabilirdi.",
+     "show": {
+      "type": "tape",
+      "text": "ÇEYİZ YOK · ÇEYİZ YOK"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Bir gece biri *gizlice* bir kese altın bıraktı.",
+     "show": {
+      "type": "photo",
+      "search": "Saint Nicholas dowry gold window",
+      "label": "GECE YARISI",
+      "extra": 2,
+      "ai": "4th century Anatolia at night, a bearded bishop in a simple dark wool cloak and hood quietly dropping a small leather pouch of gold coins through the open window of a humble stone house, moonlight and warm lamp glow from inside, clearly lit, realistic documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Sonra bir kese daha. Toplam *üç kese*.",
+     "show": {
+      "type": "number",
+      "value": "3",
+      "label": "KESE ALTIN"
+     }
+    },
+    {
+     "say": "Gizemli kişi *Nikolaos'tu*.",
+     "show": {
+      "type": "photo",
+      "search": "Saint Nicholas dowry painting",
+      "label": "AZİZ NİKOLAOS",
+      "extra": 2,
+      "must": [
+       "nichol",
+       "nicol",
+       "nikol"
+      ]
+     }
+    },
+    {
+     "say": "Bir anlatıma göre altınlar, kuruyan *çorapların* içine düştü.",
+     "show": {
+      "type": "sign",
+      "text": "ÇORAP",
+      "style": "blue",
+      "tag": "EFSANE"
+     }
+    },
+    {
+     "say": "Gece, gizli hediye, çorap: *tanıdık* geldi mi?",
+     "show": {
+      "type": "split",
+      "top": "NİKOLAOS",
+      "bottom": "NOEL BABA",
+      "badge": "AYNI MI?"
+     }
+    },
+    {
+     "say": "Bugün kilisesi hâlâ *Demre'de* duruyor.",
+     "show": {
+      "type": "photo",
+      "search": "St. Nicholas Church Demre",
+      "label": "DEMRE · ANTALYA",
+      "extra": 2,
+      "commons": "St Nicholas Church Demre 024.jpg"
+     }
+    },
+    {
+     "say": "Ama mezarı *boş*: kemikleri çalındı!",
+     "show": {
+      "type": "title",
+      "lines": [
+       "KEMİKLERİ",
+       "ÇALINDI!"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Bölüm 3'te anlatıyorum. *Takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "3 KESE",
+     "ALTIN"
+    ],
+    "red": 1,
+    "photo_search": "Saint Nicholas icon"
+   },
+   "broll": [
+    "St. Nicholas Church Demre",
+    "Myra rock tombs",
+    "Myra theatre Demre",
+    "Saint Nicholas icon",
+    "Christmas stockings fireplace"
+   ],
+   "publish": {
+    "title": "Noel Çorabının Sırrı: 3 Kese Altın 💰 Bölüm 2 #shorts",
+    "description": "Efsaneye göre Nikolaos, çeyizi olmayan üç kız kardeşin evine geceleri gizlice altın bıraktı. Bir anlatıma göre altınlar ocak başında kuruyan çoraplara düştü; Noel çorabı geleneği buna bağlanıyor.\n\nKaynak: Oxford Üniversitesi, Daily Sabah/AA, Euronews, Biography.com, TheCollector, Wikipedia (Aziz Nikolaos Kilisesi).\n\nDizi: Noel Baba'nın Gerçek Hikâyesi — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#noelbaba",
+     "#antalya",
+     "#demre",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Noel Baba'nın kemikleri *Türkiye'den çalındı*.",
+     "show": {
+      "type": "photo",
+      "search": "St. Nicholas Church Demre",
+      "label": "DEMRE · KİLİSE",
+      "extra": 2,
+      "commons": "St Nicholas Church Demre 039.jpg"
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yıl *1087*. İtalyan denizciler Myra'ya geldi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "MYRA BASKINI",
+      "value": "1087",
+      "unit": "YILI",
+      "sub": "BARİLİ DENİZCİLER"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Mezarı kırıp kemikleri *gemiye* taşıdılar.",
+     "show": {
+      "type": "photo",
+      "search": "sailors tomb church 11th century",
+      "label": "MEZAR AÇILIYOR",
+      "extra": 2,
+      "ai": "11th century sailors with torches and iron hammers breaking open a marble tomb inside a dim Byzantine stone church, dramatic but clearly lit, realistic documentary reenactment, faces not in close-up",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Rota: Akdeniz üzerinden *Bari*.",
+     "show": {
+      "type": "photo",
+      "search": "medieval ship sailors relics",
+      "label": "BARİ'YE DOĞRU",
+      "extra": 2,
+      "ai": "11th century Italian sailors on a wooden merchant ship at dawn carrying a small wooden chest wrapped in cloth on deck, Mediterranean coast behind, realistic documentary reenactment, faces not in close-up",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Bugün çoğu Bari'deki *San Nicola* Bazilikası'nda.",
+     "show": {
+      "type": "photo",
+      "search": "Basilica di San Nicola Bari Italy",
+      "label": "BARİ · İTALYA",
+      "extra": 2,
+      "must": [
+       "san nicola",
+       "bari"
+      ]
+     }
+    },
+    {
+     "say": "Ama *Venedik'te* de 500 kadar parça var!",
+     "show": {
+      "type": "number",
+      "value": "500",
+      "label": "KEMİK PARÇASI"
+     }
+    },
+    {
+     "say": "Oxford, ona ait olduğu söylenen bir *kemiği* inceledi.",
+     "show": {
+      "type": "photo",
+      "search": "bone laboratory sample",
+      "label": "OXFORD TESTİ",
+      "extra": 2,
+      "ai": "close-up of gloved hands taking a tiny sample from a small ancient bone fragment in a modern laboratory, bright clean light, realistic documentary photograph, no faces, no text",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Sonuç: kemik tam *4. yüzyıldan*. Yani onun çağından.",
+     "show": {
+      "type": "sign",
+      "text": "4. YÜZYIL",
+      "style": "blue",
+      "tag": "KARBON TESTİ"
+     }
+    },
+    {
+     "say": "Bu *kanıt değil*, ama çürütmüyor da.",
+     "show": {
+      "type": "split",
+      "top": "KANIT DEĞİL",
+      "bottom": "İMKÂNSIZ DEĞİL",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Bari, Venedik... peki *asıl mezar* nerede?",
+     "show": {
+      "type": "qmark",
+      "word": "MEZAR?"
+     }
+    },
+    {
+     "say": "Bölüm 4'te: *2024'te* Demre'de bulunan lahit!",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "BULUNAN",
+       "LAHİT"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KEMİKLER",
+     "ÇALINDI"
+    ],
+    "red": 1,
+    "photo_search": "Basilica San Nicola Bari"
+   },
+   "broll": [
+    "Basilica di San Nicola Bari Italy",
+    "St. Nicholas Church Demre",
+    "Saint Nicholas icon",
+    "Bari old town"
+   ],
+   "publish": {
+    "title": "Noel Baba'nın Kemikleri Çalındı 🦴 Bölüm 3 #shorts",
+    "description": "1087'de İtalyan denizciler Nikolaos'un kalıntılarını Myra'dan alıp Bari'ye götürdü. Venedik'teki San Nicolò al Lido Kilisesi'nde de 500 kadar kemik parçası var. Oxford Üniversitesi, aziz ile ilişkilendirilen bir leğen kemiği parçasını 4. yüzyıla tarihledi; bu, kemiğin ona ait olduğunu kanıtlamaz ama çürütmez de.\n\nKaynak: Oxford Üniversitesi, Daily Sabah/AA, Euronews, Biography.com, TheCollector, Wikipedia (Aziz Nikolaos Kilisesi).\n\nDizi: Noel Baba'nın Gerçek Hikâyesi — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#noelbaba",
+     "#antalya",
+     "#demre",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Demre'de *Noel Baba'nın mezarı* bulunmuş olabilir.",
+     "show": {
+      "type": "photo",
+      "search": "limestone sarcophagus excavation",
+      "label": "GİZEMLİ LAHİT",
+      "extra": 2,
+      "ai": "archaeologists' brushes and trowels around a partly exposed ancient limestone sarcophagus with a gabled lid in a deep excavation trench, bright daylight, realistic documentary photograph, hands only, no faces, no text",
+      "ai_first": true
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yer: *Aziz Nikolaos Kilisesi*, Demre.",
+     "show": {
+      "type": "photo",
+      "search": "St. Nicholas Church Demre",
+      "label": "AZİZ NİKOLAOS KİLİSESİ",
+      "extra": 2,
+      "commons": "Myra Saint Nicolas church exterior east side 7413.jpg"
+     }
+    },
+    {
+     "say": "Bu kilise yüzyıllarca *toprağın altında* kaldı.",
+     "show": {
+      "type": "photo",
+      "search": "church buried silt",
+      "label": "TOPRAĞA GÖMÜLÜ",
+      "extra": 2,
+      "ai": "an old Byzantine stone church half buried in river silt and mud on a coastal plain with orange trees, only the upper walls visible, 19th century, realistic documentary photograph, bright daylight, no people",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Seller onu *çamurla* doldurmuştu.",
+     "show": {
+      "type": "tape",
+      "text": "SEL · ÇAMUR"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Kazılar *1989'dan* beri sürüyor.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "DEMRE KAZISI",
+      "value": "1989",
+      "unit": "BAŞLANGIÇ",
+      "sub": "AA"
+     }
+    },
+    {
+     "say": "Ve *Aralık 2024*: kireçtaşından bir lahit!",
+     "show": {
+      "type": "sign",
+      "text": "ARALIK 2024",
+      "style": "brown",
+      "tag": "KEŞİF"
+     }
+    },
+    {
+     "say": "Kapağı yaklaşık *2 metre*.",
+     "show": {
+      "type": "number",
+      "value": "2",
+      "label": "METRE KAPAK"
+     }
+    },
+    {
+     "say": "İçinde kim var? Ekip, konuşmak için *erken* dedi.",
+     "show": {
+      "type": "photo",
+      "search": "St. Nicholas Church Demre",
+      "label": "DEMRE · ANTALYA",
+      "extra": 2,
+      "commons": "Church Of St Nicholas Of Myra April 2018 01.jpg"
+     }
+    },
+    {
+     "say": "Aradıkları şey: üzerinde *isim yazan* bir taş.",
+     "show": {
+      "type": "qmark",
+      "word": "İSİM?"
+     }
+    },
+    {
+     "say": "Yani şimdilik bu bir *ihtimal*, kanıt değil.",
+     "show": {
+      "type": "split",
+      "top": "ONUN MEZARI",
+      "bottom": "BAŞKASININ",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Bölüm 5'te: bu piskopos nasıl *kırmızı giyen* dede oldu?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "KIRMIZI",
+       "KIYAFET"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KİMİN",
+     "LAHDİ?"
+    ],
+    "red": 1,
+    "photo_search": "St. Nicholas Church Demre"
+   },
+   "broll": [
+    "St. Nicholas Church Demre",
+    "Myra rock tombs",
+    "St Nicholas Church Myra fresco",
+    "Demre"
+   ],
+   "publish": {
+    "title": "Demre'de Bulunan Gizemli Lahit ⚱️ Bölüm 4 #shorts",
+    "description": "Aralık 2024'te Doç. Dr. Ebru Fatma Fındık başkanlığındaki ekip, Demre'deki Aziz Nikolaos Kilisesi'nin iki katlı ek yapısında kireçtaşı bir lahit bulduğunu duyurdu. Kapağı yaklaşık 2 metre. Kime ait olduğu haberlerin yayımlandığı tarihte bilinmiyordu; ekip kesin konuşmak için erken olduğunu söyledi. Kilisede kazılar 1989'dan beri sürüyor.\n\nKaynak: Oxford Üniversitesi, Daily Sabah/AA, Euronews, Biography.com, TheCollector, Wikipedia (Aziz Nikolaos Kilisesi).\n\nDizi: Noel Baba'nın Gerçek Hikâyesi — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#noelbaba",
+     "#antalya",
+     "#demre",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Kırmızı kıyafeti *Coca-Cola* icat etmedi!",
+     "show": {
+      "type": "photo",
+      "search": "Thomas Nast Santa Claus",
+      "label": "NAST'IN NOEL BABASI",
+      "extra": 2,
+      "must": [
+       "nast",
+       "santa claus"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Demreli Nikolaos'un adı Hollanda'da *Sinterklaas* oldu.",
+     "show": {
+      "type": "photo",
+      "search": "Sinterklaas Amsterdam",
+      "label": "SİNTERKLAAS",
+      "extra": 2,
+      "must": [
+       "sinterklaas"
+      ]
+     }
+    },
+    {
+     "say": "Hollandalılar onu *Amerika'ya* götürdü.",
+     "show": {
+      "type": "photo",
+      "search": "New Amsterdam Dutch colony",
+      "label": "YENİ AMSTERDAM",
+      "extra": 2,
+      "ai": "17th century Dutch settlers' harbour town in America in winter, wooden gabled houses, people in dark cloaks walking in snow, a sailing ship at the dock, bright daylight, realistic documentary reconstruction, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Sinterklaas, zamanla *Santa Claus* oldu.",
+     "show": {
+      "type": "split",
+      "top": "SINTERKLAAS",
+      "bottom": "SANTA CLAUS",
+      "badge": "AYNI KİŞİ"
+     }
+    },
+    {
+     "say": "*1823'te* bir şiir ona uçan ren geyiklerini verdi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "ÜNLÜ ŞİİR",
+      "value": "1823",
+      "unit": "YILI",
+      "sub": "C. C. MOORE"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Kızak, baca, *gece yarısı*: hepsi o şiirden.",
+     "show": {
+      "type": "photo",
+      "search": "flying sleigh reindeer night",
+      "label": "KIZAK VE GEYİKLER",
+      "extra": 2,
+      "ai": "snowy night village with stone chimneys, a wooden sleigh pulled by eight reindeer flying across a full moon, 1820s engraving come to life, realistic cinematic illustration, no text",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "*1881'de* çizer Thomas Nast ona kırmızı, kürklü kıyafeti çizdi.",
+     "show": {
+      "type": "photo",
+      "search": "Thomas Nast Merry Old Santa Claus",
+      "label": "THOMAS NAST · 1881",
+      "extra": 2,
+      "must": [
+       "nast",
+       "santa claus"
+      ]
+     }
+    },
+    {
+     "say": "Coca-Cola reklamları ise *1930'larda* geldi.",
+     "show": {
+      "type": "sign",
+      "text": "1930'LAR",
+      "style": "blue",
+      "tag": "REKLAMLAR"
+     }
+    },
+    {
+     "say": "Yani *50 yıl* sonra!",
+     "show": {
+      "type": "number",
+      "value": "50",
+      "label": "YIL SONRA"
+     }
+    },
+    {
+     "say": "Ama hikâyenin başladığı yer hiç değişmedi: *Demre*.",
+     "show": {
+      "type": "photo",
+      "search": "St. Nicholas Church Demre",
+      "label": "DEMRE · ANTALYA",
+      "extra": 2,
+      "commons": "St. Nicholas Church, Demre 5509.jpg"
+     }
+    },
+    {
+     "say": "Sence dünya bunu *biliyor mu*? Yorumlara yaz!",
+     "show": {
+      "type": "split",
+      "top": "BİLİYOR",
+      "bottom": "BİLMİYOR",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Dizinin sonu! Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "KIRMIZIYI",
+     "KİM GİYDİRDİ?"
+    ],
+    "red": 1,
+    "photo_search": "Thomas Nast Santa Claus"
+   },
+   "broll": [
+    "Thomas Nast Santa Claus",
+    "Sinterklaas",
+    "Saint Nicholas icon",
+    "St. Nicholas Church Demre"
+   ],
+   "publish": {
+    "title": "Noel Baba'yı Coca-Cola mı Yarattı? 🎅 Bölüm 5 #shorts",
+    "description": "Hollandalı göçmenlerin Sinterklaas'ı Amerika'da Santa Claus'a dönüştü. 1823 tarihli 'A Visit from St. Nicholas' şiiri kızağı ve ren geyiklerini, Thomas Nast'ın 1881 çizimi kırmızı, kürklü kıyafeti yaygınlaştırdı. Coca-Cola reklamları ise 1930'larda geldi; yani görünümü icat etmedi, yaygınlaştırdı.\n\nKaynak: Oxford Üniversitesi, Daily Sabah/AA, Euronews, Biography.com, TheCollector, Wikipedia (Aziz Nikolaos Kilisesi).\n\nDizi: Noel Baba'nın Gerçek Hikâyesi — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#noelbaba",
+     "#antalya",
+     "#demre",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}
