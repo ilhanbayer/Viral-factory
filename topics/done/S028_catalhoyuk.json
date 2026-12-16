@@ -80,7 +80,7 @@
       "search": "Catalhoyuk village reconstruction",
       "label": "İLK ÇİFTÇİLER",
       "extra": 2,
-      "ai": "aerial view of Neolithic Catalhoyuk around 7000 BC on a flat green plain in central Anatolia: hundreds of mud-brick houses packed wall to wall with flat roofs and no streets, wooden ladders sticking out of roof holes, people walking on the rooftops, smoke from hearths, a distant twin-peaked volcano on the horizon, realistic documentary reenactment, faces small",
+      "ai": "early farmers in simple woven tunics harvesting golden wheat with stone sickles in a field, behind them a Neolithic town of flat-roofed mud-brick houses joined wall to wall, bright daylight, realistic documentary reconstruction, faces small",
       "ai_first": true
      }
     },
@@ -222,7 +222,9 @@
       "type": "photo",
       "search": "Catalhoyuk house interior oven",
       "label": "OCAK",
-      "extra": 2
+      "extra": 2,
+      "ai": "clay domed oven with a glowing fire inside a white plastered Neolithic mud-brick room, smoke rising towards a square hole in the flat roof, sunlight beam, bright enough to see clearly, realistic documentary photograph, no people",
+      "ai_first": true
      }
     },
     {
@@ -232,7 +234,7 @@
       "search": "Neolithic rooftops village",
       "label": "ÇATI SOKAKLARI",
       "extra": 2,
-      "ai": "Neolithic villagers in simple woven clothing working on the flat mud roofs of Catalhoyuk, grinding grain and drying reeds, ladders leading down into houses, wide plain behind, morning light, realistic documentary reenactment, faces small",
+      "ai": "view across a Neolithic settlement made only of square flat-roofed mud-brick houses joined wall to wall, people in simple woven tunics walking and working on the flat mud roofs, short wooden ladders sticking out of square roof holes, dry plain behind, bright morning sun, realistic documentary reconstruction, no pitched roofs, no wooden houses, faces small",
       "ai_first": true
      }
     },
@@ -242,7 +244,8 @@
       "type": "photo",
       "search": "mud brick Catalhoyuk wall",
       "label": "KERPİÇ",
-      "extra": 2
+      "extra": 2,
+      "commons": "Çatalhöyük, 7400 BC, Konya, Turkey - UNESCO World Heritage Site, 08.jpg"
      }
     },
     {
@@ -251,7 +254,8 @@
       "type": "photo",
       "search": "Catalhoyuk house platforms interior",
       "label": "SEKİLER",
-      "extra": 2
+      "extra": 2,
+      "commons": "Museum of Anatolian Civilizations Çatalhöyük reconstructed room in 2011 03.jpg"
      }
     },
     {
@@ -260,7 +264,8 @@
       "type": "photo",
       "search": "Catalhoyuk wall painting red",
       "label": "DUVAR RESMİ",
-      "extra": 2
+      "extra": 2,
+      "commons": "Museum of Anatolian Civilizations Çatalhöyük mural Scene of bull All in 2014 01.jpg"
      }
     },
     {
@@ -304,7 +309,7 @@
     "Catalhoyuk house",
     "Catalhoyuk replica house",
     "Çatalhöyük",
-    "mud brick house"
+    "Catalhoyuk excavation"
    ],
    "publish": {
     "title": "Sokaksız Şehir: Evlere Çatıdan Girilirdi 🪜 Bölüm 2 #shorts",
@@ -337,7 +342,8 @@
       "type": "photo",
       "search": "Catalhoyuk house floor excavation",
       "label": "TABAN ALTI",
-      "extra": 2
+      "extra": 2,
+      "commons": "Çatalhöyük, 7400 BC, Konya, Turkey - UNESCO World Heritage Site, 02.jpg"
      }
     },
     {
@@ -346,7 +352,8 @@
       "type": "photo",
       "search": "Catalhoyuk house platforms",
       "label": "SEKİLER",
-      "extra": 2
+      "extra": 2,
+      "commons": "Museum of Anatolian Civilizations Çatalhöyük reconstructed room in 2011 05.jpg"
      }
     },
     {

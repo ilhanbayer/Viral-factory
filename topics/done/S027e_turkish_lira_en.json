@@ -56,7 +56,7 @@
       "search": "money stack market 1990s",
       "label": "MILLIONS",
       "extra": 2,
-      "ai": "1990s Turkey street market, a man's hands paying a vendor with a thick stack of old paper banknotes held by a rubber band, fruit stall, warm film photograph look, realistic documentary photo, faces not visible, no logos",
+      "ai": "bright sunny open-air market in 1990s Turkey, close-up of hands counting a very thick stack of worn paper banknotes over crates of tomatoes and oranges, bright daylight, vivid colours, realistic documentary photograph, hands only, no faces, no logos",
       "ai_first": true
      }
     },
@@ -407,11 +407,8 @@
       "search": "ship anchor",
       "label": "ANCHOR",
       "extra": 2,
-      "commons": "Ancla, Anchor Bay, Malta, Malta, 2021-08-24, DD 12.jpg",
-      "must": [
-       "anchor",
-       "ancla"
-      ]
+      "ai": "large old iron ship anchor standing upright on a sunny harbour quay, blue sea and white boats behind, the anchor fills the frame, bright daylight, realistic documentary photograph, no people, no text",
+      "ai_first": true
      }
     },
     {
@@ -454,7 +451,9 @@
       "type": "photo",
       "search": "computer keyboard keys closeup",
       "label": "ALTGR + T",
-      "extra": 2
+      "extra": 2,
+      "ai": "macro photograph of a finger pressing a key on a white computer keyboard, bright daylight on a clean desk, sharp focus, realistic photograph, no logos, no readable text",
+      "ai_first": true
      }
     },
     {
@@ -563,7 +562,7 @@
       "search": "market money paying 1990s",
       "label": "STACKS OF CASH",
       "extra": 2,
-      "ai": "1990s Turkey street market, a man's hands paying a vendor with a thick stack of old paper banknotes held by a rubber band, fruit stall, warm film photograph look, realistic documentary photo, faces not visible, no logos",
+      "ai": "bright sunny open-air market in 1990s Turkey, close-up of hands counting a very thick stack of worn paper banknotes over crates of tomatoes and oranges, bright daylight, vivid colours, realistic documentary photograph, hands only, no faces, no logos",
       "ai_first": true
      }
     },
@@ -574,13 +573,8 @@
       "search": "Cumhuriyet altını",
       "label": "GOLD COIN",
       "extra": 2,
-      "must": [
-       "cumhuriyet alt",
-       "ata alt",
-       "republic gold",
-       "çeyrek"
-      ],
-      "ai": "close-up of a few shiny plain gold coins on dark red velvet in a jeweller shop window, warm light, realistic documentary photograph, no people, no readable text, no logos"
+      "ai": "macro photograph of five large shiny round gold coins lying on red velvet, the coins fill the frame, bright golden light, sharp focus, realistic documentary photograph, no people, no readable text, no logos",
+      "ai_first": true
      }
     },
     {
@@ -590,7 +584,7 @@
       "search": "bank counter exchange money",
       "label": "THE SWAP · 2005",
       "extra": 2,
-      "ai": "January 2005 bank counter in Turkey, a teller's hands exchanging a pile of old high-denomination paper banknotes for a few new crisp banknotes and coins, realistic documentary photograph, faces not visible, no logos",
+      "ai": "bright modern bank counter in 2005, close-up of hands pushing a big pile of old worn paper banknotes across the counter and receiving a few new banknotes and shiny coins, bright white light, realistic documentary photograph, hands only, no faces, no logos",
       "ai_first": true
      },
      "sfx": "riser"

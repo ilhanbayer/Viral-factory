@@ -25,7 +25,8 @@
       "type": "photo",
       "search": "Kangal dog",
       "label": "KANGAL",
-      "extra": 2
+      "extra": 2,
+      "commons": "Kangal Shepherd Dog front profile.jpg"
      },
      "sfx": "hit"
     },
@@ -72,7 +73,8 @@
       "type": "photo",
       "search": "Kangal dog head",
       "label": "KARABAŞ",
-      "extra": 2
+      "extra": 2,
+      "commons": "Kangal dog facial expression.jpg"
      }
     },
     {
@@ -81,7 +83,8 @@
       "type": "photo",
       "search": "Kangal dog standing",
       "label": "ÇİFT KAT KÜRK",
-      "extra": 2
+      "extra": 2,
+      "commons": "Kangal Shepherd Dog side profile.jpg"
      }
     },
     {
@@ -90,7 +93,8 @@
       "type": "photo",
       "search": "Kangal dog sheep",
       "label": "SÜRÜNÜN YANINDA",
-      "extra": 2
+      "extra": 2,
+      "commons": "Kangal in the Anatolian Plains.jpg"
      }
     },
     {
@@ -180,7 +184,9 @@
       "type": "photo",
       "search": "Kangal collar",
       "label": "ÇİVİLİ TASMA",
-      "extra": 2
+      "extra": 2,
+      "ai": "portrait of a big fawn Kangal shepherd dog with black muzzle and black ears wearing a thick iron collar with long sharp metal spikes around its neck, Anatolian steppe and sheep behind, bright daylight, realistic documentary photograph, sharp focus on the spiked collar, no people, no text",
+      "ai_first": true
      },
      "sfx": "hit"
     },
@@ -210,7 +216,8 @@
       "type": "photo",
       "search": "Kangal puppy",
       "label": "YAVRU KANGAL",
-      "extra": 2
+      "extra": 2,
+      "commons": "Kangal puppies.jpg"
      },
      "sfx": "riser"
     },
@@ -221,7 +228,7 @@
       "search": "Kangal puppy lambs",
       "label": "KUZULARLA",
       "extra": 2,
-      "ai": "a fawn livestock guardian puppy with a black muzzle mask lying calmly among small white lambs in a stone sheepfold in central Anatolia, soft morning light, realistic documentary photograph, no people, no text",
+      "ai": "a chubby fawn Kangal puppy dog with black muzzle and floppy black ears sitting next to three white woolly lambs on straw inside a stone barn, all animals clearly visible, soft morning light, realistic documentary photograph, no people, no deer, no text",
       "ai_first": true
      }
     },
@@ -251,7 +258,8 @@
       "type": "photo",
       "search": "Kangal sheep flock",
       "label": "SÜRÜ",
-      "extra": 2
+      "extra": 2,
+      "commons": "Karayaka Sheep Flock@Cekumbeli-1.JPG"
      }
     },
     {
@@ -270,7 +278,7 @@
       "search": "wolves sheep night",
       "label": "GECE NÖBETİ",
       "extra": 2,
-      "ai": "night on a snowy Anatolian plateau under moonlight, a large fawn livestock guardian dog with a black face mask standing alert in front of a flock of sheep, two wolves watching from a distant ridge, realistic documentary photograph, bright enough to see clearly, no people, no text",
+      "ai": "a big fawn Kangal dog with black muzzle and black floppy ears standing guard in front of white sheep on a snowy hill under a bright full moon, the dog is the main subject in the centre, realistic documentary photograph, brightly moonlit, only animals, no people, no text",
       "ai_first": true
      }
     },
@@ -333,9 +341,7 @@
       "search": "Cheetah Namibia",
       "label": "ÇİTA · NAMİBYA",
       "extra": 2,
-      "must": [
-       "cheetah"
-      ]
+      "commons": "Namibia Otjiwarongo Cheetah Conservation Fund Cheetah Sitting.jpg"
      },
      "sfx": "hit"
     },
@@ -346,9 +352,7 @@
       "search": "Goats Namibia",
       "label": "KEÇİ SÜRÜSÜ",
       "extra": 2,
-      "must": [
-       "goat"
-      ]
+      "commons": "Herd of goats at government farm in Namibia.jpg"
      }
     },
     {
@@ -376,7 +380,8 @@
       "type": "photo",
       "search": "Anatolian shepherd dog",
       "label": "ÇOBAN KÖPEĞİ",
-      "extra": 2
+      "extra": 2,
+      "commons": "Anatolian Shepherd Dog 01.jpg"
      }
     },
     {
@@ -394,7 +399,7 @@
       "search": "guard dog goats Namibia",
       "label": "SÜRÜ BEKÇİSİ",
       "extra": 2,
-      "ai": "a large fawn livestock guardian dog with a black muzzle walking beside a herd of goats in the dry savanna of Namibia, golden hour, acacia trees, realistic documentary photograph, no people, no text",
+      "ai": "a big fawn Kangal dog with black muzzle standing in the foreground centre, a herd of brown and white goats walking right behind it, dry African savanna, bright late afternoon light, realistic documentary photograph, the dog is the main subject, no people, no text",
       "ai_first": true
      }
     },
@@ -422,9 +427,7 @@
       "search": "Cheetah",
       "label": "ÇİTA",
       "extra": 2,
-      "must": [
-       "cheetah"
-      ]
+      "commons": "South African cheetah (Acinonyx jubatus jubatus).jpg"
      }
     },
     {
@@ -457,10 +460,9 @@
     "photo_search": "Cheetah Namibia"
    },
    "broll": [
-    "Cheetah Namibia",
+    "Cheetah Conservation Fund Namibia",
     "Kangal dog",
     "Namibia savanna",
-    "Goats Namibia",
     "Anatolian shepherd dog"
    ],
    "publish": {
@@ -523,9 +525,7 @@
       "search": "Montana mountains",
       "label": "MONTANA",
       "extra": 2,
-      "must": [
-       "montana"
-      ]
+      "commons": "The shepherd and his flock, sheep industry, Montana, U.S.A, by Keystone View Company.jpg"
      }
     },
     {
@@ -550,7 +550,8 @@
       "type": "photo",
       "search": "Kangal dog running",
       "label": "KANGAL",
-      "extra": 2
+      "extra": 2,
+      "commons": "Kangal front on.jpg"
      }
     },
     {
@@ -560,11 +561,7 @@
       "search": "Cougar Puma concolor",
       "label": "PUMA",
       "extra": 2,
-      "must": [
-       "cougar",
-       "puma",
-       "mountain lion"
-      ]
+      "commons": "Puma (Puma concolor concolor) female Leona Amarga.jpg"
      }
     },
     {
@@ -617,8 +614,7 @@
    "broll": [
     "Grizzly bear",
     "Kangal dog",
-    "Montana mountains",
-    "Cougar",
+    "Glacier National Park Montana",
     "Sheep flock Montana"
    ],
    "publish": {
@@ -642,7 +638,8 @@
       "type": "photo",
       "search": "Kangal dog portrait",
       "label": "KANGAL",
-      "extra": 2
+      "extra": 2,
+      "commons": "Kangal Köpeği.jpg"
      },
      "sfx": "hit"
     },
@@ -668,7 +665,8 @@
       "type": "photo",
       "search": "Kangal dog running field",
       "label": "HIZ İDDİASI",
-      "extra": 2
+      "extra": 2,
+      "commons": "Kangal1.jpg"
      }
     },
     {
