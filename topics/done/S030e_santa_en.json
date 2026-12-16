@@ -23,10 +23,10 @@
      "say": "Santa isn't from the North Pole. He's from *Türkiye*.",
      "show": {
       "type": "photo",
-      "search": "Saint Nicholas icon",
-      "label": "THE REAL SANTA",
+      "search": "Merry Old Santa Claus Thomas Nast",
+      "label": "SANTA CLAUS",
       "extra": 2,
-      "commons": "Saint Nicholas icon (2024-02-06).jpg"
+      "commons": "Merry Old Santa Claus by Thomas Nast.jpg"
      },
      "sfx": "hit"
     },
@@ -69,9 +69,10 @@
      "say": "No snow. No reindeer. Just *beaches* and orange trees.",
      "show": {
       "type": "photo",
-      "search": "Patara beach Turkey",
+      "search": "Patara beach",
       "label": "PATARA",
-      "extra": 2
+      "extra": 2,
+      "commons": "Patara Beach (7023424101).jpg"
      }
     },
     {
@@ -81,7 +82,7 @@
       "search": "Ancient Myra city 4th century",
       "label": "MYRA",
       "extra": 2,
-      "ai": "ancient Lycian port city of Myra in the 4th century, Roman theatre and stone houses below cliffs carved with rock tombs, people in tunics on a street, bright daylight, realistic documentary reconstruction, faces small",
+      "ai": "busy street of an ancient Roman-era town in Lycia, people in tunics, stone houses with red tile roofs, cliff with carved rock tomb facades behind, bright daylight, realistic documentary reconstruction, faces small",
       "ai_first": true
      }
     },
@@ -174,9 +175,8 @@
    "broll": [
     "St. Nicholas Church Demre",
     "Myra rock tombs",
-    "Myra theatre Demre",
-    "Saint Nicholas icon",
-    "Patara beach Turkey"
+    "Patara beach",
+    "Saint Nicholas icon"
    ],
    "publish": {
     "title": "Santa Wasn't From the North Pole 🎅 Part 1 #shorts",
@@ -197,11 +197,10 @@
      "say": "Christmas stockings exist because of *three bags of gold*.",
      "show": {
       "type": "photo",
-      "search": "Christmas stocking fireplace gold",
+      "search": "Christmas stockings",
       "label": "THE STOCKING",
       "extra": 2,
-      "ai": "woolen stockings hanging to dry by a stone fireplace in an old house, a few gold coins spilling out of one stocking, warm firelight, realistic documentary photograph, no people, no text",
-      "ai_first": true
+      "commons": "Girl's Christmas stockings (78098638).jpg"
      },
      "sfx": "hit"
     },
@@ -219,11 +218,10 @@
      "say": "He had *three daughters* and no money for dowries.",
      "show": {
       "type": "photo",
-      "search": "poor father three daughters",
+      "search": "Saint Nicholas legend three poor girls",
       "label": "THREE SISTERS",
       "extra": 2,
-      "ai": "interior of a humble Roman-era stone house in Lycia, a worried father and his three grown daughters in modest long robes sitting around an oil lamp at a wooden table, warm light, clearly lit, realistic documentary reenactment",
-      "ai_first": true
+      "commons": "Palmerino Di Guido - St Nicholas Throwing the Gold Bars to Three Poor Girls - WGA16955.jpg"
      }
     },
     {
@@ -257,14 +255,10 @@
      "say": "The mystery man was *Nicholas*.",
      "show": {
       "type": "photo",
-      "search": "Saint Nicholas dowry painting",
+      "search": "Saint Nicholas dowry",
       "label": "SAINT NICHOLAS",
       "extra": 2,
-      "must": [
-       "nichol",
-       "nicol",
-       "nikol"
-      ]
+      "commons": "Saint Nicholas Providing Dowries MET DT273088.jpg"
      }
     },
     {
@@ -292,7 +286,7 @@
       "search": "St. Nicholas Church Demre",
       "label": "DEMRE · TÜRKİYE",
       "extra": 2,
-      "commons": "St Nicholas Church Demre 024.jpg"
+      "commons": "Church of Saint Nicholas fresco in dome (Myra Demre,Antalya, Turkey) 04.jpg"
      }
     },
     {
@@ -326,7 +320,7 @@
    "broll": [
     "St. Nicholas Church Demre",
     "Myra rock tombs",
-    "Myra theatre Demre",
+    "Patara beach",
     "Saint Nicholas icon",
     "Christmas stockings fireplace"
    ],
@@ -386,7 +380,7 @@
       "search": "medieval ship sailors relics",
       "label": "BOUND FOR BARI",
       "extra": 2,
-      "ai": "11th century Italian sailors on a wooden merchant ship at dawn carrying a small wooden chest wrapped in cloth on deck, Mediterranean coast behind, realistic documentary reenactment, faces not in close-up",
+      "ai": "a medieval wooden sailing ship with a single large square sail crossing the open Mediterranean sea at sunrise, the whole ship visible in the centre, bright golden light, realistic documentary reenactment, no text",
       "ai_first": true
      }
     },
@@ -418,7 +412,7 @@
       "search": "bone laboratory sample",
       "label": "THE OXFORD TEST",
       "extra": 2,
-      "ai": "close-up of gloved hands taking a tiny sample from a small ancient bone fragment in a modern laboratory, bright clean light, realistic documentary photograph, no faces, no text",
+      "ai": "a small ancient brown bone fragment lying in a glass petri dish on a white laboratory bench, steel tweezers and a microscope beside it, the bone is in sharp focus and fills the frame, bright clean light, realistic documentary photograph, no people, no hands, no text",
       "ai_first": true
      }
     },
@@ -501,11 +495,10 @@
      "say": "Archaeologists may have found *Santa's tomb*.",
      "show": {
       "type": "photo",
-      "search": "limestone sarcophagus excavation",
-      "label": "THE SARCOPHAGUS",
+      "search": "St. Nicholas Church Demre",
+      "label": "A TOMB AT HIS CHURCH",
       "extra": 2,
-      "ai": "archaeologists' brushes and trowels around a partly exposed ancient limestone sarcophagus with a gabled lid in a deep excavation trench, bright daylight, realistic documentary photograph, hands only, no faces, no text",
-      "ai_first": true
+      "commons": "St Nicholas Church Demre 039.jpg"
      },
      "sfx": "hit"
     },
@@ -573,7 +566,7 @@
       "search": "St. Nicholas Church Demre",
       "label": "DEMRE · TÜRKİYE",
       "extra": 2,
-      "commons": "Church Of St Nicholas Of Myra April 2018 01.jpg"
+      "commons": "Church of Saint Nicholas fresco in dome (Myra Demre,Antalya, Turkey) 05.jpg"
      }
     },
     {
@@ -646,26 +639,20 @@
      "say": "Coca-Cola did *not* invent Santa's red suit.",
      "show": {
       "type": "photo",
-      "search": "Thomas Nast Santa Claus",
+      "search": "Merry Old Santa Claus Thomas Nast",
       "label": "NAST'S SANTA",
       "extra": 2,
-      "must": [
-       "nast",
-       "santa claus"
-      ]
+      "commons": "Merry Old Santa Claus by Thomas Nast.jpg"
      },
      "sfx": "hit"
     },
     {
      "say": "In the Netherlands, Saint Nicholas became *Sinterklaas*.",
      "show": {
-      "type": "photo",
-      "search": "Sinterklaas Amsterdam",
-      "label": "SINTERKLAAS",
-      "extra": 2,
-      "must": [
-       "sinterklaas"
-      ]
+      "type": "sign",
+      "text": "SINTERKLAAS",
+      "style": "blue",
+      "tag": "THE NETHERLANDS"
      }
     },
     {
@@ -715,13 +702,10 @@
      "say": "In *1881*, artist Thomas Nast drew the red suit with white fur.",
      "show": {
       "type": "photo",
-      "search": "Thomas Nast Merry Old Santa Claus",
+      "search": "Santa Claus Harpers Nast",
       "label": "THOMAS NAST · 1881",
       "extra": 2,
-      "must": [
-       "nast",
-       "santa claus"
-      ]
+      "commons": "Merry Old Santa Claus by Thomas Nast.jpg"
      }
     },
     {
@@ -775,11 +759,11 @@
      "HIM RED?"
     ],
     "red": 1,
-    "photo_search": "Thomas Nast Santa Claus"
+    "photo_search": "Merry Old Santa Claus Thomas Nast"
    },
    "broll": [
-    "Thomas Nast Santa Claus",
-    "Sinterklaas",
+    "Merry Old Santa Claus Thomas Nast",
+    "Santa Claus Harpers Nast",
     "Saint Nicholas icon",
     "St. Nicholas Church Demre"
    ],

@@ -3,21 +3,21 @@ from series import *
 from s_noel_ai import *
 TAGS=["#noelbaba","#antalya","#demre","#tarih","#ilginçbilgiler","#shorts"]
 KAY="\n\nKaynak: Oxford Üniversitesi, Daily Sabah/AA, Euronews, Biography.com, TheCollector, Wikipedia (Aziz Nikolaos Kilisesi)."
-C1="St. Nicholas Church, Demre 5509.jpg"; C2="St Nicholas Church Demre 024.jpg"; C3="St Nicholas Church Demre 039.jpg"
-C4="Myra Saint Nicolas church exterior east side 7413.jpg"; C5="Church Of St Nicholas Of Myra April 2018 01.jpg"
+C1="St. Nicholas Church, Demre 5509.jpg"; C2="Church of Saint Nicholas fresco in dome (Myra Demre,Antalya, Turkey) 04.jpg"; C3="St Nicholas Church Demre 039.jpg"
+C4="Myra Saint Nicolas church exterior east side 7413.jpg"; C5="Church of Saint Nicholas fresco in dome (Myra Demre,Antalya, Turkey) 05.jpg"
 R1="Myra Rock Tombs.jpg"; R2="Myra Rock tombs south side in 2012 5583.jpg"
 IC1="Saint Nicholas icon (2024-02-06).jpg"; IC2="Icon of Saint Nicholas, Saint Nicholas' church in Brașov.jpg"
-BR=["St. Nicholas Church Demre","Myra rock tombs","Myra theatre Demre","Saint Nicholas icon"]
+BR=["St. Nicholas Church Demre","Myra rock tombs","Patara beach","Saint Nicholas icon"]
 SN=["nichol","nicol","nikol"]
 def CH(f,l,**k): return P("St. Nicholas Church Demre",l,commons=f,**k)
 parts=[
 dict(title="Noel Baba Kuzey Kutbu'ndan Değil! 🎅 Bölüm 1 #shorts",desc="Noel Baba'nın ilham kaynağı Aziz Nikolaos, bugünkü Antalya sınırlarındaki Patara'da doğdu (yaklaşık 270-280) ve Myra'da, yani bugünkü Demre'de piskoposluk yaptı. Birçok kaynağa göre 6 Aralık 343'te öldü."+KAY,tags=TAGS,
- thumb={"lines":["NOEL BABA","ANTALYALI"],"red":1,"photo_search":"Saint Nicholas icon"},broll=BR+["Patara beach Turkey"],
+ thumb={"lines":["NOEL BABA","ANTALYALI"],"red":1,"photo_search":"Saint Nicholas icon"},broll=BR,
  beats=[
- ("Noel Baba Kuzey Kutbu'ndan değil, *Antalya'dan*!",P("Saint Nicholas icon",commons=IC1,label="AZİZ NİKOLAOS"),"hit"),
+ ("Noel Baba Kuzey Kutbu'ndan değil, *Antalya'dan*!",P("Merry Old Santa Claus Thomas Nast",commons="Merry Old Santa Claus by Thomas Nast.jpg",label="NOEL BABA"),"hit"),
  ("Gerçek adı *Nikolaos*. Yaklaşık 1.700 yıl önce yaşadı.",NU("1.700","YIL ÖNCE")),
  ("Bugünkü Antalya'da, *Patara'da* doğdu.",MAP(pins=[{"at":[29.32,36.26],"label":"Patara"},{"at":[29.99,36.24],"label":"Demre · Myra"}],fill=["Antalya"],title="ANTALYA"),"riser"),
- ("Ren geyiği yok; *deniz, kum* ve portakal ağaçları var.",P("Patara beach Turkey","PATARA")),
+ ("Ren geyiği yok; *deniz, kum* ve portakal ağaçları var.",P("Patara beach","PATARA",commons="Patara Beach (7023424101).jpg")),
  ("Sonra *Myra'nın* piskoposu oldu.",P("Ancient Myra city 4th century","MYRA",ai=AI_MYRA,ai_first=True)),
  ("Myra, bugünkü *Demre*: kayalara oyulmuş mezarlarıyla ünlü.",P("Myra rock tombs",commons=R1,label="MYRA KAYA MEZARLARI")),
  ("Annesini babasını *genç yaşta* kaybetti.",P("Saint Nicholas icon",commons=IC2,label="AZİZ NİKOLAOS")),
@@ -30,13 +30,13 @@ dict(title="Noel Baba Kuzey Kutbu'ndan Değil! 🎅 Bölüm 1 #shorts",desc="Noe
 dict(title="Noel Çorabının Sırrı: 3 Kese Altın 💰 Bölüm 2 #shorts",desc="Efsaneye göre Nikolaos, çeyizi olmayan üç kız kardeşin evine geceleri gizlice altın bıraktı. Bir anlatıma göre altınlar ocak başında kuruyan çoraplara düştü; Noel çorabı geleneği buna bağlanıyor."+KAY,tags=TAGS,
  thumb={"lines":["3 KESE","ALTIN"],"red":1,"photo_search":"Saint Nicholas icon"},broll=BR+["Christmas stockings fireplace"],
  beats=[
- ("Noel çorabı, bir gece atılan *altın* yüzünden var.",P("Christmas stocking fireplace gold","NOEL ÇORABI",ai=AI_SOCKS,ai_first=True),"hit"),
+ ("Noel çorabı, bir gece atılan *altın* yüzünden var.",P("Christmas stockings","NOEL ÇORABI",commons="Girl's Christmas stockings (78098638).jpg"),"hit"),
  ("Efsane *Myra'da*, yoksul bir evde başlıyor.",P("Myra ruins Demre",commons=R2,label="MYRA · DEMRE")),
- ("Bir babanın *üç kızı* vardı ama çeyiz parası yoktu.",P("poor father three daughters","ÜÇ KIZ KARDEŞ",ai=AI_SISTERS,ai_first=True)),
+ ("Bir babanın *üç kızı* vardı ama çeyiz parası yoktu.",P("Saint Nicholas legend three poor girls","ÜÇ KIZ KARDEŞ",commons="Palmerino Di Guido - St Nicholas Throwing the Gold Bars to Three Poor Girls - WGA16955.jpg")),
  ("O dönemde bu, kızların *satılması* demek olabilirdi.",TAPE("ÇEYİZ YOK · ÇEYİZ YOK"),"riser"),
  ("Bir gece biri *gizlice* bir kese altın bıraktı.",P("Saint Nicholas dowry gold window","GECE YARISI",ai=AI_GIVER,ai_first=True)),
  ("Sonra bir kese daha. Toplam *üç kese*.",NU("3","KESE ALTIN")),
- ("Gizemli kişi *Nikolaos'tu*.",P("Saint Nicholas dowry painting",must=SN,label="AZİZ NİKOLAOS")),
+ ("Gizemli kişi *Nikolaos'tu*.",P("Saint Nicholas dowry","AZİZ NİKOLAOS",commons="Saint Nicholas Providing Dowries MET DT273088.jpg")),
  ("Bir anlatıma göre altınlar, kuruyan *çorapların* içine düştü.",SIGN("ÇORAP","blue",tag="EFSANE")),
  ("Gece, gizli hediye, çorap: *tanıdık* geldi mi?",SPLIT("NİKOLAOS","NOEL BABA","AYNI MI?")),
  ("Bugün kilisesi hâlâ *Demre'de* duruyor.",CH(C2,"DEMRE · ANTALYA")),
@@ -60,7 +60,7 @@ dict(title="Noel Baba'nın Kemikleri Çalındı 🦴 Bölüm 3 #shorts",desc="10
 dict(title="Demre'de Bulunan Gizemli Lahit ⚱️ Bölüm 4 #shorts",desc="Aralık 2024'te Doç. Dr. Ebru Fatma Fındık başkanlığındaki ekip, Demre'deki Aziz Nikolaos Kilisesi'nin iki katlı ek yapısında kireçtaşı bir lahit bulduğunu duyurdu. Kapağı yaklaşık 2 metre. Kime ait olduğu haberlerin yayımlandığı tarihte bilinmiyordu; ekip kesin konuşmak için erken olduğunu söyledi. Kilisede kazılar 1989'dan beri sürüyor."+KAY,tags=TAGS,
  thumb={"lines":["KİMİN","LAHDİ?"],"red":1,"photo_search":"St. Nicholas Church Demre"},broll=["St. Nicholas Church Demre","Myra rock tombs","St Nicholas Church Myra fresco","Demre"],
  beats=[
- ("Demre'de *Noel Baba'nın mezarı* bulunmuş olabilir.",P("limestone sarcophagus excavation","GİZEMLİ LAHİT",ai=AI_TOMB,ai_first=True),"hit"),
+ ("Demre'de *Noel Baba'nın mezarı* bulunmuş olabilir.",P("St. Nicholas Church Demre","DEMRE · KİLİSEDE BİR LAHİT",commons=C3),"hit"),
  ("Yer: *Aziz Nikolaos Kilisesi*, Demre.",CH(C4,"AZİZ NİKOLAOS KİLİSESİ")),
  ("Bu kilise yüzyıllarca *toprağın altında* kaldı.",P("church buried silt","TOPRAĞA GÖMÜLÜ",ai=AI_SILT,ai_first=True)),
  ("Seller onu *çamurla* doldurmuştu.",TAPE("SEL · ÇAMUR"),"riser"),
@@ -73,15 +73,15 @@ dict(title="Demre'de Bulunan Gizemli Lahit ⚱️ Bölüm 4 #shorts",desc="Aral�
  ("Bölüm 5'te: bu piskopos nasıl *kırmızı giyen* dede oldu?",T(["BÖLÜM 5","KIRMIZI","KIYAFET"])),
  ("Kaçırmamak için *takip et*.",FOL)]),
 dict(title="Noel Baba'yı Coca-Cola mı Yarattı? 🎅 Bölüm 5 #shorts",desc="Hollandalı göçmenlerin Sinterklaas'ı Amerika'da Santa Claus'a dönüştü. 1823 tarihli 'A Visit from St. Nicholas' şiiri kızağı ve ren geyiklerini, Thomas Nast'ın 1881 çizimi kırmızı, kürklü kıyafeti yaygınlaştırdı. Coca-Cola reklamları ise 1930'larda geldi; yani görünümü icat etmedi, yaygınlaştırdı."+KAY,tags=TAGS,
- thumb={"lines":["KIRMIZIYI","KİM GİYDİRDİ?"],"red":1,"photo_search":"Thomas Nast Santa Claus"},broll=["Thomas Nast Santa Claus","Sinterklaas","Saint Nicholas icon","St. Nicholas Church Demre"],
+ thumb={"lines":["KIRMIZIYI","KİM GİYDİRDİ?"],"red":1,"photo_search":"Merry Old Santa Claus Thomas Nast"},broll=["Merry Old Santa Claus Thomas Nast","Santa Claus Harpers Nast","Saint Nicholas icon","St. Nicholas Church Demre"],
  beats=[
- ("Kırmızı kıyafeti *Coca-Cola* icat etmedi!",P("Thomas Nast Santa Claus",must=["nast","santa claus"],label="NAST'IN NOEL BABASI"),"hit"),
- ("Demreli Nikolaos'un adı Hollanda'da *Sinterklaas* oldu.",P("Sinterklaas Amsterdam",must="sinterklaas",label="SİNTERKLAAS")),
+ ("Kırmızı kıyafeti *Coca-Cola* icat etmedi!",P("Merry Old Santa Claus Thomas Nast","NAST'IN NOEL BABASI",commons="Merry Old Santa Claus by Thomas Nast.jpg"),"hit"),
+ ("Demreli Nikolaos'un adı Hollanda'da *Sinterklaas* oldu.",SIGN("SINTERKLAAS","blue",tag="HOLLANDA")),
  ("Hollandalılar onu *Amerika'ya* götürdü.",P("New Amsterdam Dutch colony","YENİ AMSTERDAM",ai=AI_DUTCH,ai_first=True)),
  ("Sinterklaas, zamanla *Santa Claus* oldu.",SPLIT("SINTERKLAAS","SANTA CLAUS","AYNI KİŞİ")),
  ("*1823'te* bir şiir ona uçan ren geyiklerini verdi.",DOC("KAYIT","ÜNLÜ ŞİİR","1823","YILI",sub="C. C. MOORE"),"riser"),
  ("Kızak, baca, *gece yarısı*: hepsi o şiirden.",P("flying sleigh reindeer night","KIZAK VE GEYİKLER",ai=AI_SLEIGH,ai_first=True)),
- ("*1881'de* çizer Thomas Nast ona kırmızı, kürklü kıyafeti çizdi.",P("Thomas Nast Merry Old Santa Claus",must=["nast","santa claus"],label="THOMAS NAST · 1881")),
+ ("*1881'de* çizer Thomas Nast ona kırmızı, kürklü kıyafeti çizdi.",P("Santa Claus Harpers Nast","THOMAS NAST · 1881",commons="Merry Old Santa Claus by Thomas Nast.jpg")),
  ("Coca-Cola reklamları ise *1930'larda* geldi.",SIGN("1930'LAR","blue",tag="REKLAMLAR")),
  ("Yani *50 yıl* sonra!",NU("50","YIL SONRA")),
  ("Ama hikâyenin başladığı yer hiç değişmedi: *Demre*.",CH(C1,"DEMRE · ANTALYA")),
