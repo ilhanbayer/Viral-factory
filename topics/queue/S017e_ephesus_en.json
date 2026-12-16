@@ -1,0 +1,735 @@
+{
+ "id": "S017e_ephesus_en",
+ "format": "story",
+ "title": "Series: Secrets of Ephesus (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Ephesus",
+  "Selcuk",
+  "Izmir"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "This ancient port city now sits *miles* away from the sea.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Library of Celsus",
+      "label": "EPHESUS · TÜRKİYE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "This is *Ephesus*, near Selçuk in İzmir, one of Rome's greatest cities.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İzmir",
+        "label": "Ephesus"
+       }
+      ],
+      "focus": "İzmir",
+      "zoom": 2.6
+     }
+    },
+    {
+     "say": "Ships once *docked* right at the city's edge.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus harbour",
+      "label": "ANCIENT HARBOR",
+      "extra": 2,
+      "ai": "busy Roman harbour of Ephesus in the 2nd century, wooden merchant ships docked at a marble quay, colonnaded street leading to the city, sunny morning, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "From the harbor, the *Arcadian Street* led into town.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Arcadian Street",
+      "label": "ARCADIAN STREET",
+      "extra": 2
+     }
+    },
+    {
+     "say": "But for centuries, the *Küçük Menderes* river carried silt downstream.",
+     "show": {
+      "type": "photo",
+      "search": "Kucuk Menderes river",
+      "label": "KÜÇÜK MENDERES RIVER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The harbor slowly *filled up* and turned into marsh.",
+     "show": {
+      "type": "split",
+      "top": "HARBOR",
+      "bottom": "MARSH",
+      "badge": "CENTURIES"
+     }
+    },
+    {
+     "say": "Today the ruins lie about *6 to 8 kilometers* inland.",
+     "show": {
+      "type": "doc",
+      "org": "MEASUREMENT",
+      "row": "DISTANCE TO SEA",
+      "value": "8",
+      "unit": "KM",
+      "sub": "SILTED UP · APPROX."
+     }
+    },
+    {
+     "say": "Without its sea trade, the city was eventually *abandoned*.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus ruins",
+      "label": "ABANDONED CITY",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Austrian archaeologists have been digging here since *1895*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "EPHESUS EXCAVATIONS",
+      "value": "1895",
+      "unit": "YEAR",
+      "sub": "AUSTRIAN ARCHAEOLOGICAL INSTITUTE"
+     }
+    },
+    {
+     "say": "In 2015, Ephesus joined *UNESCO's* World Heritage list.",
+     "show": {
+      "type": "sign",
+      "text": "EPHESUS",
+      "style": "brown",
+      "tag": "UNESCO · 2015"
+     }
+    },
+    {
+     "say": "In Part 2: a library built *on top of a tomb*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "A LIBRARY",
+       "ON A TOMB"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THE CITY THAT",
+     "LOST ITS SEA"
+    ],
+    "red": 1,
+    "photo_search": "Ephesus Library of Celsus"
+   },
+   "broll": [
+    "Ephesus",
+    "Ephesus ruins",
+    "Ephesus Arcadian Street",
+    "Kucuk Menderes"
+   ],
+   "publish": {
+    "title": "This Port City Lost Its Sea 🌊 Part 1 #shorts",
+    "description": "Ancient Ephesus was a harbor city. Silt carried by the Küçük Menderes river filled the harbor, and the ruins now lie about 6-8 km inland. A UNESCO World Heritage Site since 2015.\n\nSources: UNESCO, World History Encyclopedia, Britannica.\n\nSeries: Secrets of Ephesus — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#ephesus",
+     "#efes",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "The most famous building in Ephesus is actually a *tomb*.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus facade",
+      "label": "LIBRARY OF CELSUS",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Governor *Celsus* died in 114 AD.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "GOVERNOR CELSUS",
+      "value": "114",
+      "unit": "AD",
+      "sub": "AGED 70"
+     }
+    },
+    {
+     "say": "His son built a *library* over his grave to honor him.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus",
+      "label": "FROM SON TO FATHER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Celsus' sarcophagus still lies *beneath* the building today.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus sarcophagus",
+      "label": "CELSUS' SARCOPHAGUS",
+      "extra": 2,
+      "ai": "marble Roman sarcophagus in a dim stone crypt beneath an ancient library, archaeologists' lamps, documentary photograph style",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "The library was finished in *117 AD*.",
+     "show": {
+      "type": "building",
+      "kind": "columns",
+      "label": "LIBRARY OF CELSUS",
+      "tag": "117 AD"
+     }
+    },
+    {
+     "say": "It held around *12,000* scrolls.",
+     "show": {
+      "type": "doc",
+      "org": "MEASUREMENT",
+      "row": "SCROLLS",
+      "value": "12,000",
+      "unit": "SCROLLS",
+      "sub": "APPROX."
+     }
+    },
+    {
+     "say": "The four statues on the facade stand for *wisdom, virtue, intellect and knowledge*.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus statue Sophia",
+      "label": "SOPHIA · WISDOM",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In 262 AD, a Gothic raid *burned* the interior.",
+     "show": {
+      "type": "tape",
+      "text": "FIRE · 262 AD"
+     }
+    },
+    {
+     "say": "Later, an *earthquake* brought the facade down.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus earthquake ruins",
+      "label": "EARTHQUAKE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In the 1970s, archaeologists pieced it together and *raised it again*.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus night",
+      "label": "RISEN AGAIN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "In Part 3: a world wonder burned by a man who wanted *fame*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "THE BURNING",
+       "WONDER"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "A LIBRARY",
+     "ON A TOMB"
+    ],
+    "red": 1,
+    "photo_search": "Library of Celsus facade"
+   },
+   "broll": [
+    "Library of Celsus",
+    "Library of Celsus facade",
+    "Ephesus statue Sophia",
+    "Ephesus marble"
+   ],
+   "publish": {
+    "title": "They Built a Library on Top of a Tomb 📚 Part 2 #shorts",
+    "description": "The Library of Celsus in Ephesus was built in 114-117 AD by a son to honor his father, governor Celsus. It held about 12,000 scrolls, and Celsus' sarcophagus still lies beneath it.\n\nSources: UNESCO, World History Encyclopedia, Britannica.\n\nSeries: Secrets of Ephesus — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#ephesus",
+     "#efes",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "One man burned a wonder of the world just to become *famous*.",
+     "show": {
+      "type": "photo",
+      "search": "Temple of Artemis Ephesus column",
+      "label": "TEMPLE OF ARTEMIS",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The *Temple of Artemis* at Ephesus was one of the Seven Wonders.",
+     "show": {
+      "type": "photo",
+      "search": "Temple of Artemis model",
+      "label": "ONE OF THE SEVEN WONDERS",
+      "extra": 2,
+      "ai": "reconstruction of the gigantic marble Temple of Artemis at Ephesus with a forest of tall Ionic columns, ancient Greek visitors in front, bright daylight, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "In 356 BC, a man named *Herostratus* set it on fire.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "TEMPLE OF ARTEMIS",
+      "value": "356",
+      "unit": "BC",
+      "sub": "ARSON"
+     }
+    },
+    {
+     "say": "His goal: to make his name live *forever*.",
+     "show": {
+      "type": "tape",
+      "text": "FOR FAME"
+     }
+    },
+    {
+     "say": "As punishment, Ephesus *banned* anyone from saying his name.",
+     "show": {
+      "type": "split",
+      "top": "FAME",
+      "bottom": "OBLIVION",
+      "badge": "PUNISHMENT"
+     }
+    },
+    {
+     "say": "But historians wrote it down, and his name *survived* anyway.",
+     "show": {
+      "type": "qmark",
+      "word": "DID IT WORK?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "According to Plutarch, *Alexander the Great* was born that same day.",
+     "show": {
+      "type": "photo",
+      "search": "Alexander the Great bust",
+      "label": "ALEXANDER THE GREAT",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The temple was rebuilt even *bigger*.",
+     "show": {
+      "type": "photo",
+      "search": "Artemis of Ephesus statue",
+      "label": "ARTEMIS OF EPHESUS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Today, a *single column*, rebuilt from fragments, marks the spot.",
+     "show": {
+      "type": "photo",
+      "search": "Temple of Artemis Selcuk",
+      "label": "ONE COLUMN LEFT",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Would people do *anything* for fame? Tell me in the comments.",
+     "show": {
+      "type": "split",
+      "top": "FAMOUS",
+      "bottom": "FORGOTTEN",
+      "badge": "YOUR TAKE?"
+     }
+    },
+    {
+     "say": "In Part 4: *shared toilets* and a 25,000-seat theater.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "DAILY LIFE",
+       "IN EPHESUS"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "HE BURNED",
+     "A WORLD WONDER"
+    ],
+    "red": 1,
+    "photo_search": "Temple of Artemis Ephesus column"
+   },
+   "broll": [
+    "Temple of Artemis Ephesus",
+    "Artemis of Ephesus statue",
+    "Selcuk Turkey",
+    "Ephesus ruins"
+   ],
+   "publish": {
+    "title": "He Burned a World Wonder to Get Famous 🔥 Part 3 #shorts",
+    "description": "The Temple of Artemis at Ephesus, one of the Seven Wonders, was set on fire in 356 BC by Herostratus, who wanted to be famous. According to Plutarch, Alexander the Great was born the same day. Today a single column stands.\n\nSources: UNESCO, World History Encyclopedia, Britannica.\n\nSeries: Secrets of Ephesus — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#ephesus",
+     "#efes",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "In Ephesus, people sat *side by side* on the toilet and chatted.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus latrines",
+      "label": "PUBLIC LATRINE",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*Running water* flowed constantly under the marble seats.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus public latrine",
+      "label": "RUNNING WATER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Reportedly, the rich had *slaves* warm up the cold marble first.",
+     "show": {
+      "type": "tape",
+      "text": "REPORTEDLY"
+     }
+    },
+    {
+     "say": "The city's Great Theatre held about *25,000* people.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Great Theatre",
+      "label": "GREAT THEATRE",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "That rivals many *modern stadiums*.",
+     "show": {
+      "type": "doc",
+      "org": "MEASUREMENT",
+      "row": "THEATRE CAPACITY",
+      "value": "25,000",
+      "unit": "SEATS",
+      "sub": "APPROX."
+     }
+    },
+    {
+     "say": "You walked there along *Marble Street*.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Marble Street",
+      "label": "MARBLE STREET",
+      "extra": 2
+     }
+    },
+    {
+     "say": "One stone has a footprint that some call the *world's first ad*.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus footprint advertisement",
+      "label": "FOOTPRINT · CLAIM",
+      "extra": 2
+     }
+    },
+    {
+     "say": "The wealthy lived uphill in the *Terrace Houses*.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Terrace Houses",
+      "label": "TERRACE HOUSES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Walls were covered in *frescoes*, floors in mosaics.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Terrace Houses mosaic",
+      "label": "FRESCOES & MOSAICS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Some homes even had *heated floors* and running water.",
+     "show": {
+      "type": "split",
+      "top": "HEATING",
+      "bottom": "RUNNING WATER",
+      "badge": "2,000 YEARS AGO"
+     }
+    },
+    {
+     "say": "In Part 5: the *two great legends* of Ephesus.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "LEGENDS OF",
+       "EPHESUS"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "TOILETS",
+     "WERE SHARED"
+    ],
+    "red": 1,
+    "photo_search": "Ephesus latrines"
+   },
+   "broll": [
+    "Ephesus latrines",
+    "Ephesus Great Theatre",
+    "Ephesus Terrace Houses",
+    "Ephesus Marble Street"
+   ],
+   "publish": {
+    "title": "In Ephesus, Toilets Were Shared 🚽 Part 4 #shorts",
+    "description": "Daily life in Ephesus: side-by-side marble public latrines, a Great Theatre for about 25,000 people, Marble Street and the frescoed Terrace Houses.\n\nSources: UNESCO, World History Encyclopedia, Britannica.\n\nSeries: Secrets of Ephesus — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#ephesus",
+     "#efes",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "According to legend, seven young men slept in a cave for about *200 years*.",
+     "show": {
+      "type": "photo",
+      "search": "Seven Sleepers Ephesus",
+      "label": "THE SEVEN SLEEPERS",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Fleeing persecution, they hid in a *cave* near Ephesus.",
+     "show": {
+      "type": "photo",
+      "search": "Cave of the Seven Sleepers",
+      "label": "CAVE OF THE SEVEN SLEEPERS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "When they woke up, their old *coins* shocked everyone.",
+     "show": {
+      "type": "photo",
+      "search": "Roman coin Ephesus",
+      "label": "OLD COINS",
+      "extra": 2,
+      "ai": "old Roman silver coins on the palm of a young man in a dim cave entrance, warm light, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "The story appears in Christian tradition and in the *Quran*.",
+     "show": {
+      "type": "split",
+      "top": "SEVEN SLEEPERS",
+      "bottom": "PEOPLE OF THE CAVE",
+      "badge": "SAME STORY"
+     }
+    },
+    {
+     "say": "The second legend: the *House of the Virgin Mary*.",
+     "show": {
+      "type": "photo",
+      "search": "House of the Virgin Mary Ephesus",
+      "label": "HOUSE OF THE VIRGIN MARY",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Believers say Mary spent her *final years* here.",
+     "show": {
+      "type": "tape",
+      "text": "ACCORDING TO TRADITION"
+     }
+    },
+    {
+     "say": "It's visited by Christians and *Muslims* alike.",
+     "show": {
+      "type": "photo",
+      "search": "House of the Virgin Mary wishing wall",
+      "label": "WISHING WALL",
+      "extra": 2
+     }
+    },
+    {
+     "say": "*Three popes* have visited it.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "PAPAL VISITS",
+      "value": "3",
+      "unit": "POPES",
+      "sub": "1967 · 1979 · 2006"
+     }
+    },
+    {
+     "say": "Today, Ephesus is one of Türkiye's most visited *ancient cities*.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Library of Celsus",
+      "label": "EPHESUS TODAY",
+      "extra": 2
+     }
+    },
+    {
+     "say": "That's the end! Have you been to Ephesus? *Tell me in the comments*.",
+     "show": {
+      "type": "split",
+      "top": "BEEN THERE",
+      "bottom": "NOT YET",
+      "badge": "EPHESUS"
+     }
+    },
+    {
+     "say": "*Follow* for the next hidden story.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · TURN ON NOTIFICATIONS"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "THEY SLEPT",
+     "FOR CENTURIES"
+    ],
+    "red": 1,
+    "photo_search": "Seven Sleepers Ephesus"
+   },
+   "broll": [
+    "Seven Sleepers Ephesus",
+    "House of the Virgin Mary Ephesus",
+    "Ephesus",
+    "Ephesus Library of Celsus"
+   ],
+   "publish": {
+    "title": "7 Young Men Slept for Centuries 🌙 Part 5 #shorts",
+    "description": "Legends of Ephesus: the Seven Sleepers, who according to legend slept about 200 years in a cave, and the House of the Virgin Mary on Mount Koressos (Bülbüldağı). Millions visit Ephesus every year.\n\nSources: UNESCO, World History Encyclopedia, Britannica.\n\nSeries: Secrets of Ephesus — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#ephesus",
+     "#efes",
+     "#turkey",
+     "#history",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}
