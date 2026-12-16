@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 34,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı); 12 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P1 (vwTOTZL_TNg); 13 Ara: TR S012 B3 (8bDKBSkRTJw; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ); 14 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P2 (H_nITcSz_Ho); 15 Ara: TR S012 B4 (MsYvLar4SXo; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ) + 1 doğrulama hatası (eksik parametreli deneme, video yüklenmedi — güvenli tarafta sayıldı)"
+   "uploads": 36,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı); 12 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P1 (vwTOTZL_TNg); 13 Ara: TR S012 B3 (8bDKBSkRTJw; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ); 14 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P2 (H_nITcSz_Ho); 15 Ara: TR S012 B4 (MsYvLar4SXo; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ) + 1 doğrulama hatası (eksik parametreli deneme, video yüklenmedi — güvenli tarafta sayıldı); 16 Ara: EN find_channel (✔ Hidden Türkiye), EN S013e P3 (qHFZn9LjL9Y)"
   }
  },
  "uploaded": {
@@ -476,7 +476,8 @@
    "video-14-S012e_troy_en_part4": "zcLpReIvXgI",
    "video-14-S012e_troy_en_part5": "PaBmInUhlRE",
    "video-19-S013e_basilica_cistern_en_part1": "vwTOTZL_TNg",
-   "video-19-S013e_basilica_cistern_en_part2": "H_nITcSz_Ho"
+   "video-19-S013e_basilica_cistern_en_part2": "H_nITcSz_Ho",
+   "video-19-S013e_basilica_cistern_en_part3": "qHFZn9LjL9Y"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -552,6 +553,12 @@
    "subscribers": 1,
    "views": 2870,
    "videos": 24
+  },
+  "stats_2026-12-16": {
+   "subscribers": 1,
+   "views": 2923,
+   "videos": 24,
+   "note": "P3 yüklenmeden önce"
   }
  },
  "tr_channel": {
@@ -625,6 +632,10 @@
    "views_8_12_ara": 131,
    "ig_followers": 34,
    "note": "Metricool analitiği: YouTube 8-12 Ara günlük 59/20/14/10/28 izlenme; IG Reels 8-14 Ara günlük 108-135 izlenme"
+  },
+  "stats_2026-12-16": {
+   "subscribers": 53,
+   "note": "Metricool: 12-13 Ara günlük 28/30 izlenme"
   }
  },
  "note_yon": "26 Kas: kullanıcı isteği — Shorts dikey, normal videolar gerçek yatay (yatay.yml). Eski birlestir.yml çıktıları (Tarsus TR vK2BinGNMCM, Göbekli Tepe EN VHKSKHNlxus) dikey görünümlü yayınlandı.",
@@ -660,12 +671,13 @@
    "S013_part2": "2026-12-13T19:00",
    "S013_part3": "2026-12-14T19:00",
    "S013_part4": "2026-12-15T19:00",
-   "S013_part5": "2026-12-16T19:00"
+   "S013_part5": "2026-12-17T13:00 (19:00'dan taşındı, yeni id 471211582)"
   },
   "note_10_ara": "TikTok 4 Ara'dan beri bağlantısız (hata veren gönderiler kotaya sayılmıyor varsayımıyla): 11-16 Ara taslakları YALNIZ Instagram olarak taslaktan çıkarıldı (Aralık kullanımı tahmini IG 16 + TT 3 = 19/20).",
   "published_ig": {
    "S013_part2": "https://www.instagram.com/reel/Dg5RMcSswBa/",
-   "S013_part3": "https://www.instagram.com/reel/Dg72YlahEFd/"
+   "S013_part3": "https://www.instagram.com/reel/Dg72YlahEFd/",
+   "S013_part4": "https://www.instagram.com/reel/Dg-a2HXhp2M/"
   }
  },
  "quality_ok_unpublished": {
@@ -704,5 +716,8 @@
  },
  "note_zapier_pace": "Aralık: 7 Ara sonrası 26 çağrı / 24 gün → günde ~1 çağrı: TR YouTube ve EN dönüşümlü (EN günü: find_channel + 1-2 yükleme). Öncelik: TR Shorts sırası, sonra uzun yatay videolar (izlenme saati).",
  "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı.",
- "note_zapier_tool": "8 Ara: mcp__Zapier__youtube_find_channel/upload_video özel araçları connection_id parametresini YOK SAYIYOR ve varsayılan (TR) bağlantıyı kullanıyor. EN için MUTLAKA execute_zapier_read_action/execute_zapier_write_action (selected_api YouTubeV4CLIAPI, connection_id 029d7485-...) kullan."
+ "note_zapier_tool": "8 Ara: mcp__Zapier__youtube_find_channel/upload_video özel araçları connection_id parametresini YOK SAYIYOR ve varsayılan (TR) bağlantıyı kullanıyor. EN için MUTLAKA execute_zapier_read_action/execute_zapier_write_action (selected_api YouTubeV4CLIAPI, connection_id 029d7485-...) kullan.",
+ "note_gorsel_orani_2026-12-16": "BÜYÜK HATA DÜZELTİLDİ: broll.shot_frame yatay fotoğrafları dikey kareye sıkıştırarak geriyordu (yatayda ~2,5 kat dar). video-60 ve ÖNCESİ tüm dikey bölümler etkilendi; onaylı stok (S012-S029) PAYLAŞILMADAN ÖNCE yeni motorla (video-61+) yeniden üretilmeli. Eski Release'lerden yükleme YAPMA.",
+ "note_saat_analizi_2026-12-16": "IG Reels: 13:00'te paylaşılan 5 videonun 4'ü 1.217-1.657 izlenme; 17:00'de 4'ün 2'si ~1.300; 20:30'da 4'ün 1'i 1.618; 1-15 Ara arası 19:00'daki 15 videonun tümü 109-154. Nedensellik kesin değil (dönem/stil farkı da var); Ocak'ta IG'yi 13:00'e koy, sonucu karşılaştır.",
+ "note_noel_2026-12-16": "S030e_santa_en (5 bölüm) EN kanalın önceliği: 17-24 Ara arası sırayla yükle (Noel'den önce bitsin), sonra S013e P4-P5. TR YouTube: S030 TR bölümleri + S012 B5. Zapier kalan 9 çağrı."
 }
