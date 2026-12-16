@@ -387,3 +387,8 @@ Kuyruk (kullanıcının seçtiği konular): S008 Tarsus'un Gizemli Kazısı (5 b
 - Analiz: IG'de 13:00 paylaşımlarının 4/5'i 1.200+ izlenme, 1-15 Ara 19:00 paylaşımlarının tümü 109-154. Bugünkü 19:00 Reels (S013 B5) deneme için 17 Ara 13:00'e taşındı.
 - Paylaşım: EN **Basilica Cistern Part 3** (qHFZn9LjL9Y, oran düzeltmesinden ÖNCE, eski sürümle yüklendi). Metricool: 15 Ara 19:00 S013 B4 IG yayınlandı (Dg-a2HXhp2M). Zapier Aralık 36/45.
 - Kanallar: EN 1 abone · 2.923 izlenme; TR YouTube 53 abone.
+
+### 16 Ara, akşam — S030 ilk üretim (video-61, oran düzeltmeli motor)
+- Oran düzeltmesi gerçek çıktıda doğrulandı (TR+EN 10 bölüm: insanlar, binalar, ikonlar doğal oranda; 1080x1920, 37-42 sn, −14,0…−14,3 LUFS, siyah/donma 0).
+- TR/EN puan: B1 8,6/8,4 (kanca yeşil kabartma; EN 'PATARA'da ikon; AI Myra boş kanyon) · B2 7,6/8,3 (kancada çorap yok; 024.jpg müze bileti; TR 'ÜÇ KIZ KARDEŞ'te 18. yy karikatürü) · B3 8,8/8,8 (gerçek lahit ve Bari kapısı iyi; Oxford AI'ı belirsiz el) · B4 7,8/7,8 (AI kancada lahit yok; 'Church Of St Nicholas Of Myra' İngiltere'deki kilise çıktı) · B5 8,7/7,5 (EN kancada ve 'SINTERKLAAS'ta Nast'ın portresi) → PAYLAŞILMADI.
+- Düzeltme: kancalar renkli Nast Noel Babası, gerçek çorap fotoğrafı ve gerçek Demre lahdi; efsane sahneleri gerçek tablolar (Palmerino di Guido, MET); fresk kareleri; Zwarte Piet görselleri getiren 'Sinterklaas' araması kaldırıldı, tabela kullanıldı. Yeniden üretim (count=2) sırada.
