@@ -788,19 +788,20 @@ def draw_photo(img, show, t, dur, cx, cy, u):
         icon(ImageDraw.Draw(img), show.get("fallback_icon", "camera"), cx, cy, 520 * u, t, C["text"], C["red"])
         return
     fw, fh = int(860 * u), int(640 * u)
-    if show.get("portrait"):
+    tall = ph.height > ph.width * 1.12      # 17 Ara: dikey fotoğraf yatay karta kırpılınca özne (ör. ikonun yüzü) kayboluyordu
+    if show.get("portrait") or tall:
         fw, fh = int(640 * u), int(820 * u)
     s = 1.06 + 0.12 * (t / max(dur, 0.1))
     iw, ih = ph.size
     sc = max(fw / iw, fh / ih) * s
     pw, phh = int(iw * sc), int(ih * sc)
     dx = (pw - fw) * (0.5 + 0.35 * math.sin(t * 0.25 + 1))
-    dy = (phh - fh) * (0.5 + 0.3 * math.cos(t * 0.2))
+    dy = (phh - fh) * ((0.22 + 0.12 * math.cos(t * 0.2)) if tall else (0.5 + 0.3 * math.cos(t * 0.2)))
     crop = ph.resize((pw, phh), Image.BICUBIC).crop((int(dx), int(dy), int(dx) + fw, int(dy) + fh))
     a = np.array(crop).astype(np.float32)
     g = a.mean(-1, keepdims=True)
     tone = np.array(C["paper"], np.float32) / 255
-    a = np.clip((g * 0.85 + a * 0.15) * tone * 1.05, 0, 255)
+    a = np.clip((g * 0.40 + a * 0.60) * (0.35 + 0.65 * tone) * 1.05, 0, 255)   # 17 Ara: renkli, canlı kart
     rng = np.random.default_rng(int(t * 24))
     a += rng.normal(0, 9, a.shape[:2])[..., None]
     crop = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))

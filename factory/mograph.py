@@ -169,9 +169,28 @@ def _fit_view(show, W, H):
     return cx - span / 2, cx + span / 2, cy - dy, cy + dy
 
 
+def _auto_focus(show, W, H):
+    """17 Ara: birbirine yakın 1-4 iğne (ör. Patara + Demre) ülke ölçeğinde üst üste biniyor, etiketler kenarda
+    kesiliyordu. Yalnız iğne içeren Türkiye haritasında kamera önce ülkeyi gösterir, sonra iğnelere yaklaşır."""
+    if show.get("view", "tr") != "tr" or show.get("focus") or any(show.get(q) for q in ("route", "x", "dots")):
+        return None
+    pts = [lonlat(p["at"]) for p in show.get("pins", []) if p.get("at") is not None]
+    if not 1 <= len(pts) <= 4:
+        return None
+    los, las = [p[0] for p in pts], [p[1] for p in pts]
+    if min(los) < 25.6 or max(los) > 45 or min(las) < 35.8 or max(las) > 42.2:
+        return None
+    span = max(max(los) - min(los), (max(las) - min(las)) * 1.2)
+    if span > 5:
+        return None
+    az = min(2.3, 20.1 / (span * 2.2 + 6.5))
+    return (min(los) + max(los)) / 2, (min(las) + max(las)) / 2, az
+
+
 def draw_map(img, show, t, dur, W, H, u):
     d = ImageDraw.Draw(img)
-    x0, x1, y0, y1 = _fit_view(show, W, H)
+    auto = _auto_focus(show, W, H)
+    x0, x1, y0, y1 = VIEWS["tr"] if auto else _fit_view(show, W, H)
     k = math.cos(math.radians((y0 + y1) / 2))
     mw = W * 1.04
     sc = mw / ((x1 - x0) * k)
@@ -182,6 +201,11 @@ def draw_map(img, show, t, dur, W, H, u):
         flon, flat = lonlat(show["focus"])
         z = eo_((t - 0.35) / 0.9)
         zoom = 1 + (float(show.get("zoom", 2.4)) - 1) * z
+        fx, fy = ccx + (flon - ccx) * z, ccy + (flat - ccy) * z
+    elif auto:
+        flon, flat, az = auto
+        z = eo_((t - 0.35) / 0.9)
+        zoom = 1 + (az - 1) * z
         fx, fy = ccx + (flon - ccx) * z, ccy + (flat - ccy) * z
 
     def P(lon, lat):
@@ -247,6 +271,7 @@ def draw_map(img, show, t, dur, W, H, u):
             if lab:
                 d.text((lx, ly + 34 * u), ST.up(lab), font=ST.F(30 * u, 800), fill=PAL["white"] + (230,), anchor="mm")
     # iğneler
+    taken = []      # 17 Ara: çakışan iğne etiketleri noktanın altına / daha yukarı kaydırılır
     for i, pin in enumerate(show.get("pins", [])):
         a = ST.cl((t - 0.35 - i * 0.3) / 0.25)
         if a <= 0:
@@ -261,7 +286,14 @@ def draw_map(img, show, t, dur, W, H, u):
         d.ellipse((x - 8 * u, py - 8 * u, x + 8 * u, py + 8 * u), fill=PAL["land"] + (255,))
         if pin.get("label"):
             f = ST.F(34 * u, 800)
-            _box_text(d, (x, py - 52 * u), ST.up(pin["label"]), f, (20, 20, 22, int(255 * a)), PAL["white"] + (int(255 * a),), 12 * u, u)
+            lw_ = f.getlength(ST.up(pin["label"])) / 2 + 22 * u
+            lx, ly = x, py - 52 * u
+            for cand in (py - 52 * u, y + 46 * u, py - 112 * u, y + 106 * u):
+                ly = cand
+                if not any(abs(lx - ox) < lw_ + ow and abs(ly - oy) < 54 * u for ox, oy, ow in taken):
+                    break
+            taken.append((lx, ly, lw_))
+            _box_text(d, (lx, ly), ST.up(pin["label"]), f, (20, 20, 22, int(255 * a)), PAL["white"] + (int(255 * a),), 12 * u, u)
     # kırmızı X
     for i, xn in enumerate(show.get("x", [])):
         a = ST.cl((t - 0.45 - i * 0.45) / 0.22)
@@ -323,7 +355,7 @@ SIGN_COL = dict(blue=(PAL["blue"], PAL["white"]), white=(PAL["white"], (20, 20, 
 def _sign(img, cx, cy, text, style, u, a=1.0, scale=1.0, pole=True, H=1920, dim=False):
     d = ImageDraw.Draw(img)
     bg, fg = SIGN_COL.get(style, SIGN_COL["blue"])
-    f = _fit(d, text, 104 * u * scale, 820 * u * scale, 900)
+    f = _fit(d, text, 104 * u * scale, 740 * u * scale, 900)   # 17 Ara: zoom kadrajında kenardan taşmasın
     w = f.getlength(text) + 90 * u * scale
     h = f.size * 1.55
     al = int(255 * a * (0.45 if dim else 1))
@@ -696,11 +728,11 @@ def draw_qmark(img, show, t, dur, W, H, u):
     a = ST.cl(t / 0.3)
     wob = math.sin(t * 4) * 4
     q = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    ImageDraw.Draw(q).text((W / 2, H * 0.40), "?", font=ST.F(760 * u * (0.85 + 0.15 * ST.eb(a)), 900), fill=(26, 22, 18, 255), anchor="mm")
-    img.alpha_composite(q.rotate(wob + 8, center=(W / 2, H * 0.4), resample=Image.BICUBIC))
+    ImageDraw.Draw(q).text((W / 2, H * 0.36), "?", font=ST.F(720 * u * (0.85 + 0.15 * ST.eb(a)), 900), fill=(26, 22, 18, 255), anchor="mm")
+    img.alpha_composite(q.rotate(wob + 8, center=(W / 2, H * 0.36), resample=Image.BICUBIC))   # 17 Ara: kelime alt yazıyla çakışmasın
     if show.get("word"):
-        f = _fit(d, ST.up(show["word"]), 130 * u, W * 0.85, 900)
-        d.text((W / 2, H * 0.64), ST.up(show["word"]), font=f, fill=(26, 22, 18, int(255 * ST.cl((t - 0.4) / 0.2))), anchor="mm")
+        f = _fit(d, ST.up(show["word"]), 130 * u, W * 0.76, 900)
+        d.text((W / 2, H * 0.59), ST.up(show["word"]), font=f, fill=(26, 22, 18, int(255 * ST.cl((t - 0.4) / 0.2))), anchor="mm")
 
 
 DRAW = dict(map=draw_map, sign=draw_sign, doc=draw_doc, podium=draw_podium, rank=draw_rank, ratio=draw_ratio,

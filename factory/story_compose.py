@@ -92,11 +92,11 @@ def _backdrop(path, W, H):
         a = np.array(im).astype(np.float32)
         g = a.mean(-1, keepdims=True)
         tone = np.array(ST.C["paper"], np.float32) / 255
-        a = (g * 0.75 + a * 0.25) * tone
+        a = (g * 0.50 + a * 0.50) * tone     # 17 Ara: arka planlar fazla gri/koyu kalıyordu
         hh, ww = a.shape[:2]
         yy, xx = np.mgrid[0:hh, 0:ww].astype(np.float32)
         d = np.sqrt(((xx - ww / 2) / (ww / 2)) ** 2 + ((yy - hh / 2) / (hh / 2)) ** 2)
-        a *= (0.30 * np.clip(1.25 - 0.75 * d, 0.25, 1))[..., None]
+        a *= (0.40 * np.clip(1.25 - 0.75 * d, 0.25, 1))[..., None]
         out = a.astype(np.float32)
     except Exception as e:
         print("  [arka plan] okunamadı:", path, type(e).__name__)
@@ -127,8 +127,9 @@ def assign_backdrops(segs, extra=None):
 # 28 Kas: infografik sahneleri 3-5 sn tek görüntüde kalıyordu (referansta ~1-1,5 sn'de bir yeni görüntü).
 # Uzun infografik beat'leri alt çekimlere bölünür: her ~1,4 sn'de hızlı "snap zoom" ile yeni kadraj
 # (yakın plan / geniş / yana kaymış) + 0,08 sn flaş. Ardışık beat'lerde kadraj sırası farklı başlar.
-MG_FRAMES = [(1.0, 0.0, 0.0, 0.0), (1.22, 0.0, -0.015, -1.2), (1.12, 0.06, 0.0, 1.0), (1.26, -0.05, -0.01, 0.0),
-             (1.08, -0.05, 0.05, -0.8)]
+# 17 Ara: 1,22-1,26x kadrajlarda tabela/etiket yazıları kenarda kesiliyordu -> en fazla 1,15x, daha az yana kayma.
+MG_FRAMES = [(1.0, 0.0, 0.0, 0.0), (1.14, 0.0, -0.015, -1.2), (1.08, 0.025, 0.0, 1.0), (1.15, -0.015, -0.01, 0.0),
+             (1.06, -0.025, 0.03, -0.8)]
 
 
 def _mg_reframe(fr, t, D, bi, cx, cy):
@@ -573,7 +574,9 @@ FOREIGN_TRAPS = ("tallinn", "estonia", "neitsitorn", "kiek in de", "baku", "bak�
                  "ganjali", "bazar-e", "bazaar-e", "timcheh", "timche", "saray-e", "semnan", "urmia", "persian",
                  "persia", "chador", "muqarnas", "qajar", "safavid",
                  # 15 Ara: aynı adlı siyasetçiler
-                 "politician", "siyasetçi")
+                 "politician", "siyasetçi",
+                 # 17 Ara: 'Troy Museum' -> New York eyaletindeki Troy şehrinin silüeti; 'Nicholas of Myra' -> İngiliz köy kilisesi
+                 "geograph.org", "church of st nicholas of myra", "church_of_st_nicholas_of_myra", "troy, ny", "troy ny", "rensselaer", "troy, michigan", "troy, alabama", "troy, ohio", "rapper")
 
 # 13 Ara: yer adı kilidi — arama bilinen bir yeri adlandırıyorsa (Grand Bazaar, Maiden's Tower, Zeugma…)
 # dosya adında o yerin hiçbir karşılığı geçmeyen sonuçlar geriye itilir ve b-roll havuzuna alınmaz.
@@ -606,6 +609,9 @@ PLACE_ANCHORS = [
     # 16 Ara: 'St. Nicholas Church Demre' → İngiltere'deki köy kilisesi 'AZİZ NİKOLAOS KİLİSESİ' etiketiyle çıkmıştı
     (("demre", "myra"), ("demre", "myra", "kale antalya")),
     (("patara",), ("patara",)),
+    (("troy ", "hisarlik", "troya"), ("hisarl", "troja", "truva", "troya", "canakkale", "çanakkale", "troy archaeolog",
+                                     "trojan", "priam", "homer", "troy museum", "troy wall", "troy gold", "troy gate", "troy horse", "ancient troy", "walls of troy", "troy ruins", "turkey", "schliemann", "archaeological site of troy")),
+    (("canakkale", "çanakkale"), ("canakkale", "çanakkale", "dardanel")),
     (("basilica di san nicola", "bari italy"), ("bari", "san nicola")),
     (("kangal", "anatolian shepherd"), ("kangal", "karabaş", "karabas", "anatolian shepherd")),
 ]
