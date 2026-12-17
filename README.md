@@ -4,9 +4,9 @@
 
 **748 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** kuyruk boş
+**Sıradaki konular:** Dizi: Truva'nın Gerçek Hikâyesi → Dizi: Efes'in Sırları → Series: Secrets of Ephesus (EN) → Dizi: Kangal'ın Sırları → Series: Secrets of the Kangal (EN) → Dizi: Noel Baba'nın Gerçek Hikâyesi → Series: The Real Santa Claus (EN) → Dizi: Hattuşa'nın Sırları → Series: Secrets of Hattusa (EN)
 
-Zapier yükleme çağrısı (toplam): 81 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 84 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|
