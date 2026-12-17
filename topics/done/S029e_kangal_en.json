@@ -226,10 +226,9 @@
      "show": {
       "type": "photo",
       "search": "Kangal puppy lambs",
-      "label": "WITH LAMBS",
+      "label": "KANGAL PUPPIES",
       "extra": 2,
-      "ai": "a chubby fawn Kangal puppy dog with black muzzle and floppy black ears sitting next to three white woolly lambs on straw inside a stone barn, all animals clearly visible, soft morning light, realistic documentary photograph, no people, no deer, no text",
-      "ai_first": true
+      "commons": "Kangal puppies.jpg"
      }
     },
     {
@@ -276,10 +275,9 @@
      "show": {
       "type": "photo",
       "search": "wolves sheep night",
-      "label": "NIGHT WATCH",
+      "label": "KANGAL",
       "extra": 2,
-      "ai": "a big fawn Kangal dog with black muzzle and black floppy ears standing guard in front of white sheep on a snowy hill under a bright full moon, the dog is the main subject in the centre, realistic documentary photograph, brightly moonlit, only animals, no people, no text",
-      "ai_first": true
+      "commons": "Kangal Shepherd Dog front profile.jpg"
      }
     },
     {
@@ -397,10 +395,9 @@
      "show": {
       "type": "photo",
       "search": "guard dog goats Namibia",
-      "label": "ON DUTY",
+      "label": "ANATOLIAN SHEPHERD",
       "extra": 2,
-      "ai": "a big fawn Kangal dog with black muzzle standing in the foreground centre, a herd of brown and white goats walking right behind it, dry African savanna, bright late afternoon light, realistic documentary photograph, the dog is the main subject, no people, no text",
-      "ai_first": true
+      "commons": "Anatolian Shepherd Dog 01.jpg"
      }
     },
     {
