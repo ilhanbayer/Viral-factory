@@ -1,0 +1,5 @@
+AI_CITY="aerial reconstruction of the Bronze Age Hittite capital Hattusa on a rocky Anatolian hillside, long mudbrick and stone city walls with square towers, flat roofed houses and a large temple, bright daylight, realistic documentary reconstruction"
+AI_KINGS="two Bronze Age scribes in long simple robes pressing wedge shaped signs into a wet clay tablet on a wooden table, bright window light, close view of the hands and the tablet, realistic documentary reenactment"
+AI_SILVER="an ancient polished silver tablet engraved with rows of small wedge shaped cuneiform signs lying on red cloth, bright museum light, sharp focus, realistic documentary photograph, no people"
+AI_FAMINE="dry cracked farmland with withered wheat in central Anatolia in the Bronze Age, a small family with a loaded ox cart walking away from a distant walled city, bright hazy daylight, realistic documentary reconstruction, faces small"
+AI_FIRE="a Bronze Age hillside city with mudbrick towers burning at dusk, orange flames and thick smoke, no people, clearly lit, realistic documentary reconstruction"

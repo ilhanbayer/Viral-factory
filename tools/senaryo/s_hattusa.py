@@ -1,0 +1,86 @@
+import sys; sys.path.insert(0,'.')
+from series import *
+from s_hattusa_ai import *
+TAGS=["#hattuşa","#hititler","#çorum","#tarih","#ilginçbilgiler","#shorts"]
+KAY="\n\nKaynak: UNESCO, Birleşmiş Milletler (UN Gifts), Smithsonian Magazine, Würzburg Üniversitesi, Cornell Üniversitesi, World History Encyclopedia."
+HM=["hattus","hattuş","bogazk","boğazk"]
+def H(q,l,**k): return P("Hattusa "+q,l,must=HM,**k)
+BR=["Hattusa Lion Gate","Hattusa ruins","Hattusa city wall","Hattusa Yerkapi"]
+parts=[
+dict(title="Çorum'daki Kayıp İmparatorluk Başkenti 🦁 Bölüm 1 #shorts",desc="Hattuşa, Çorum Boğazkale'de Hitit İmparatorluğu'nun başkentiydi: 6 kilometreyi aşan surlar, anıtsal kapılar. Kalıntıları 1834'te Charles Texier buldu; 1986'dan beri UNESCO Dünya Mirası."+KAY,tags=TAGS,
+ thumb={"lines":["ÇORUM'DA","İMPARATORLUK"],"red":1,"photo_search":"Hattusa Lion Gate"},broll=BR,
+ beats=[
+ ("Çorum'da bir *imparatorluk başkenti* yatıyor.",H("Lion Gate","ASLANLI KAPI · HATTUŞA"),"hit"),
+ ("Adı *Hattuşa*. Hititlerin başkenti, Boğazkale'de.",MAP(pins=[{"at":"Çorum","label":"Hattuşa"},{"at":"Ankara","label":"Ankara"}],fill=["Çorum"],title="ÇORUM")),
+ ("Şehrin surları *6 kilometreyi* aşıyordu.",NU("6","KİLOMETRE SUR")),
+ ("En parlak döneminde böyle *kalabalık* bir kentti.",P("Hattusa reconstruction","HATTUŞA",ai=AI_CITY,ai_first=True)),
+ ("Tahminlere göre *40 binden fazla* insan yaşıyordu.",DOC("TAHMİN","HATTUŞA NÜFUSU","40.000","KİŞİ",sub="EN PARLAK DÖNEM")),
+ ("Sonra şehir *terk edildi* ve adı unutuldu.",TAPE("UNUTULDU · UNUTULDU"),"riser"),
+ ("*1834'te* Fransız gezgin Charles Texier kalıntıları buldu.",H("ruins","1834 · KEŞİF")),
+ ("Ama kimin şehri olduğunu *bilmiyordu*.",QM("KİMİN ŞEHRİ?")),
+ ("Cevap topraktan çıktı: *30 bine yakın* kil tablet!",P("Hittite cuneiform tablet","HİTİT TABLETLERİ",must=["hitt","hatt","cuneiform","bogazk","boğazk"])),
+ ("İçlerinden biri *dünya tarihini* değiştirdi.",T(["BÖLÜM 2","İLK BARIŞ","ANTLAŞMASI"])),
+ ("Kaçırmamak için *takip et*.",FOL)]),
+dict(title="Dünyanın En Eski Barış Antlaşması Bizde 🕊️ Bölüm 2 #shorts",desc="Hitit Kralı III. Hattuşili ile Mısır Firavunu II. Ramses arasındaki antlaşma, bilinen en eski yazılı barış antlaşması sayılıyor (BM'ye göre MÖ 1269). Kil tableti İstanbul Arkeoloji Müzesi'nde; bakır kopyasını Türkiye 24 Eylül 1970'te BM'ye hediye etti. Eylül 2026'da Hattuşa'da yeni bir parçasının bulunduğu açıklandı."+KAY,tags=TAGS,
+ thumb={"lines":["İLK BARIŞ","ANTLAŞMASI"],"red":1,"photo_search":"Kadesh treaty tablet"},broll=["Treaty of Kadesh","Ramesses II statue","Hattusa ruins","Hittite cuneiform tablet"],
+ beats=[
+ ("Bilinen *en eski barış antlaşması* Çorum'dan çıktı.",P("Treaty of Kadesh tablet","KADEŞ ANTLAŞMASI",must=["kadesh","kadeş","qadesh","treaty"]),"hit"),
+ ("Bir yanda *Hititler*, bir yanda *Mısır*.",SPLIT("HİTİTLER","MISIR","SAVAŞ")),
+ ("Karşı taraftaki firavun, ünlü *II. Ramses'ti*.",P("Ramesses II statue","II. RAMSES",must=["rames","ramses"])),
+ ("Yaklaşık *3.300 yıl önce* barış imzaladılar.",NU("3.300","YIL ÖNCE"),"riser"),
+ ("Asıl metin *gümüş tabletlere* yazılmıştı. Onlar kayıp.",P("silver tablet cuneiform","GÜMÜŞ TABLET",ai=AI_SILVER,ai_first=True)),
+ ("Bize kil kopyası kaldı: bugün *İstanbul'da*.",SIGN("ARKEOLOJİ MÜZESİ","brown",tag="İSTANBUL")),
+ ("Bakır kopyası ise *Birleşmiş Milletler* binasında!",DOC("BM HEDİYELERİ","ANTLAŞMA KOPYASI","1970","YILI",sub="TÜRKİYE'NİN HEDİYESİ")),
+ ("Ve *Eylül 2026*: Hattuşa'da yeni bir parça açıklandı.",H("Buyukkale","BÜYÜKKALE · HATTUŞA")),
+ ("Üzerinde yazan: kaçanların *evleri yıkılmasın*.",TAPE("EVLERİ YIKILMASIN")),
+ ("3.300 yıl önce *insan hakları* gibi, değil mi?",SPLIT("KESİNLİKLE","ABARTMA","SENCE?")),
+ ("Bölüm 3'te: surun altındaki *gizli tünel*.",T(["BÖLÜM 3","GİZLİ","TÜNEL"])),
+ ("Kaçırmamak için *takip et*.",FOL)]),
+dict(title="Surun Altındaki 3 Bin Yıllık Tünel 🕳️ Bölüm 3 #shorts",desc="Hattuşa'daki Yerkapı tüneli 71 metre uzunluğunda, 3 metreden biraz yüksek ve hâlâ yürünebiliyor. Ağustos 2022'de içinde 249 Anadolu hiyeroglifi tespit edildi. Üstündeki kapının sfenkslerinden biri 1917'de restorasyon için Almanya'ya gitti, 2011'de geri döndü."+KAY,tags=TAGS,
+ thumb={"lines":["GİZLİ","TÜNEL"],"red":1,"photo_search":"Hattusa Yerkapi tunnel"},broll=["Hattusa Yerkapi","Hattusa Sphinx Gate","Hattusa tunnel","Hattusa city wall"],
+ beats=[
+ ("Bu tünel *3 bin yıldan* eski ve hâlâ içinden geçiliyor.",H("Yerkapi tunnel","YERKAPI TÜNELİ"),"hit"),
+ ("Yer *Hattuşa*. Adı Yerkapı.",SIGN("YERKAPI","brown",tag="HATTUŞA")),
+ ("Uzunluğu tam *71 metre*.",NU("71","METRE TÜNEL")),
+ ("Kemer bilinmiyordu; taşları *üst üste kaydırarak* kapattılar.",H("postern","BİNDİRME TAVAN")),
+ ("2022'de içinde bir şey fark edildi: *249 işaret*!",DOC("TESPİT","HİYEROGLİF","249","İŞARET",sub="AĞUSTOS 2022"),"riser"),
+ ("Hepsi *boyayla* yazılmış Anadolu hiyeroglifi.",P("Anatolian hieroglyphs Hattusa","ANADOLU HİYEROGLİFİ",must=["hierogl","hattus","luwian","hiyerog"])),
+ ("Tünelin tepesinde *sfenksler* nöbet tutuyordu.",H("Sphinx Gate","SFENKSLİ KAPI")),
+ ("Biri 1917'de *Almanya'ya* gitti. Onarım için.",MAP(route={"from":[34.6,40.0],"to":[13.4,52.5],"from_label":"Hattuşa","to_label":"Berlin"},view="med",title="1917")),
+ ("Ancak *2011'de* dönebildi.",SPLIT("1917","2011","94 YIL")),
+ ("Şimdi yeniden *Boğazkale'de*.",P("Bogazkoy Sphinx","HATTUŞA SFENKSİ",must=["sphinx","sfenks"])),
+ ("Bölüm 4'te: kimsenin çözemediği *yeşil taş*.",T(["BÖLÜM 4","GİZEMLİ","YEŞİL TAŞ"])),
+ ("*Takip et* ki kaçırma.",FOL)]),
+dict(title="Hattuşa'daki Yeşil Taşın Sırrı Ne? 💚 Bölüm 4 #shorts",desc="Hattuşa Büyük Tapınak kalıntılarındaki küp biçimli, parlatılmış yeşil taş yaklaşık 1 ton. Serpantinit ya da nefrit olduğu düşünülüyor. Ne işe yaradığı bilinmiyor: heykel kaidesi, taht, sunak gibi görüşler var ama hiçbiri kanıtlanmadı."+KAY,tags=TAGS,
+ thumb={"lines":["BU TAŞ","NE?"],"red":1,"photo_search":"Hattusa green stone"},broll=["Hattusa green stone","Hattusa Great Temple","Hattusa ruins","Hattusa Lion Gate"],
+ beats=[
+ ("Bu *yeşil taşın* ne işe yaradığını kimse bilmiyor.",H("green stone","YEŞİL TAŞ · HATTUŞA"),"hit"),
+ ("Küp gibi kesilmiş, *cam gibi* parlatılmış.",H("Green Stone Great Temple","BÜYÜK TAPINAK")),
+ ("Ağırlığı yaklaşık *1 ton*.",NU("1","TON")),
+ ("Çevrede ona benzeyen *başka taş yok*.",TAPE("BENZERİ YOK"),"riser"),
+ ("Belki *Toroslardan* getirildi. O da kesin değil.",MAP(pins=[{"at":"Çorum","label":"Hattuşa"},{"at":"Niğde","label":"Toroslar?"}],title="NEREDEN?")),
+ ("Bazılarına göre bir *tanrı heykelinin* kaidesiydi.",SIGN("HEYKEL KAİDESİ","blue",tag="1. GÖRÜŞ")),
+ ("Bazılarına göre *kralın tahtı*.",SIGN("KRAL TAHTI","brown",tag="2. GÖRÜŞ")),
+ ("Bazılarına göre *sunak*.",SIGN("SUNAK","green",tag="3. GÖRÜŞ")),
+ ("Hiçbirinin *kanıtı* yok.",QM("NE İŞE YARAR?")),
+ ("Halk ona *dilek taşı* diyor; dokunup dilek tutanlar var.",H("Great Temple","DİLEK TAŞI")),
+ ("Sence *hangisi*? Yorumlara yaz!",SPLIT("TAHT","SUNAK","SENCE?")),
+ ("Bölüm 5'te: bu imparatorluk *nasıl yok oldu*?",T(["BÖLÜM 5","SON","GÜNLER"])),
+ ("*Takip et*, finali kaçırma.",FOL)]),
+dict(title="Hitit İmparatorluğu Neden Çöktü? 🔥 Bölüm 5 #shorts",desc="Cornell Üniversitesi'nden Sturt Manning ve ekibi, Gordion'daki ardıç ağaçlarının halkalarında MÖ 1198-1196 civarında (±3 yıl) üç yıl üst üste ağır kuraklık buldu (Nature, 2023). Kuraklık tek neden olmayabilir. 2023'te Hattuşa tabletlerinde daha önce bilinmeyen Kalaşma dili de bulundu."+KAY,tags=TAGS,
+ thumb={"lines":["NEDEN","ÇÖKTÜ?"],"red":1,"photo_search":"Hattusa ruins"},broll=["Hattusa ruins","Yazilikaya Hittite relief","Hattusa city wall","Gordion Midas Mound"],
+ beats=[
+ ("Üç *kurak yıl* koca bir imparatorluğu yıkmış olabilir.",H("city wall","HATTUŞA SURLARI"),"hit"),
+ ("İpucu bir *ağacın halkalarında* saklıydı.",P("tree rings juniper","AĞAÇ HALKALARI",must=["ring","halka","dendro"])),
+ ("Araştırmacılar Gordion'daki *ardıç kütüklerini* inceledi.",P("Gordion tumulus Midas Mound","GORDİON · MİDAS HÖYÜĞÜ",must=["gordion","midas"])),
+ ("Üç yıl üst üste *ağır kuraklık* çıktı.",DOC("NATURE · 2023","KURAKLIK","3","YIL",sub="MÖ 1198-1196 CİVARI"),"riser"),
+ ("Tarlalar kurudu, *ambarlar boşaldı*.",P("drought field Anatolia","KURAKLIK",ai=AI_FAMINE,ai_first=True)),
+ ("Halkın çoğu gitti, şehir *yandı*.",P("burning ancient city","SON GÜNLER",ai=AI_FIRE,ai_first=True)),
+ ("Kuraklık belki *tek neden* değil. Ama ağır bir darbe.",SPLIT("KURAKLIK","SAVAŞ","HANGİSİ?")),
+ ("Geriye *kil tabletler* kaldı.",P("Hittite cuneiform tablet","HİTİT TABLETİ",must=["hitt","hatt","cuneiform","bogazk","boğazk"])),
+ ("2023'te birinden *bilinmeyen bir dil* çıktı: Kalaşma dili!",SIGN("KALAŞMA DİLİ","blue",tag="2023 · YENİ DİL")),
+ ("Kazılar sürüyor. Daha *neler* çıkacak?",QM("SIRADA NE VAR?")),
+ ("Hattuşa'ya *gittin mi*? Yorumlara yaz!",SPLIT("GİTTİM","GİTMEDİM","SEN?")),
+ ("Yeni dizi için *takip et*.",FOL)]),
+]
+build("S031_hattusa","Dizi: Hattuşa'nın Sırları","İLGİNÇ BİLGİLER","dosya",["Hattusa Lion Gate","Hattusa ruins"],parts,"Hattuşa'nın Sırları")

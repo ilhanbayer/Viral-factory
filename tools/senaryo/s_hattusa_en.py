@@ -1,0 +1,90 @@
+import sys; sys.path.insert(0,'.')
+from series import *
+from s_hattusa_ai import *
+TAGS=["#hittites","#hattusa","#turkiye","#history","#archaeology","#shorts"]
+KAY="\n\nSources: UNESCO, United Nations (UN Gifts), Smithsonian Magazine, University of Würzburg, Cornell University, World History Encyclopedia, Artnet."
+HM=["hattus","hattuş","bogazk","boğazk"]
+FOL={"type":"icon","name":"eye","label":"FOLLOW · NEXT PART"}
+def H(q,l,**k): return P("Hattusa "+q,l,must=HM,**k)
+BR=["Hattusa Lion Gate","Hattusa ruins","Hattusa city wall","Hattusa Yerkapi"]
+parts=[
+dict(title="The Lost Capital of a Forgotten Empire 🦁 Part 1 #shorts",desc="Hattusa in Boğazkale, Çorum, Türkiye was the capital of the Hittite Empire, with more than 6 km of walls and monumental gates. Charles Texier found the ruins in 1834. UNESCO World Heritage since 1986."+KAY,tags=TAGS,
+ thumb={"lines":["THE LOST","EMPIRE"],"red":1,"photo_search":"Hattusa Lion Gate"},broll=BR,
+ beats=[
+ ("This empire fought Egypt. Then the world *forgot* it.",H("Lion Gate","THE LION GATE"),"hit"),
+ ("Its capital was *Hattusa*, in the middle of Türkiye.",MAP(pins=[{"at":"Çorum","label":"Hattusa"},{"at":"Ankara","label":"Ankara"}],fill=["Çorum"],title="TÜRKİYE")),
+ ("The people? The *Hittites*.",SIGN("THE HITTITES","brown",tag="BRONZE AGE")),
+ ("Their city walls ran for over *6 kilometers*.",NU("6","KM OF WALLS")),
+ ("At its peak, it looked *something like this*.",P("Hattusa reconstruction","HATTUSA",ai=AI_CITY,ai_first=True)),
+ ("Maybe *40,000 people* lived here.",DOC("ESTIMATE","POPULATION","40,000","PEOPLE",sub="AT ITS PEAK")),
+ ("Then it was *abandoned*.",TAPE("ABANDONED · FORGOTTEN"),"riser"),
+ ("In *1834*, a French explorer stumbled on the ruins.",H("ruins","FOUND IN 1834")),
+ ("He had no idea *whose* city it was.",QM("WHOSE CITY?")),
+ ("The answer was in the dirt: almost *30,000 clay tablets*.",P("Hittite cuneiform tablet","HITTITE TABLETS",must=["hitt","hatt","cuneiform","bogazk","boğazk"])),
+ ("One of them made *history*.",T(["PART 2","THE FIRST","PEACE DEAL"],2)),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="The World's Oldest Peace Treaty 🕊️ Part 2 #shorts",desc="The treaty between the Hittite king Hattusili III and Ramses II is the oldest known peace treaty (the UN dates it to 1269 BC). A clay copy is in Istanbul; Türkiye gave a copper replica to the UN on September 24, 1970. In September 2026, a new fragment from Hattusa was announced."+KAY,tags=TAGS,
+ thumb={"lines":["OLDEST","PEACE DEAL"],"red":1,"photo_search":"Kadesh treaty tablet"},broll=["Treaty of Kadesh","Ramesses II statue","Hattusa ruins","Hittite cuneiform tablet"],
+ beats=[
+ ("This is the *oldest peace treaty* we know of.",P("Treaty of Kadesh tablet","TREATY OF KADESH",must=["kadesh","kadeş","qadesh","treaty"]),"hit"),
+ ("On one side, the *Hittites*. On the other, *Egypt*.",SPLIT("HITTITES","EGYPT","AT WAR")),
+ ("Their rival was *Ramses the Second* himself.",P("Ramesses II statue","RAMSES II",must=["rames","ramses"])),
+ ("About *3,300 years ago*, they made peace.",NU("3,300","YEARS AGO"),"riser"),
+ ("The originals were written on *silver*. They're lost.",P("silver tablet cuneiform","SILVER TABLET",ai=AI_SILVER,ai_first=True)),
+ ("But a *clay copy* survived. It's in Istanbul.",SIGN("ISTANBUL","brown",tag="THE CLAY COPY")),
+ ("And a copper replica hangs at the *United Nations*.",DOC("UN GIFTS","TREATY REPLICA","1970","YEAR",sub="GIFT OF TÜRKİYE")),
+ ("Then, *September 2026*: a new piece was announced.",H("Buyukkale","HATTUSA · TÜRKİYE")),
+ ("It's about people who *ran away*.",TAPE("DO NOT DESTROY THEIR HOMES")),
+ ("Send them back, but *don't destroy* their homes.",SPLIT("AHEAD OF ITS TIME","JUST POLITICS","YOUR TAKE?")),
+ ("Part 3: the *tunnel* under the wall.",T(["PART 3","THE SECRET","TUNNEL"],2)),
+ ("*Follow* so you don't miss it.",FOL)]),
+dict(title="Walk Through a 3,000-Year-Old Tunnel 🕳️ Part 3 #shorts",desc="The Yerkapı tunnel at Hattusa is 71 metres long, just over 3 metres high, and you can still walk through it. In August 2022, 249 Anatolian hieroglyphs were identified inside. One sphinx from the gate above went to Germany for restoration in 1917 and came back in 2011."+KAY,tags=TAGS,
+ thumb={"lines":["SECRET","TUNNEL"],"red":1,"photo_search":"Hattusa Yerkapi tunnel"},broll=["Hattusa Yerkapi","Hattusa Sphinx Gate","Hattusa tunnel","Hattusa city wall"],
+ beats=[
+ ("This tunnel is over *3,000 years old*. You can still walk through.",H("Yerkapi tunnel","THE YERKAPI TUNNEL"),"hit"),
+ ("It runs under the walls of *Hattusa*, Türkiye.",SIGN("HATTUSA","brown",tag="TÜRKİYE")),
+ ("It's *71 meters* long.",NU("71","METERS LONG")),
+ ("No true arch. They just *stacked* huge stones inward.",H("postern","STACKED STONES")),
+ ("In 2022, someone noticed *249 signs* on the walls!",DOC("FOUND INSIDE","HIEROGLYPHS","249","SIGNS",sub="AUGUST 2022"),"riser"),
+ ("Not Egyptian. *Anatolian* hieroglyphs.",P("Anatolian hieroglyphs Hattusa","ANATOLIAN HIEROGLYPHS",must=["hierogl","hattus","luwian"])),
+ ("Right above it, *sphinxes* guarded a gate.",H("Sphinx Gate","THE SPHINX GATE")),
+ ("One went to *Germany* in 1917. For repairs.",MAP(route={"from":[34.6,40.0],"to":[13.4,52.5],"from_label":"Hattusa","to_label":"Berlin"},view="med",title="1917")),
+ ("It came home in *2011*.",SPLIT("1917","2011","94 YEARS")),
+ ("Some *repair job*, huh?",P("Bogazkoy Sphinx","THE HATTUSA SPHINX",must=["sphinx","sfenks"])),
+ ("Part 4: the green stone *nobody* can explain.",T(["PART 4","THE GREEN","STONE"],2)),
+ ("*Follow* along.",FOL)]),
+dict(title="Nobody Knows What This Green Stone Is 💚 Part 4 #shorts",desc="In the ruins of Hattusa's Great Temple sits a polished green cube weighing about a ton (2,200 lb), either serpentinite or nephrite. A statue base, a throne and an altar have all been suggested. None of these ideas has been proven."+KAY,tags=TAGS,
+ thumb={"lines":["WHAT IS","THIS?"],"red":1,"photo_search":"Hattusa green stone"},broll=["Hattusa green stone","Hattusa Great Temple","Hattusa ruins","Hattusa Lion Gate"],
+ beats=[
+ ("Nobody knows what this *green stone* is for.",H("green stone","THE GREEN STONE"),"hit"),
+ ("It's a polished cube in the ruins of a *temple*.",H("Green Stone Great Temple","THE GREAT TEMPLE")),
+ ("It weighs about *2,200 pounds*.",NU("2,200","POUNDS")),
+ ("And there's reportedly *nothing like it* around.",TAPE("ONE OF A KIND"),"riser"),
+ ("It may have come from the *Taurus Mountains*, far to the south.",MAP(pins=[{"at":"Çorum","label":"Hattusa"},{"at":"Niğde","label":"Taurus?"}],title="FROM WHERE?")),
+ ("Idea one: a *statue* stood on it.",SIGN("STATUE BASE","blue",tag="IDEA 1")),
+ ("Idea two: it was a *throne*.",SIGN("A THRONE","brown",tag="IDEA 2")),
+ ("Idea three: an *altar*.",SIGN("AN ALTAR","green",tag="IDEA 3")),
+ ("The proof? *There isn't any*.",QM("ANY PROOF?")),
+ ("Today, people touch it and *make a wish*.",H("Great Temple","THE WISHING STONE")),
+ ("What's *your* guess? Tell me below.",SPLIT("THRONE","ALTAR","YOU PICK")),
+ ("Part 5: how the empire *died*.",T(["PART 5","THE LAST","DAYS"],2)),
+ ("*Follow* for the finale.",FOL)]),
+dict(title="Three Dry Years Broke an Empire 🔥 Part 5 #shorts",desc="Cornell's Sturt Manning and colleagues found three straight years of severe drought around 1198-1196 BC (plus or minus three years) in juniper wood from Gordion (Nature, 2023). Drought may not be the only cause of the Hittite collapse. In 2023, a previously unknown language, Kalašma, was identified on a tablet from Hattusa."+KAY,tags=TAGS,
+ thumb={"lines":["HOW IT","ENDED"],"red":1,"photo_search":"Hattusa ruins"},broll=["Hattusa ruins","Yazilikaya Hittite relief","Hattusa city wall","Gordion Midas Mound"],
+ beats=[
+ ("Three *dry years* may have broken an empire.",H("city wall","THE WALLS OF HATTUSA"),"hit"),
+ ("The clue was hiding in *tree rings*.",P("tree rings juniper","TREE RINGS",must=["ring","dendro"])),
+ ("Scientists studied juniper logs from a *royal tomb* at Gordion.",P("Gordion tumulus Midas Mound","GORDION · MIDAS MOUND",must=["gordion","midas"])),
+ ("They found *three years* of severe drought in a row.",DOC("NATURE · 2023","DROUGHT","3","YEARS",sub="AROUND 1198-1196 BC"),"riser"),
+ ("Crops failed. People *left*.",P("drought field Anatolia","THE DROUGHT",ai=AI_FAMINE,ai_first=True)),
+ ("And the capital *burned*.",P("burning ancient city","THE LAST DAYS",ai=AI_FIRE,ai_first=True)),
+ ("Was it *only* the drought? Probably not.",SPLIT("DROUGHT","WAR","OR BOTH?")),
+ ("But their *clay tablets* survived.",P("Hittite cuneiform tablet","A HITTITE TABLET",must=["hitt","hatt","cuneiform","bogazk","boğazk"])),
+ ("In 2023, one revealed a language *nobody knew existed*.",SIGN("KALASHMA","blue",tag="2023 · NEW LANGUAGE")),
+ ("And they're *still digging*.",QM("WHAT'S NEXT?")),
+ ("Had you *heard* of the Hittites? Be honest!",SPLIT("YES","NEVER","BE HONEST")),
+ ("*Follow* for the next series.",FOL)]),
+]
+build("S031e_hattusa_en","Series: Secrets of Hattusa (EN)","HIDDEN TÜRKİYE","dosya",["Hattusa Lion Gate","Hattusa ruins"],parts,"Secrets of Hattusa",
+      lang="en",voice={"engine":"edge","speaker":"christopher","rate":"+0%","pitch":"-2Hz"},logo={"brand":"HIDDEN TÜRKİYE","mono":"HT"},
+      tail=lambda k,n: f"\n\nSeries: Secrets of Hattusa — Part {k}/{n}. Watch all parts on the channel.")
