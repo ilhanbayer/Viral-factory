@@ -576,7 +576,8 @@ FOREIGN_TRAPS = ("tallinn", "estonia", "neitsitorn", "kiek in de", "baku", "bak�
                  # 15 Ara: aynı adlı siyasetçiler
                  "politician", "siyasetçi",
                  # 17 Ara: 'Troy Museum' -> New York eyaletindeki Troy şehrinin silüeti; 'Nicholas of Myra' -> İngiliz köy kilisesi
-                 "geograph.org", "church of st nicholas of myra", "church_of_st_nicholas_of_myra", "troy, ny", "troy ny", "rensselaer", "troy, michigan", "troy, alabama", "troy, ohio", "rapper")
+                 "geograph.org", "church of st nicholas of myra", "church_of_st_nicholas_of_myra", "troy, ny", "troy ny", "rensselaer", "troy, michigan", "troy, alabama", "troy, ohio", "rapper", "myra (oslo)",
+                 "nicholas church demre 024", "nicholas_church_demre_024")   # 024.jpg: müze bileti ve 1.000 TL karekodu
 
 # 13 Ara: yer adı kilidi — arama bilinen bir yeri adlandırıyorsa (Grand Bazaar, Maiden's Tower, Zeugma…)
 # dosya adında o yerin hiçbir karşılığı geçmeyen sonuçlar geriye itilir ve b-roll havuzuna alınmaz.
