@@ -1,0 +1,736 @@
+{
+ "id": "S017_efes",
+ "format": "story",
+ "title": "Dizi: Efes'in Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Ephesus",
+  "Selcuk",
+  "Izmir"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Bu antik liman şehri bugün denizden *kilometrelerce* uzakta.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Library of Celsus",
+      "label": "EFES · İZMİR",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Burası İzmir Selçuk'taki *Efes*, Roma'nın en büyük şehirlerinden biri.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "İzmir",
+        "label": "Efes"
+       }
+      ],
+      "focus": "İzmir",
+      "zoom": 2.6
+     }
+    },
+    {
+     "say": "Gemiler bir zamanlar şehrin tam önüne *yanaşıyordu*.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus harbour",
+      "label": "ANTİK LİMAN",
+      "extra": 2,
+      "ai": "busy Roman harbour of Ephesus in the 2nd century, wooden merchant ships docked at a marble quay, colonnaded street leading to the city, sunny morning, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Limandan şehre *Arkadyan Caddesi* uzanıyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Arcadian Street",
+      "label": "ARKADYAN CADDESİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Ama *Küçük Menderes* nehri yüzyıllarca alüvyon taşıdı.",
+     "show": {
+      "type": "photo",
+      "search": "Kucuk Menderes river",
+      "label": "KÜÇÜK MENDERES",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Liman yavaş yavaş *doldu* ve bataklığa döndü.",
+     "show": {
+      "type": "split",
+      "top": "LİMAN",
+      "bottom": "BATAKLIK",
+      "badge": "YÜZYILLAR"
+     }
+    },
+    {
+     "say": "Bugün kalıntılar kıyıdan yaklaşık *6 ila 8 kilometre* içeride.",
+     "show": {
+      "type": "doc",
+      "org": "ÖLÇÜM",
+      "row": "DENİZE UZAKLIK",
+      "value": "8",
+      "unit": "KM",
+      "sub": "ALÜVYON DOLGUSU · YAKLAŞIK"
+     }
+    },
+    {
+     "say": "Deniz ticareti bitince şehir de zamanla *terk edildi*.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus ruins",
+      "label": "TERK EDİLEN ŞEHİR",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Kazılar *1895'ten* beri Avusturyalı arkeologlarla sürüyor.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "EFES KAZILARI",
+      "value": "1895",
+      "unit": "YILI",
+      "sub": "AVUSTURYA ARKEOLOJİ ENSTİTÜSÜ"
+     }
+    },
+    {
+     "say": "Efes 2015'te *UNESCO* Dünya Mirası listesine girdi.",
+     "show": {
+      "type": "sign",
+      "text": "EFES",
+      "style": "brown",
+      "tag": "UNESCO · 2015"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: babasının *mezarının üstüne* yapılan kütüphane.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "MEZARIN ÜSTÜNDEKİ",
+       "KÜTÜPHANE"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "DENİZİ",
+     "KAYBETTİ"
+    ],
+    "red": 1,
+    "photo_search": "Ephesus Library of Celsus"
+   },
+   "broll": [
+    "Ephesus",
+    "Ephesus ruins",
+    "Ephesus Arcadian Street",
+    "Kucuk Menderes"
+   ],
+   "publish": {
+    "title": "Bu Liman Şehri Denizi Kaybetti 🌊 Bölüm 1 #shorts",
+    "description": "Antik Efes bir liman şehriydi; Küçük Menderes'in taşıdığı alüvyonlar limanı doldurdu ve kalıntılar bugün kıyıdan yaklaşık 6-8 km içeride. Efes 2015'ten beri UNESCO Dünya Mirası.\n\nKaynak: UNESCO, World History Encyclopedia, Britannica.\n\nDizi: Efes'in Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#efes",
+     "#selçuk",
+     "#izmir",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Efes'in en ünlü yapısı aslında bir *mezar*.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus facade",
+      "label": "CELSUS KÜTÜPHANESİ",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Vali *Celsus* MS 114'te öldü.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "VALİ CELSUS",
+      "value": "114",
+      "unit": "YILI",
+      "sub": "MS · 70 YAŞINDA"
+     }
+    },
+    {
+     "say": "Oğlu, babasının anısına onun mezarının üstüne bir *kütüphane* yaptırdı.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus",
+      "label": "OĞLUNDAN BABASINA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Celsus'un lahdi bugün hâlâ binanın *altında* duruyor.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus sarcophagus",
+      "label": "CELSUS'UN LAHDİ",
+      "extra": 2,
+      "ai": "marble Roman sarcophagus in a dim stone crypt beneath an ancient library, archaeologists' lamps, documentary photograph style",
+      "ai_first": true
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Kütüphane MS *117'de* tamamlandı.",
+     "show": {
+      "type": "building",
+      "kind": "columns",
+      "label": "CELSUS KÜTÜPHANESİ",
+      "tag": "MS 117"
+     }
+    },
+    {
+     "say": "İçinde yaklaşık *12 bin* parşömen vardı.",
+     "show": {
+      "type": "doc",
+      "org": "ÖLÇÜM",
+      "row": "PARŞÖMEN",
+      "value": "12.000",
+      "unit": "ADET",
+      "sub": "YAKLAŞIK"
+     }
+    },
+    {
+     "say": "Cephedeki dört heykel *bilgelik, erdem, akıl ve bilgiyi* temsil ediyor.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus statue Sophia",
+      "label": "SOPHIA · BİLGELİK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "262'de Gotların saldırısında iç kısım *yandı*.",
+     "show": {
+      "type": "tape",
+      "text": "YANGIN · 262"
+     }
+    },
+    {
+     "say": "Cephe ise sonradan bir *depremde* çöktü.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus earthquake ruins",
+      "label": "DEPREMDE ÇÖKTÜ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "1970'lerde arkeologlar parçaları tek tek birleştirip cepheyi *yeniden ayağa* kaldırdı.",
+     "show": {
+      "type": "photo",
+      "search": "Library of Celsus night",
+      "label": "YENİDEN AYAĞA KALKTI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bölüm 3'te: bir adamın *ünlü olmak* için yaktığı dünya harikası.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "YANAN",
+       "DÜNYA HARİKASI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "MEZARIN ÜSTÜNDE",
+     "KÜTÜPHANE"
+    ],
+    "red": 1,
+    "photo_search": "Library of Celsus facade"
+   },
+   "broll": [
+    "Library of Celsus",
+    "Library of Celsus facade",
+    "Ephesus statue Sophia",
+    "Ephesus marble"
+   ],
+   "publish": {
+    "title": "Bir Mezarın Üstüne Kütüphane Yaptılar 📚 Bölüm 2 #shorts",
+    "description": "Efes'teki Celsus Kütüphanesi MS 114-117'de vali Celsus'un anısına oğlu tarafından yaptırıldı; yaklaşık 12 bin parşömen barındırdı. Celsus'un lahdi binanın altında.\n\nKaynak: UNESCO, World History Encyclopedia, Britannica.\n\nDizi: Efes'in Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#efes",
+     "#selçuk",
+     "#izmir",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bir adam sırf *ünlü olmak* için bir dünya harikasını yaktı.",
+     "show": {
+      "type": "photo",
+      "search": "Temple of Artemis Ephesus column",
+      "label": "ARTEMİS TAPINAĞI",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Efes'teki *Artemis Tapınağı* dünyanın yedi harikasından biriydi.",
+     "show": {
+      "type": "photo",
+      "search": "Temple of Artemis model",
+      "label": "YEDİ HARİKADAN BİRİ",
+      "extra": 2,
+      "ai": "reconstruction of the gigantic marble Temple of Artemis at Ephesus with a forest of tall Ionic columns, ancient Greek visitors in front, bright daylight, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "MÖ 356'da *Herostratos* adlı bir adam tapınağı ateşe verdi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "ARTEMİS TAPINAĞI",
+      "value": "356",
+      "unit": "YILI",
+      "sub": "MÖ · KUNDAKLAMA"
+     }
+    },
+    {
+     "say": "Amacı adının *sonsuza kadar* anılmasıydı.",
+     "show": {
+      "type": "tape",
+      "text": "ÜNLÜ OLMAK İÇİN"
+     }
+    },
+    {
+     "say": "Efesliler ceza olarak adını anmayı *yasakladı*.",
+     "show": {
+      "type": "split",
+      "top": "ŞÖHRET",
+      "bottom": "UNUTULMA",
+      "badge": "CEZA"
+     }
+    },
+    {
+     "say": "Ama tarihçiler yazdı ve adı yine de *günümüze* ulaştı.",
+     "show": {
+      "type": "qmark",
+      "word": "İŞE YARADI MI?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Plutarkhos'a göre o gece *Büyük İskender* doğdu.",
+     "show": {
+      "type": "photo",
+      "search": "Alexander the Great bust",
+      "label": "BÜYÜK İSKENDER",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Tapınak daha da büyük şekilde *yeniden* yapıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Artemis of Ephesus statue",
+      "label": "EFESLİ ARTEMİS",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bugün yerinde parçalardan dikilmiş *tek bir sütun* var.",
+     "show": {
+      "type": "photo",
+      "search": "Temple of Artemis Selcuk",
+      "label": "TEK SÜTUN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Sence ünlü olmak için her şey *yapılır mı*? Yorumlara yaz.",
+     "show": {
+      "type": "split",
+      "top": "ÜNLÜ",
+      "bottom": "UNUTULMUŞ",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Bölüm 4'te: Efes'te *ortak tuvaletler* ve 25 bin kişilik tiyatro.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "EFES'TE",
+       "GÜNLÜK HAYAT"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "DÜNYA HARİKASINI",
+     "YAKTI"
+    ],
+    "red": 1,
+    "photo_search": "Temple of Artemis Ephesus column"
+   },
+   "broll": [
+    "Temple of Artemis Ephesus",
+    "Artemis of Ephesus statue",
+    "Selcuk Turkey",
+    "Ephesus ruins"
+   ],
+   "publish": {
+    "title": "Ünlü Olmak İçin Dünya Harikasını Yaktı 🔥 Bölüm 3 #shorts",
+    "description": "Dünyanın Yedi Harikası'ndan Artemis Tapınağı, MÖ 356'da Herostratos tarafından ünlü olmak için yakıldı; anlatılana göre aynı gece Büyük İskender doğdu. Bugün yerinde tek bir sütun duruyor.\n\nKaynak: UNESCO, World History Encyclopedia, Britannica.\n\nDizi: Efes'in Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#efes",
+     "#selçuk",
+     "#izmir",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Efes'te insanlar tuvalette *yan yana* oturup sohbet ederdi.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus latrines",
+      "label": "ORTAK TUVALET",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Mermer oturakların altından sürekli *akan su* geçiyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus public latrine",
+      "label": "AKAN SU",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Anlatılana göre zenginler mermer soğuk olmasın diye önce *kölelerini* oturtuyordu.",
+     "show": {
+      "type": "tape",
+      "text": "ANLATILANA GÖRE"
+     }
+    },
+    {
+     "say": "Şehrin Büyük Tiyatrosu yaklaşık *25 bin* kişilik.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Great Theatre",
+      "label": "BÜYÜK TİYATRO",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Bu, bugünkü birçok stadyumla *yarışır*.",
+     "show": {
+      "type": "doc",
+      "org": "ÖLÇÜM",
+      "row": "TİYATRO KAPASİTESİ",
+      "value": "25.000",
+      "unit": "KİŞİ",
+      "sub": "YAKLAŞIK"
+     }
+    },
+    {
+     "say": "Tiyatroya *Mermer Cadde* ile yürünüyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Marble Street",
+      "label": "MERMER CADDE",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Caddedeki bir taşta ayak izi var; bazıları bunu *dünyanın ilk reklamı* sayıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus footprint advertisement",
+      "label": "AYAK İZİ · İDDİA",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Zenginler tepedeki *Yamaç Evleri'nde* yaşıyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Terrace Houses",
+      "label": "YAMAÇ EVLERİ",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Duvarlar *fresklerle*, yerler mozaiklerle kaplıydı.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Terrace Houses mosaic",
+      "label": "FRESK VE MOZAİK",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Bazı evlerde *ısıtmalı* zemin ve akan su bile vardı.",
+     "show": {
+      "type": "split",
+      "top": "ISITMA",
+      "bottom": "AKAN SU",
+      "badge": "2 BİN YIL ÖNCE"
+     }
+    },
+    {
+     "say": "Bölüm 5'te: Efes'in en gizemli *iki efsanesi*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "EFES'İN",
+       "EFSANELERİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "TUVALETLER",
+     "ORTAKTI"
+    ],
+    "red": 1,
+    "photo_search": "Ephesus latrines"
+   },
+   "broll": [
+    "Ephesus latrines",
+    "Ephesus Great Theatre",
+    "Ephesus Terrace Houses",
+    "Ephesus Marble Street"
+   ],
+   "publish": {
+    "title": "Efes'te Tuvaletler Ortaktı 🚽 Bölüm 4 #shorts",
+    "description": "Efes'te gündelik hayat: yan yana mermer oturaklı ortak tuvaletler, yaklaşık 25 bin kişilik Büyük Tiyatro, Mermer Cadde ve fresklerle süslü Yamaç Evleri.\n\nKaynak: UNESCO, World History Encyclopedia, Britannica.\n\nDizi: Efes'in Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#efes",
+     "#selçuk",
+     "#izmir",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Efsaneye göre yedi genç bir mağarada *yaklaşık 200 yıl* uyudu.",
+     "show": {
+      "type": "photo",
+      "search": "Seven Sleepers Ephesus",
+      "label": "YEDİ UYURLAR",
+      "extra": 2
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Zulümden kaçıp Efes yakınlarındaki bir *mağaraya* sığındılar.",
+     "show": {
+      "type": "photo",
+      "search": "Cave of the Seven Sleepers",
+      "label": "YEDİ UYURLAR MAĞARASI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Uyandıklarında ellerindeki eski *paralar* herkesi şaşırttı.",
+     "show": {
+      "type": "photo",
+      "search": "Roman coin Ephesus",
+      "label": "ESKİ PARALAR",
+      "extra": 2,
+      "ai": "old Roman silver coins on the palm of a young man in a dim cave entrance, warm light, documentary reenactment",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Bu hikâye hem Hristiyan geleneğinde hem de *Kur'an'da* yer alıyor.",
+     "show": {
+      "type": "split",
+      "top": "YEDİ UYURLAR",
+      "bottom": "ASHAB-I KEHF",
+      "badge": "AYNI HİKÂYE"
+     }
+    },
+    {
+     "say": "Efsanenin ikincisi: Bülbüldağı'ndaki *Meryem Ana Evi*.",
+     "show": {
+      "type": "photo",
+      "search": "House of the Virgin Mary Ephesus",
+      "label": "MERYEM ANA EVİ",
+      "extra": 2
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "İnanışa göre Hz. Meryem son yıllarını *burada* geçirdi.",
+     "show": {
+      "type": "tape",
+      "text": "İNANIŞA GÖRE"
+     }
+    },
+    {
+     "say": "Ev, Hristiyanlar kadar *Müslümanlar* tarafından da ziyaret ediliyor.",
+     "show": {
+      "type": "photo",
+      "search": "House of the Virgin Mary wishing wall",
+      "label": "DİLEK DUVARI",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Üç farklı *Papa* da burayı ziyaret etti.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "PAPA ZİYARETİ",
+      "value": "3",
+      "unit": "PAPA",
+      "sub": "1967 · 1979 · 2006"
+     }
+    },
+    {
+     "say": "Efes bugün Türkiye'nin en çok gezilen *antik kentlerinden* biri.",
+     "show": {
+      "type": "photo",
+      "search": "Ephesus Library of Celsus",
+      "label": "EFES BUGÜN",
+      "extra": 2
+     }
+    },
+    {
+     "say": "Dizinin sonu! Sen Efes'e gittin mi? *Yorumlara yaz*.",
+     "show": {
+      "type": "split",
+      "top": "GİTTİM",
+      "bottom": "GİTMEDİM",
+      "badge": "EFES"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "YILLARCA",
+     "UYUYAN 7 GENÇ"
+    ],
+    "red": 1,
+    "photo_search": "Seven Sleepers Ephesus"
+   },
+   "broll": [
+    "Seven Sleepers Ephesus",
+    "House of the Virgin Mary Ephesus",
+    "Ephesus",
+    "Ephesus Library of Celsus"
+   ],
+   "publish": {
+    "title": "Yıllarca Uyuyan 7 Genç ve Efes 🌙 Bölüm 5 #shorts",
+    "description": "Efes'in efsaneleri: anlatılana göre yaklaşık 200 yıl uyuyan Yedi Uyurlar ve Bülbüldağı'ndaki Meryem Ana Evi. Efes bugün her yıl milyonlarca ziyaretçi ağırlıyor.\n\nKaynak: UNESCO, World History Encyclopedia, Britannica.\n\nDizi: Efes'in Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#efes",
+     "#selçuk",
+     "#izmir",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}
