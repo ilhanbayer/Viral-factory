@@ -25,12 +25,7 @@
       "type": "photo",
       "search": "Troy archaeological site",
       "label": "TRUVA · ÇANAKKALE",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "TRUVA · ÇANAKKALE"
-      }
+      "extra": 2
      },
      "sfx": "hit"
     },
@@ -40,12 +35,7 @@
       "type": "photo",
       "search": "Homer bust",
       "label": "HOMEROS",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "HOMEROS"
-      }
+      "extra": 2
      }
     },
     {
@@ -65,12 +55,7 @@
       "type": "photo",
       "search": "Hisarlik",
       "label": "HİSARLIK TEPESİ",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "HİSARLIK TEPESİ"
-      }
+      "extra": 2
      }
     },
     {
@@ -96,12 +81,7 @@
       "type": "photo",
       "search": "Troy walls",
       "label": "TRUVA SURLARI",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "TRUVA SURLARI"
-      }
+      "extra": 2
      }
     },
     {
@@ -110,12 +90,7 @@
       "type": "photo",
       "search": "Troy ruins",
       "label": "UNESCO · 1998",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "UNESCO · 1998"
-      }
+      "extra": 2
      }
     },
     {
@@ -174,12 +149,7 @@
       "type": "photo",
       "search": "Heinrich Schliemann",
       "label": "HEINRICH SCHLIEMANN",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "HEINRICH SCHLIEMANN"
-      }
+      "extra": 2
      },
      "sfx": "hit"
     },
@@ -197,12 +167,7 @@
       "type": "photo",
       "search": "Frank Calvert",
       "label": "FRANK CALVERT",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "FRANK CALVERT"
-      }
+      "extra": 2
      }
     },
     {
@@ -223,12 +188,7 @@
       "type": "photo",
       "search": "Schliemann trench Troy",
       "label": "SCHLIEMANN YARMASI",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "SCHLIEMANN YARMASI"
-      }
+      "extra": 2
      },
      "sfx": "riser"
     },
@@ -261,12 +221,7 @@
       "type": "photo",
       "search": "Troy excavation",
       "label": "YARMA HÂLÂ ORADA",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "YARMA HÂLÂ ORADA"
-      }
+      "extra": 2
      }
     },
     {
@@ -323,14 +278,10 @@
      "say": "Truva'da bulunan altın hazine bugün Türkiye'de değil, *Moskova'da*.",
      "show": {
       "type": "photo",
-      "search": "Pushkin Museum",
+      "search": "Priam's Treasure",
       "label": "PUŞKİN MÜZESİ · MOSKOVA",
       "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "PUŞKİN MÜZESİ · MOSKOVA"
-      }
+      "commons": "Priam's treasure in Pushkin Museum, Moscow (01).jpg"
      },
      "sfx": "hit"
     },
@@ -359,12 +310,7 @@
       "type": "photo",
       "search": "Priam's Treasure",
       "label": "PRİAMOS'UN HAZİNESİ",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "PRİAMOS'UN HAZİNESİ"
-      }
+      "extra": 2
      }
     },
     {
@@ -373,12 +319,7 @@
       "type": "photo",
       "search": "Sophia Schliemann",
       "label": "SOPHİA SCHLİEMANN",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "SOPHİA SCHLİEMANN"
-      }
+      "extra": 2
      }
     },
     {
@@ -480,12 +421,7 @@
       "type": "photo",
       "search": "Trojan horse",
       "label": "TRUVA ATI",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "TRUVA ATI"
-      }
+      "extra": 2
      },
      "sfx": "hit"
     },
@@ -507,12 +443,7 @@
       "type": "photo",
       "search": "Homer bust",
       "label": "ODYSSEİA",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "ODYSSEİA"
-      }
+      "extra": 2
      }
     },
     {
@@ -521,12 +452,7 @@
       "type": "photo",
       "search": "Virgil Aeneid",
       "label": "VERGİLİUS · AENEİS",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "VERGİLİUS · AENEİS"
-      }
+      "extra": 2
      }
     },
     {
@@ -565,12 +491,7 @@
       "type": "photo",
       "search": "Troy walls",
       "label": "YANMIŞ KATMAN",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "YANMIŞ KATMAN"
-      }
+      "extra": 2
      }
     },
     {
@@ -629,12 +550,7 @@
       "type": "photo",
       "search": "Trojan horse Canakkale",
       "label": "ÇANAKKALE SAHİLİ",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "ÇANAKKALE SAHİLİ"
-      }
+      "extra": 2
      },
      "sfx": "hit"
     },
@@ -650,28 +566,32 @@
      "say": "Bugün şehrin en çok fotoğraflanan *simgelerinden* biri.",
      "show": {
       "type": "photo",
-      "search": "Canakkale",
+      "search": "Trojan horse Canakkale waterfront",
       "label": "ÇANAKKALE",
       "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "ÇANAKKALE"
-      }
+      "commons": "Çanakkale, Turkey - Plaza with Trojan Horse.jpg",
+      "must": [
+       "trojan horse",
+       "canakkale",
+       "çanakkale",
+       "truva at"
+      ]
      }
     },
     {
-     "say": "Asıl tarih ise birkaç kilometre ötede, *Troya Müzesi'nde*.",
+     "say": "Asıl tarih ise yaklaşık 30 kilometre ötede, *Troya Müzesi'nde*.",
      "show": {
       "type": "photo",
-      "search": "Troy Museum",
+      "search": "Troy Museum Canakkale",
       "label": "TROYA MÜZESİ",
       "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "TROYA MÜZESİ"
-      }
+      "commons": "Museum of Troy (53022400001).jpg",
+      "must": [
+       "troy museum",
+       "troya müzesi",
+       "troya muzesi",
+       "museum of troy"
+      ]
      }
     },
     {
@@ -709,12 +629,7 @@
       "type": "photo",
       "search": "Troy archaeological site",
       "label": "HİSARLIK · ÇANAKKALE",
-      "extra": 2,
-      "fallback_show": {
-       "type": "icon",
-       "name": "camera",
-       "label": "HİSARLIK · ÇANAKKALE"
-      }
+      "extra": 2
      }
     },
     {
@@ -748,8 +663,8 @@
    },
    "broll": [
     "Trojan horse Canakkale",
-    "Canakkale",
-    "Troy Museum",
+    "Canakkale waterfront",
+    "Troy Museum Canakkale",
     "Troy archaeological site"
    ],
    "publish": {
