@@ -77,6 +77,38 @@ def load_full(path, W, H):
     return out
 
 
+_FOCUS = {}
+
+
+def focus_x(bd, win):
+    """17 Ara: geniş fotoğrafta öznenin yatay yeri (0-1). Spektral artık belirginlik haritası + hafif merkez önceliği;
+    dikey kadraj ortaya değil özneye bakar ('BOZ AYI'nda yalnız sırt, 'KANGAL'da yalnız karın görünüyordu)."""
+    key = (id(bd), bd.shape, int(win * 100))
+    if key in _FOCUS:
+        return _FOCUS[key]
+    f = 0.5
+    try:
+        g = cv2.resize(cv2.cvtColor(bd, cv2.COLOR_RGB2GRAY), (96, 64), interpolation=cv2.INTER_AREA).astype(np.float32)
+        F = np.fft.fft2(g)
+        la = np.log(np.abs(F) + 1e-6).astype(np.float32)
+        r = la - cv2.blur(la, (3, 3))
+        sal = np.abs(np.fft.ifft2(np.exp(r + 1j * np.angle(F)))) ** 2
+        sal = cv2.GaussianBlur(sal.astype(np.float32), (0, 0), 3)
+        sal[:3] = sal[-3:] = 0                       # kenar etkisi ve filigran
+        sal[:, :3] = sal[:, -3:] = 0
+        col = sal[6:58].sum(0)
+        w = max(6, min(95, int(round(96 * win))))
+        c = np.convolve(col, np.hanning(w + 2)[1:-1], mode="valid")
+        cen = (np.arange(len(c)) + w / 2) / 96
+        c = c * (1 - 0.55 * np.abs(cen - 0.5))
+        f = float(cen[int(np.argmax(c))])
+        f = 0.5 + (f - 0.5) * 0.85
+    except Exception as e:
+        print("  [odak] atlandı:", type(e).__name__)
+    _FOCUS[key] = f
+    return f
+
+
 def shot_frame(bd, W, H, t, dur, seed):
     """Tek çekim: yön ve hareket tohumdan; yakınlaşma/uzaklaşma + kayma + perspektif eğim."""
     rng = np.random.default_rng(seed)
@@ -91,10 +123,12 @@ def shot_frame(bd, W, H, t, dur, seed):
     base_h = min(hh, ww * H / W) / 1.12
     ch = base_h / z
     cw = ch * W / H
-    rx = min((ww - cw) / 2, cw * 0.28)     # geniş fotoğrafta belirgin yatay kaydırma: konunun tamamı kadrajdan geçer
+    fx = focus_x(bd, cw / ww) if ww > cw * 1.25 else 0.5
+    rx = min((ww - cw) / 2, cw * 0.20)     # geniş fotoğrafta yatay kaydırma, öznenin çevresinde
     ry = min((hh - ch) / 2, ch * 0.07)
     ax = math.copysign(0.55 + 0.45 * abs(ax), ax)
-    cx = ww / 2 + ax * rx * (p - 0.5) * 2
+    fcx = min(max(fx * ww, cw / 2 + rx), ww - cw / 2 - rx)
+    cx = fcx + ax * rx * (p - 0.5) * 2
     cy = hh / 2 + ay * ry * (p - 0.5) * 2
     tilt = (rng.uniform(0.02, 0.05) * (1 if rng.random() < 0.5 else -1)) * math.sin(math.pi * p)
     x0, y0, x1, y1 = cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2
