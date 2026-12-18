@@ -729,7 +729,9 @@
   "S028_catalhoyuk (video-58)": "B1 8,4 (harita iğnesi Türkiye dışında) · B2 8,4 · B3 8,5 · B4 7,6 (Hasan Dağı'nda minyatür) · B5 7,8 (kancada Henry Moore heykeli) — PAYLAŞILMADI; düzeltildi, yeniden üretimde",
   "S030_noel_baba (video-66)": "TR B1 9,0 · B3 9,0 · B5 9,0 ONAYLI; B2 8,3 (alakasız modern kadın: 'Myra (Oslo)') · B4 8,8 (arka planda müze bileti) / EN P1 9,0, P2 9,0 YAYINLANDI · P5 9,0 ONAYLI · P3, P4 8,8 (arka planda müze bileti) — B2/B4/P3/P4 için yeniden üretim: çalışma 50079373683",
   "S013e_basilica_cistern_en (video-62)": "P4 9,0 · P5 9,0 ONAYLI (Noel dizisinden sonra yükle)",
-  "S016_nemrut (video-65)": "TR B2 9,0 ONAYLI · B1 8,9 · B3 8,4 (ay için AI kadın yüzü) · B4 8,8 · B5 8,5 ('CENDERE KÖPRÜSÜ'nde heykel başı)"
+  "S016_nemrut (video-65)": "TR B2 9,0 ONAYLI · B1 8,9 · B3 8,4 (ay için AI kadın yüzü) · B4 8,8 · B5 8,5 ('CENDERE KÖPRÜSÜ'nde heykel başı)",
+  "S030_noel_baba (video-68)": "TR B2 9,0 ONAYLI (Oslo karesi gitti); EN P3 9,0 YAYINLANDI (Vzvv3XI4ulU); P4 8,7 (AI 'buried in silt' Babür sarayı) → gerçek kilise fotoğrafıyla yeniden üretimde; P5 9,0 ONAYLI",
+  "S031_hattusa (video-69)": "TR B2 9,0 · B3 9,0 · B4 9,0 ONAYLI; B1 8,6 (AI neoklasik saray) · B5 7,5 (Burning Man, New Mexico yangın haritası, AI çöl+deve) → düzeltildi, yeniden üretimde (çalışma 50311150833)"
  },
  "note_zapier_pace": "Aralık: 7 Ara sonrası 26 çağrı / 24 gün → günde ~1 çağrı: TR YouTube ve EN dönüşümlü (EN günü: find_channel + 1-2 yükleme). Öncelik: TR Shorts sırası, sonra uzun yatay videolar (izlenme saati).",
  "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı.",
@@ -738,5 +740,6 @@
  "note_saat_analizi_2026-12-16": "IG Reels: 13:00'te paylaşılan 5 videonun 4'ü 1.217-1.657 izlenme; 17:00'de 4'ün 2'si ~1.300; 20:30'da 4'ün 1'i 1.618; 1-15 Ara arası 19:00'daki 15 videonun tümü 109-154. Nedensellik kesin değil (dönem/stil farkı da var); Ocak'ta IG'yi 13:00'e koy, sonucu karşılaştır.",
  "note_noel_2026-12-16": "S030e_santa_en (5 bölüm) EN kanalın önceliği: 17-24 Ara arası sırayla yükle (Noel'den önce bitsin), sonra S013e P4-P5. TR YouTube: S030 TR bölümleri + S012 B5. Zapier kalan 9 çağrı.",
  "note_saat_analizi_2026-12-17": "Saat tek başına belirleyici DEĞİL: 15 Ara 19:00 paylaşımı (S013 B4 Ağlayan Sütun) 1.329 izlenme aldı. İlk 3 sn'de geçilme oranı %30,3 (o hafta %34-59). Örneklem küçük; 110-135 izlenmeli bazı videolarda da oran düşük, yani tek neden bu da değil. Soru/gizem + tek ve net nesne kancası denenmeye devam.",
- "note_plan_2026-12-18": "Zapier kalan 6 çağrı. 18 Ara: find_channel + S030e P3+P4+P5 (P3/P4'ün YENİ sürümü 9+ ise) = 4 çağrı. Kalan 2: TR YouTube. Çalışma 50078700093 = S012, S017, S017e; 50079373683 = S029, S029e, S030, S030e. S031 18 Ara 14:47'de."
+ "note_plan_2026-12-18": "Zapier kalan 6 çağrı. 18 Ara: find_channel + S030e P3+P4+P5 (P3/P4'ün YENİ sürümü 9+ ise) = 4 çağrı. Kalan 2: TR YouTube. Çalışma 50078700093 = S012, S017, S017e; 50079373683 = S029, S029e, S030, S030e. S031 18 Ara 14:47'de.",
+ "note_plan_2026-12-19": "Zapier kalan 4 (41/45): 18 Ara S030e P4 (yeni sürüm 9+ ise) + P5. Kalan 2: 19-20 Ara TR S030 B1 (Noel Baba, Zapier TR bağlantısı) ya da EN S013e P4. Metricool Aralık sınırı dolu; 20 Ara S011 uzun bekliyor. Kuyruk: S032 Mevlânâ (+EN) 19 Ara, S033 Lale (+EN) 20 Ara."
 }
