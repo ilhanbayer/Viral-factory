@@ -626,7 +626,8 @@ MUST = {}
 def _anchor_penalty(query, title):
     q, t = query.lower(), title.lower().replace("_", " ")
     if MUST.get(query):
-        return 0 if any(w.lower() in t for w in MUST[query]) else -7
+        # 18 Ara: kelime BAŞINDAN eşleşir ('ring' → 'burning'/'spring' içinde sayılmaz; 'tree rings' sayılır)
+        return 0 if any(re.search(r"(?<![a-zçğıöşüâ])" + re.escape(w.lower()), t) for w in MUST[query]) else -7
     for trig, aliases in PLACE_ANCHORS:
         if any(w in q for w in trig):
             return 0 if any(a.replace("_", " ") in t for a in aliases) else -7
@@ -720,9 +721,27 @@ def _rank_titles(query, titles):
     return ranked, missing
 
 
-def _relevant_lookup(sh):
+_STRICT_STOP = {"with", "from", "into", "over", "under", "near", "this", "that", "their", "the", "and", "old", "ancient", "photo",
+                "view", "close", "medieval", "historic", "century"}
+
+
+def _strict_ok(q, title):
+    """18 Ara: AI üretilemediğinde yedek arama için sıkı alaka: aramadaki anlamlı kelimelerden en az ikisi
+    (tek kelimelik aramada o kelime) dosya adında geçmeli. 'burning ancient city' → 'Burning Man ...' elenir,
+    'tree rings juniper' → New Mexico yangın haritası elenir."""
+    import re as _re
+    words = [w for w in _re.findall(r"[a-zçğıöşüâ]+", q.lower()) if len(w) >= 4 and w not in _STRICT_STOP]
+    if not words:
+        return True
+    tl = title.lower()
+    hit = sum(1 for w in words if w[:5] in tl)
+    return hit >= min(2, len(words))
+
+
+def _relevant_lookup(sh, strict=False):
     """3 Ara: kanca dışındaki 'ai=' yedekli foto sahneleri için alaka süzgeci. Commons sonuçlarının hiçbiri
     konu kelimesini (ör. 'lion', 'crescent', 'weeping') taşımıyorsa alakasız kare yerine AI temsili görsel.
+    strict=True (AI üretilemedi, 'must' yok): adaylar _strict_ok süzgecinden de geçmeli.
     Döner: (url, credit) ya da ('AI', None) ya da (None, None)."""
     q = sh["search"]
     try:
@@ -733,6 +752,11 @@ def _relevant_lookup(sh):
     if missing:
         print(f"  [alaka] '{q}': konu kelimesi hiçbir Commons adayında yok → AI temsili")
         return "AI", None
+    if strict:
+        before = len(ranked)
+        ranked = [t for t in ranked if _strict_ok(q, t)]
+        if len(ranked) < before:
+            print(f"  [alaka] '{q}': sıkı süzgeç {before - len(ranked)} adayı eledi")
     for tt in [t for t in ranked if _foreign_penalty(q, t) == 0][:8]:   # 14 Ara: cezalı adaylar elenir
         url, credit = commons_lookup(title=tt)
         if url:
@@ -771,7 +795,7 @@ def fetch_photos(beats, cache):
             # 13 Ara: AI üretilemediyse (Pollinations 402/503) betimleyici AI aramasını gevşetip rastgele kare
             # almak yerine ('1960s looters cutting Roman mosaic' → '1960s' → Cadillac'lı ABD sokağı) alaka
             # süzgecinden geçir; konu kelimesi yoksa konu havuzundan gerçek fotoğraf (fill_missing_photos).
-            url, credit = _relevant_lookup(sh)
+            url, credit = _relevant_lookup(sh, strict=not sh.get("must"))
             if url == "AI" or not url:
                 print(f"  [foto] AI yok, '{sh['search'][:50]}' alakasız → konu havuzundan fotoğraf")
                 url, credit = None, None
