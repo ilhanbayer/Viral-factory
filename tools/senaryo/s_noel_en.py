@@ -63,7 +63,7 @@ dict(title="Did They Find Santa's Tomb? ⚱️ Part 4 #shorts",desc="In December
  beats=[
  ("Archaeologists may have found *Santa's tomb*.",P("St. Nicholas Church Demre","A TOMB AT HIS CHURCH",commons=C3),"hit"),
  ("The place: *St. Nicholas Church* in Demre, Türkiye.",CH(C4,"ST. NICHOLAS CHURCH")),
- ("For centuries, this church lay *buried*.",P("church buried silt","BURIED IN SILT",ai=AI_SILT,ai_first=True)),
+ ("For centuries, this church lay *buried*.",P("St. Nicholas Church Demre","BELOW STREET LEVEL",commons=C1)),
  ("Floods had filled it with *mud*.",TAPE("FLOOD · MUD"),"riser"),
  ("Digs have been going on since *1989*.",DOC("RECORD","DEMRE DIG","1989","STARTED",sub="DAILY SABAH")),
  ("Then, *December 2024*: a limestone sarcophagus!",SIGN("DECEMBER 2024","brown",tag="THE FIND")),

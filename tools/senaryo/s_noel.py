@@ -62,7 +62,7 @@ dict(title="Demre'de Bulunan Gizemli Lahit ⚱️ Bölüm 4 #shorts",desc="Aral�
  beats=[
  ("Demre'de *Noel Baba'nın mezarı* bulunmuş olabilir.",P("St. Nicholas Church Demre","DEMRE · KİLİSEDE BİR LAHİT",commons=C3),"hit"),
  ("Yer: *Aziz Nikolaos Kilisesi*, Demre.",CH(C4,"AZİZ NİKOLAOS KİLİSESİ")),
- ("Bu kilise yüzyıllarca *toprağın altında* kaldı.",P("church buried silt","TOPRAĞA GÖMÜLÜ",ai=AI_SILT,ai_first=True)),
+ ("Bu kilise yüzyıllarca *toprağın altında* kaldı.",P("St. Nicholas Church Demre","BUGÜN SOKAĞIN ALTINDA",commons=C1)),
  ("Seller onu *çamurla* doldurmuştu.",TAPE("SEL · ÇAMUR"),"riser"),
  ("Kazılar *1989'dan* beri sürüyor.",DOC("KAYIT","DEMRE KAZISI","1989","BAŞLANGIÇ",sub="AA")),
  ("Ve *Aralık 2024*: kireçtaşından bir lahit!",SIGN("ARALIK 2024","brown",tag="KEŞİF")),
