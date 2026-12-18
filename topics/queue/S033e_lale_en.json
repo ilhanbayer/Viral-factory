@@ -1,0 +1,887 @@
+{
+ "id": "S033e_lale_en",
+ "format": "story",
+ "title": "Series: The Secret History of Tulips (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "tulip field",
+  "Emirgan Park tulips"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "If you think tulips are *Dutch*, think again.",
+     "show": {
+      "type": "photo",
+      "search": "tulip field Netherlands",
+      "label": "TULIP FIELDS · NETHERLANDS",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Their real home is the mountains of *Central Asia*.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         74.6,
+         41.2
+        ],
+        "label": "Kyrgyzstan"
+       },
+       {
+        "at": [
+         69.2,
+         41.3
+        ],
+        "label": "Uzbekistan"
+       },
+       {
+        "at": [
+         28.97,
+         41.0
+        ],
+        "label": "Istanbul"
+       }
+      ],
+      "view": "med",
+      "title": "BIRTHPLACE"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "There, tulips still grow *wild* between rocks.",
+     "show": {
+      "type": "photo",
+      "search": "wild tulip mountains",
+      "label": "WILD TULIPS · CENTRAL ASIA",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ],
+      "ai": "wild red tulips growing among rocks on a high mountain slope in the Tien Shan range of Central Asia, snowy peaks behind, spring, bright daylight, realistic nature documentary photograph, no people"
+     }
+    },
+    {
+     "say": "Their common ancestor lived there *22.8 million years* ago.",
+     "show": {
+      "type": "doc",
+      "org": "IUCN · 2026",
+      "row": "COMMON ANCESTOR",
+      "value": "22.8",
+      "unit": "MILLION YEARS",
+      "sub": "CENTRAL ASIA"
+     }
+    },
+    {
+     "say": "Kyrgyzstan alone has *27 wild species*.",
+     "show": {
+      "type": "number",
+      "value": "27",
+      "label": "WILD SPECIES"
+     }
+    },
+    {
+     "say": "Like this one: *Tulipa greigii*.",
+     "show": {
+      "type": "photo",
+      "search": "Tulipa greigii",
+      "label": "TULIPA GREIGII",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "But many are *in danger*: 27 of 53.",
+     "show": {
+      "type": "doc",
+      "org": "IUCN",
+      "row": "THREATENED SPECIES",
+      "value": "27/53",
+      "unit": "SPECIES",
+      "sub": "CENTRAL ASIA"
+     }
+    },
+    {
+     "say": "From there, tulips reached Anatolia and *Istanbul*.",
+     "show": {
+      "type": "photo",
+      "search": "Emirgan Park tulips",
+      "label": "EMİRGAN · ISTANBUL",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "The Ottomans even painted them on *tiles*.",
+     "show": {
+      "type": "photo",
+      "search": "Iznik tile tulip",
+      "label": "İZNİK TILE",
+      "extra": 2,
+      "must": [
+       "iznik",
+       "tile",
+       "çini"
+      ]
+     }
+    },
+    {
+     "say": "So how did Europe *find* them?",
+     "show": {
+      "type": "qmark",
+      "word": "HOW?"
+     }
+    },
+    {
+     "say": "Part 2: an ambassador's *secret bag*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "THE",
+       "AMBASSADOR"
+      ],
+      "red": 2
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "NOT",
+     "DUTCH"
+    ],
+    "red": 1,
+    "photo_search": "tulip field"
+   },
+   "broll": [
+    "tulip field",
+    "Emirgan Park tulips",
+    "tulips Istanbul",
+    "Keukenhof tulips"
+   ],
+   "publish": {
+    "title": "Tulips Aren't Dutch! 🌷 Part 1 #shorts",
+    "description": "A new study reported by IUCN traces the common ancestor of all living tulips to Central Asia, about 22.8 million years ago. Kyrgyzstan alone has 27 wild tulip species, and 27 of the 53 Central Asian species assessed are threatened with extinction. Tulips reached Europe from Ottoman Istanbul.\n\nSources: IUCN, Fitzwilliam Museum (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nSeries: The Secret History of Tulips — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#tulips",
+     "#tulipmania",
+     "#history",
+     "#turkiye",
+     "#istanbul",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "The word *tulip* actually comes from Turkish.",
+     "show": {
+      "type": "photo",
+      "search": "red tulip",
+      "label": "TULIP",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "It's from *tülbent*: turban.",
+     "show": {
+      "type": "split",
+      "top": "TÜLBENT",
+      "bottom": "TULIP",
+      "badge": "SAME ROOT"
+     }
+    },
+    {
+     "say": "Europeans thought the flower looked like a *turban*.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman turban",
+      "label": "TURBAN",
+      "extra": 2,
+      "must": [
+       "turban",
+       "sarık",
+       "kavuk"
+      ]
+     }
+    },
+    {
+     "say": "The story starts at the court of *Suleiman the Magnificent*.",
+     "show": {
+      "type": "photo",
+      "search": "Suleiman the Magnificent portrait",
+      "label": "SULEIMAN THE MAGNIFICENT",
+      "extra": 2,
+      "must": [
+       "suleiman",
+       "süleyman",
+       "suleyman"
+      ]
+     }
+    },
+    {
+     "say": "An Austrian ambassador, *Busbecq*, was in Istanbul.",
+     "show": {
+      "type": "photo",
+      "search": "Ogier Ghiselin de Busbecq",
+      "label": "BUSBECQ",
+      "extra": 2,
+      "must": [
+       "busbecq",
+       "busbeck"
+      ]
+     }
+    },
+    {
+     "say": "He packed *tulip bulbs* for the trip home.",
+     "show": {
+      "type": "photo",
+      "search": "tulip bulbs gift",
+      "label": "ISTANBUL · 1550s",
+      "extra": 2,
+      "ai": "16th century European ambassador in a black doublet and white ruff receiving a small cloth bag of flower bulbs from an Ottoman gardener in a turban in a palace garden in Constantinople, bright daylight, realistic documentary reenactment, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "In *1554*, the first bulbs reached Vienna.",
+     "show": {
+      "type": "map",
+      "route": {
+       "from": [
+        28.97,
+        41.0
+       ],
+       "to": [
+        16.37,
+        48.2
+       ],
+       "from_label": "Istanbul",
+       "to_label": "Vienna"
+      },
+      "view": "med",
+      "title": "1554"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Then botanist *Clusius* took them to Leiden.",
+     "show": {
+      "type": "photo",
+      "search": "Carolus Clusius",
+      "label": "CAROLUS CLUSIUS",
+      "extra": 2,
+      "must": [
+       "clusius",
+       "l'écluse",
+       "ecluse"
+      ]
+     }
+    },
+    {
+     "say": "In spring *1594*, the first Dutch tulip bloomed.",
+     "show": {
+      "type": "photo",
+      "search": "Hortus Botanicus Leiden",
+      "label": "LEIDEN BOTANICAL GARDEN",
+      "extra": 2,
+      "must": [
+       "leiden",
+       "hortus"
+      ]
+     }
+    },
+    {
+     "say": "And the Dutch went *crazy*.",
+     "show": {
+      "type": "tape",
+      "text": "THE MADNESS BEGINS"
+     }
+    },
+    {
+     "say": "Part 3: one bulb for a *whole house*!",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "ONE BULB",
+       "ONE HOUSE"
+      ],
+      "red": 2
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "TULIP =",
+     "TURBAN"
+    ],
+    "red": 1,
+    "photo_search": "tulip"
+   },
+   "broll": [
+    "Busbecq",
+    "Hortus Botanicus Leiden",
+    "tulip",
+    "Suleiman the Magnificent"
+   ],
+   "publish": {
+    "title": "The Word 'Tulip' Means Turban 👳 Part 2 #shorts",
+    "description": "Austrian ambassador Ogier Ghiselin de Busbecq took tulip bulbs and seeds from the court of Suleiman the Magnificent to Vienna in 1554. The word 'tulip' comes from the Turkish 'tülbent' (turban), because Europeans thought the flower looked like one. Carolus Clusius brought tulips to Leiden in 1593; the first Dutch tulip bloomed in spring 1594.\n\nSources: IUCN, Fitzwilliam Museum (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nSeries: The Secret History of Tulips — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#tulips",
+     "#tulipmania",
+     "#history",
+     "#turkiye",
+     "#istanbul",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "One tulip bulb for an *Amsterdam house*. Reportedly.",
+     "show": {
+      "type": "photo",
+      "search": "Semper Augustus tulip",
+      "label": "SEMPER AUGUSTUS",
+      "extra": 2,
+      "must": [
+       "semper",
+       "augustus"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The year is *1636*. The Dutch are tulip-crazy.",
+     "show": {
+      "type": "tape",
+      "text": "TULIP MANIA"
+     }
+    },
+    {
+     "say": "The most wanted was the striped *Semper Augustus*.",
+     "show": {
+      "type": "photo",
+      "search": "tulip watercolour 17th century",
+      "label": "17TH-CENTURY TULIP",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "One bulb was valued at *10,000 guilders*.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "SEMPER AUGUSTUS",
+      "value": "10,000",
+      "unit": "GUILDERS",
+      "sub": "1630s"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "That could buy a grand *canal house*.",
+     "show": {
+      "type": "photo",
+      "search": "Amsterdam canal houses",
+      "label": "AMSTERDAM",
+      "extra": 2,
+      "must": [
+       "amsterdam",
+       "gracht",
+       "canal"
+      ]
+     }
+    },
+    {
+     "say": "Bulbs changed hands *without ever leaving the ground*.",
+     "show": {
+      "type": "split",
+      "top": "BULB",
+      "bottom": "CONTRACT",
+      "badge": "NO FLOWER"
+     }
+    },
+    {
+     "say": "Then *February 3, 1637*: an auction in Haarlem.",
+     "show": {
+      "type": "photo",
+      "search": "Haarlem tavern auction",
+      "label": "HAARLEM · 1637",
+      "extra": 2,
+      "ai": "interior of a 17th century Dutch tavern in Haarlem, merchants in black hats and white collars around a wooden table with a single tulip bulb on a plate, an auctioneer raising his hand, nobody bidding, warm window light, realistic documentary reenactment, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "The price dropped and dropped… *nobody bid*.",
+     "show": {
+      "type": "qmark",
+      "word": "BUYERS?"
+     }
+    },
+    {
+     "say": "By year's end, some tulips sold for *1 percent*.",
+     "show": {
+      "type": "number",
+      "value": "1%",
+      "label": "VALUE LEFT"
+     }
+    },
+    {
+     "say": "It's often called history's first *economic bubble*.",
+     "show": {
+      "type": "photo",
+      "search": "Jan Brueghel satire tulipomania",
+      "label": "SATIRE OF TULIP MANIA",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "tulp",
+       "brueghel",
+       "bruegel"
+      ]
+     }
+    },
+    {
+     "say": "Part 4: the *secret* behind those stripes.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "THE",
+       "SECRET"
+      ],
+      "red": 2
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "1 BULB",
+     "1 HOUSE"
+    ],
+    "red": 1,
+    "photo_search": "Semper Augustus tulip"
+   },
+   "broll": [
+    "Semper Augustus tulip",
+    "Amsterdam canal houses",
+    "tulip painting 17th century",
+    "Haarlem"
+   ],
+   "publish": {
+    "title": "One Tulip Bulb for a Whole House 🏠 Part 3 #shorts",
+    "description": "Dutch 'tulip mania' peaked in the winter of 1636-37. A single 'Semper Augustus' bulb was reportedly valued at 10,000 guilders, enough for a grand canal house in Amsterdam. According to the classic account, the crash began on 3 February 1637 when a Haarlem auction found no buyers. By the end of the year some tulips sold for one percent of their value six months earlier.\n\nSources: IUCN, Fitzwilliam Museum (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nSeries: The Secret History of Tulips — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#tulips",
+     "#tulipmania",
+     "#history",
+     "#turkiye",
+     "#istanbul",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "The world's most expensive tulips were actually *sick*.",
+     "show": {
+      "type": "photo",
+      "search": "striped tulip flamed",
+      "label": "FLAMED TULIP",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Those flame-like *stripes* came from a virus.",
+     "show": {
+      "type": "sign",
+      "text": "TULIP BREAKING VIRUS",
+      "style": "green",
+      "tag": "THE CAUSE"
+     }
+    },
+    {
+     "say": "But in the 1630s, *nobody knew*.",
+     "show": {
+      "type": "qmark",
+      "word": "WHY?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "You couldn't *predict* the stripes, so they were rare.",
+     "show": {
+      "type": "photo",
+      "search": "tulip painting 17th century",
+      "label": "17TH-CENTURY TULIP PAINTING",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "The virus also made bulbs *weaker* at multiplying.",
+     "show": {
+      "type": "split",
+      "top": "RARE",
+      "bottom": "PRICEY",
+      "badge": "SICK"
+     }
+    },
+    {
+     "say": "So what drove prices sky-high was a *disease*.",
+     "show": {
+      "type": "tape",
+      "text": "A DISEASE · A DISEASE"
+     }
+    },
+    {
+     "say": "Did the mania *ruin* the country?",
+     "show": {
+      "type": "qmark",
+      "word": "RUINED?"
+     }
+    },
+    {
+     "say": "Historian Anne Goldgar dug through the *archives*.",
+     "show": {
+      "type": "doc",
+      "org": "RESEARCH",
+      "row": "ANNE GOLDGAR",
+      "value": "2007",
+      "unit": "BOOK",
+      "sub": "TULIPMANIA"
+     }
+    },
+    {
+     "say": "People in real financial trouble: *fewer than six*!",
+     "show": {
+      "type": "doc",
+      "org": "GOLDGAR",
+      "row": "IN TROUBLE",
+      "value": "<6",
+      "unit": "PEOPLE",
+      "sub": "FOUND IN RECORDS"
+     }
+    },
+    {
+     "say": "Most deals simply stayed *on paper*.",
+     "show": {
+      "type": "photo",
+      "search": "Semper Augustus tulip",
+      "label": "SEMPER AUGUSTUS",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "Part 5: the Ottoman *Tulip Era*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "THE TULIP",
+       "ERA"
+      ],
+      "red": 2
+     }
+    },
+    {
+     "say": "*Follow* for the finale.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "SICK",
+     "TULIPS"
+    ],
+    "red": 1,
+    "photo_search": "broken tulip striped"
+   },
+   "broll": [
+    "striped tulip",
+    "tulip painting 17th century",
+    "Semper Augustus tulip",
+    "tulip field"
+   ],
+   "publish": {
+    "title": "The Priciest Tulips Were Actually Sick 🦠 Part 4 #shorts",
+    "description": "The flamed, striped tulips prized during tulip mania were infected with a virus (tulip breaking virus), which also weakened the bulb's ability to produce offsets. Historian Anne Goldgar's 2007 research found the mania was far less widespread than legend says: she found fewer than half a dozen people in financial trouble.\n\nSources: IUCN, Fitzwilliam Museum (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nSeries: The Secret History of Tulips — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#tulips",
+     "#tulipmania",
+     "#history",
+     "#turkiye",
+     "#istanbul",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "In Ottoman Istanbul, one bulb was reportedly worth *1,000 gold coins*.",
+     "show": {
+      "type": "photo",
+      "search": "Emirgan Park tulips",
+      "label": "EMİRGAN · ISTANBUL",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The years *1718 to 1730* are called the Tulip Era.",
+     "show": {
+      "type": "doc",
+      "org": "HISTORY",
+      "row": "TULIP ERA",
+      "value": "1718",
+      "unit": "1730",
+      "sub": "NAMED BY AHMET REFİK"
+     }
+    },
+    {
+     "say": "Sultan *Ahmed III* ruled with his vizier, İbrahim Pasha.",
+     "show": {
+      "type": "photo",
+      "search": "Ahmed III portrait",
+      "label": "SULTAN AHMED III",
+      "extra": 2,
+      "must": [
+       "ahmed",
+       "ahmet"
+      ]
+     }
+    },
+    {
+     "say": "By *1726*, Istanbul had 839 tulip varieties.",
+     "show": {
+      "type": "number",
+      "value": "839",
+      "label": "VARIETIES"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "New tulips were *registered*, and prices were fixed.",
+     "show": {
+      "type": "sign",
+      "text": "TULIP REGISTER",
+      "style": "brown",
+      "tag": "1720s"
+     }
+    },
+    {
+     "say": "Legend says candles were carried on the backs of *tortoises* at garden parties.",
+     "show": {
+      "type": "photo",
+      "search": "tulip garden Ottoman night",
+      "label": "TULIP FESTIVAL",
+      "extra": 2,
+      "ai": "18th century Ottoman palace garden evening tulip festival in Istanbul, rows of tulips in glass vases, candles placed on the backs of slow tortoises walking among the flowers, lanterns, Bosphorus behind, clearly lit, realistic documentary reconstruction, no faces in focus",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "A symbol of the era: the *Fountain of Ahmed III*.",
+     "show": {
+      "type": "photo",
+      "search": "Fountain of Ahmed III",
+      "label": "FOUNTAIN OF AHMED III",
+      "extra": 2,
+      "must": [
+       "ahmed",
+       "ahmet"
+      ]
+     }
+    },
+    {
+     "say": "But in *1730*, a revolt broke out.",
+     "show": {
+      "type": "tape",
+      "text": "REVOLT · 1730"
+     }
+    },
+    {
+     "say": "The sultan lost his throne. The vizier was *executed*.",
+     "show": {
+      "type": "split",
+      "top": "TULIPS",
+      "bottom": "REVOLT",
+      "badge": "THE END"
+     }
+    },
+    {
+     "say": "Today Istanbul plants *millions* of tulips every spring.",
+     "show": {
+      "type": "doc",
+      "org": "ISTANBUL · 2026",
+      "row": "TULIPS PLANTED",
+      "value": "3,580,000",
+      "unit": "BULBS",
+      "sub": "EMİRGAN, GÜLHANE, GÖZTEPE"
+     }
+    },
+    {
+     "say": "So whose flower is it? *Türkiye or Holland*? Comment below!",
+     "show": {
+      "type": "split",
+      "top": "TÜRKİYE",
+      "bottom": "HOLLAND",
+      "badge": "YOUR VOTE?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "TULIP",
+     "ERA"
+    ],
+    "red": 1,
+    "photo_search": "Emirgan Park tulips"
+   },
+   "broll": [
+    "Emirgan Park tulips",
+    "Ahmed III",
+    "Fountain of Ahmed III",
+    "tulips Istanbul"
+   ],
+   "publish": {
+    "title": "Ottoman Tulip Era: 839 Tulips and a Revolt 🌷 Part 5 #shorts",
+    "description": "'Tulip Era' (Lale Devri) is historian Ahmet Refik's name for 1718-1730, the reign of Sultan Ahmed III and Grand Vizier Nevşehirli Damat İbrahim Pasha. According to Hürriyet Daily News, Istanbul had 839 tulip varieties by 1726. A revolt in 1730 toppled the sultan and the grand vizier was executed. In spring 2026, Istanbul planted 3.58 million tulips.\n\nSources: IUCN, Fitzwilliam Museum (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nSeries: The Secret History of Tulips — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#tulips",
+     "#tulipmania",
+     "#history",
+     "#turkiye",
+     "#istanbul",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}

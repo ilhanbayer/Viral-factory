@@ -1,0 +1,86 @@
+import sys; sys.path.insert(0,'.')
+from series import *
+from s_lale_ai import *
+TAGS=["#lale","#laledevri","#tarih","#istanbul","#ilginçbilgiler","#shorts"]
+KAY="\n\nKaynak: IUCN, Fitzwilliam Müzesi (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV."
+TU=["tulip","lale","tulipa","tulpen","tulp"]
+def TL(q,l,**k): return P(q,l,must=TU,**k)
+BR=["tulip field","Emirgan Park tulips","tulips Istanbul","Keukenhof tulips"]
+parts=[
+dict(title="Lale Aslında Hollanda'nın Değil! 🌷 Bölüm 1 #shorts",desc="IUCN'nin aktardığı yeni bir çalışmaya göre lalelerin vatanı Orta Asya; bugünkü bütün lalelerin ortak atası yaklaşık 22,8 milyon yıl önce bu bölgede yaşadı. Kırgızistan'da tek başına 27 yabani lale türü var. Orta Asya'da değerlendirilen 53 türden 27'si nesli tükenme tehlikesinde. Lale Avrupa'ya Osmanlı İstanbul'undan gitti."+KAY,tags=TAGS,
+ thumb={"lines":["LALE","KİMİN?"],"red":1,"photo_search":"tulip field"},broll=BR,
+ beats=[
+ ("Laleyi *Hollanda'nın* sanıyorsan, yanılıyorsun.",TL("tulip field Netherlands","LALE TARLASI · HOLLANDA"),"hit"),
+ ("Lalenin asıl vatanı *Orta Asya'nın* dağları.",MAP(pins=[{"at":[74.6,41.2],"label":"Kırgızistan"},{"at":[69.2,41.3],"label":"Özbekistan"},{"at":[28.97,41.0],"label":"İstanbul"}],view="med",title="LALENİN VATANI"),"riser"),
+ ("Orada lale *kayaların arasında* yabani büyür.",TL("wild tulip mountains","YABANİ LALE · ORTA ASYA",ai=AI_WILD)),
+ ("Bütün lalelerin atası *22,8 milyon yıl* önce bu bölgede yaşadı.",DOC("IUCN · 2026","ORTAK ATA","22,8","MİLYON YIL",sub="ORTA ASYA")),
+ ("Sadece Kırgızistan'da *27 yabani lale* türü var.",NU("27","YABANİ TÜR")),
+ ("Bunlardan biri *Tulipa greigii*.",TL("Tulipa greigii","TULIPA GREIGII")),
+ ("Ama çoğu *tehlikede*: 53 türden 27'si.",DOC("IUCN","TEHLİKEDEKİ TÜR","27/53","TÜR",sub="ORTA ASYA")),
+ ("Lale oradan Anadolu'ya, sonra *İstanbul'a* geldi.",TL("Emirgan Park tulips","EMİRGAN · İSTANBUL")),
+ ("Osmanlı onu *çinilere* bile işledi.",P("Iznik tile tulip","İZNİK ÇİNİSİ",must=["iznik","tile","çini"])),
+ ("Peki Avrupa laleyi *nasıl* tanıdı?",QM("NASIL?")),
+ ("Bölüm 2'de: bir *elçinin* çantası.",T(["BÖLÜM 2","ELÇİNİN","ÇANTASI"])),
+ ("Kaçırmamak için *takip et*.",FOL)]),
+dict(title="'Tulip' Kelimesi Türkçeden Geliyor 👳 Bölüm 2 #shorts",desc="Avusturya elçisi Ogier Ghiselin de Busbecq, Kanuni Sultan Süleyman'ın sarayından dönerken 1554'te Viyana'ya lale soğanı ve tohumu götürdü. İngilizce 'tulip' kelimesi, Avrupalıların çiçeği sarığa benzetmesiyle Türkçe 'tülbent' kelimesinden geliyor. Carolus Clusius laleleri 1593'te Leiden'e götürdü; Hollanda'daki ilk lale 1594 baharında açtı."+KAY,tags=TAGS,
+ thumb={"lines":["TULIP =","TÜLBENT"],"red":1,"photo_search":"tulip"},broll=["Busbecq","Hortus Botanicus Leiden","tulip","Suleiman the Magnificent"],
+ beats=[
+ ("İngilizce *tulip* kelimesi aslında Türkçe.",TL("red tulip","TULIP"),"hit"),
+ ("Kökü: *tülbent*, yani sarık.",SPLIT("TÜLBENT","TULIP","AYNI KÖK")),
+ ("Avrupalılar çiçeği *sarığa* benzetti.",P("Ottoman turban","SARIK",must=["turban","sarık","kavuk"])),
+ ("Hikâye *Kanuni'nin* sarayında başlıyor.",P("Suleiman the Magnificent portrait","KANUNİ SULTAN SÜLEYMAN",must=["suleiman","süleyman","suleyman"])),
+ ("Avusturya elçisi *Busbecq* İstanbul'daydı.",P("Ogier Ghiselin de Busbecq","BUSBECQ",must=["busbecq","busbeck"])),
+ ("Dönerken çantasına *lale soğanları* koydu.",P("tulip bulbs gift","İSTANBUL · 1550'LER",ai=AI_BUSBECQ,ai_first=True)),
+ ("*1554'te* ilk soğanlar Viyana'ya ulaştı.",MAP(route={"from":[28.97,41.0],"to":[16.37,48.2],"from_label":"İstanbul","to_label":"Viyana"},view="med",title="1554"),"riser"),
+ ("Sonra botanikçi Clusius onları *Leiden'e* götürdü.",P("Carolus Clusius","CAROLUS CLUSIUS",must=["clusius","l'écluse","ecluse"])),
+ ("*1594* baharında Hollanda'daki ilk lale açtı.",P("Hortus Botanicus Leiden","LEİDEN BOTANİK BAHÇESİ",must=["leiden","hortus"])),
+ ("Hollandalılar ona *delice* âşık oldu.",TAPE("ÇILGINLIK BAŞLIYOR")),
+ ("Bölüm 3'te: *ev fiyatına* bir lale soğanı!",T(["BÖLÜM 3","BİR SOĞAN","BİR EV"])),
+ ("*Takip et* ki kaçırma.",FOL)]),
+dict(title="Bir Lale Soğanına Bir Ev! 🏠 Bölüm 3 #shorts",desc="Hollanda'daki 'lale çılgınlığı' 1636-37 kışında zirve yaptı. En pahalı lale 'Semper Augustus' soğanının 10.000 gulden değer gördüğü anlatılıyor; bu paraya Amsterdam'da kanal kenarında bir ev alınabiliyordu. Yaygın anlatıya göre çöküş 3 Şubat 1637'de Haarlem'de bir mezatta alıcı çıkmayınca başladı. Yıl sonunda bazı laleler altı ay önceki değerinin yüzde birine el değiştiriyordu."+KAY,tags=TAGS,
+ thumb={"lines":["1 SOĞAN","1 EV"],"red":1,"photo_search":"Semper Augustus tulip"},broll=["Semper Augustus tulip","Amsterdam canal houses","tulip painting 17th century","Haarlem"],
+ beats=[
+ ("Bir lale soğanına *Amsterdam'da bir ev* verildi. İddiaya göre.",P("Semper Augustus tulip","SEMPER AUGUSTUS",must=["semper","augustus"]),"hit"),
+ ("Yıl *1636*. Hollanda lale çılgınlığında.",TAPE("LALE ÇILGINLIĞI")),
+ ("En pahalısı çizgili *Semper Augustus*.",TL("tulip watercolour 17th century","17. YÜZYIL LALE ÇİZİMİ")),
+ ("Bir soğanı için *10.000 gulden* istendi.",DOC("KAYIT","SEMPER AUGUSTUS","10.000","GULDEN",sub="1630'LAR"),"riser"),
+ ("O parayla kanal kenarında *bir ev* alınıyordu.",P("Amsterdam canal houses","AMSTERDAM",must=["amsterdam","gracht","canal"])),
+ ("Soğanlar *toprağı görmeden* el değiştiriyordu.",SPLIT("SOĞAN","SÖZLEŞME","ÇİÇEK YOK")),
+ ("Sonra *3 Şubat 1637*, Haarlem'de bir mezat.",P("Haarlem tavern auction","HAARLEM · 1637",ai=AI_AUCTION,ai_first=True)),
+ ("Fiyat düştü, düştü… *kimse almadı*.",QM("ALICI?")),
+ ("Yıl sonunda bazı laleler *yüzde 1'ine* satılıyordu.",NU("%1","KALAN DEĞER")),
+ ("Bu, tarihin ilk *ekonomik balonu* sayılıyor.",P("Jan Brueghel satire tulipomania","LALE ÇILGINLIĞI HİCVİ",must=["tulip","tulp","brueghel","bruegel"])),
+ ("Bölüm 4'te: o çizgilerin *gizli sebebi*.",T(["BÖLÜM 4","GİZLİ","SEBEP"])),
+ ("Kaçırmamak için *takip et*.",FOL)]),
+dict(title="En Pahalı Laleler Aslında Hastaydı 🦠 Bölüm 4 #shorts",desc="Lale çılgınlığında en çok değer gören alevli, çizgili laleler aslında bir virüsle (lale kırılma virüsü) hastaydı; virüs, soğanın yavru soğan üretmesini de zayıflatıyordu. Tarihçi Anne Goldgar'ın 2007'deki araştırmasına göre çılgınlık sanıldığı kadar yaygın değildi ve lale yüzünden iflas eden kişi bulmak çok zor."+KAY,tags=TAGS,
+ thumb={"lines":["HASTA","LALELER"],"red":1,"photo_search":"broken tulip striped"},broll=["striped tulip","tulip painting 17th century","Semper Augustus tulip","tulip field"],
+ beats=[
+ ("Dünyanın en pahalı laleleri aslında *hastaydı*.",TL("striped tulip flamed","ALEVLİ LALE"),"hit"),
+ ("O alev gibi *çizgiler*, bir virüsün işiydi.",SIGN("LALE KIRILMA VİRÜSÜ","green",tag="SEBEP")),
+ ("Ama 1630'larda bunu *kimse bilmiyordu*.",QM("NEDEN?"),"riser"),
+ ("Çizgileri *tahmin etmek* imkânsızdı. Bu yüzden nadirdi.",TL("tulip painting 17th century","17. YÜZYIL LALE RESMİ")),
+ ("Virüs, soğanın *yavru vermesini* de zayıflatıyordu.",SPLIT("NADİR","PAHALI","HASTA")),
+ ("Yani fiyatı uçuran şey, aslında bir *hastalıktı*.",TAPE("HASTALIK · HASTALIK")),
+ ("Peki çılgınlık ülkeyi *batırdı* mı?",QM("BATTI MI?")),
+ ("Tarihçi Anne Goldgar *arşivleri* taradı.",DOC("ARAŞTIRMA","ANNE GOLDGAR","2007","KİTAP",sub="TULIPMANIA")),
+ ("Mali zorluğa düşen tüccar sayısı: *altıdan az*!",DOC("GOLDGAR","MALİ ZORLUK","<6","KİŞİ",sub="BULUNAN KAYIT")),
+ ("İşlemlerin çoğu *kâğıt üstünde* kaldı.",TL("Semper Augustus tulip","SEMPER AUGUSTUS")),
+ ("Bölüm 5'te: Osmanlı'nın *Lale Devri*.",T(["BÖLÜM 5","LALE","DEVRİ"])),
+ ("*Takip et*, finali kaçırma.",FOL)]),
+dict(title="Lale Devri: 839 Çeşit Lale ve Bir İsyan 🌷 Bölüm 5 #shorts",desc="Lale Devri adı, tarihçi Ahmet Refik'in 1718-1730 yıllarına verdiği isim: III. Ahmed ve Sadrazam Nevşehirli Damat İbrahim Paşa dönemi. Hürriyet Daily News'e göre 1726'da İstanbul'daki lale çeşidi 839'a ulaştı. 1730'daki isyanla padişah tahttan indirildi, sadrazam öldürüldü. 2026 baharında İBB İstanbul'a 3 milyon 580 bin lale dikti."+KAY,tags=TAGS,
+ thumb={"lines":["LALE","DEVRİ"],"red":1,"photo_search":"Emirgan Park tulips"},broll=["Emirgan Park tulips","Ahmed III","Fountain of Ahmed III","tulips Istanbul"],
+ beats=[
+ ("Osmanlı'da bir lale soğanı *bin altın* değerindeydi. İddiaya göre.",TL("Emirgan Park tulips","EMİRGAN · İSTANBUL"),"hit"),
+ ("*1718-1730* arası dönemin adı: Lale Devri.",DOC("TARİH","LALE DEVRİ","1718","1730",sub="AHMET REFİK'İN ADLANDIRMASI")),
+ ("Padişah *III. Ahmed*, sadrazamı Damat İbrahim Paşa.",P("Ahmed III portrait","III. AHMED",must=["ahmed","ahmet"])),
+ ("*1726'da* İstanbul'da 839 çeşit lale vardı.",NU("839","LALE ÇEŞİDİ"),"riser"),
+ ("Her yeni lale *kayda geçiyor*, fiyatı belirleniyordu.",SIGN("LALE KAYDI","brown",tag="1720'LER")),
+ ("Anlatılana göre bahçelerde *kaplumbağaların* sırtında mumlar yürürdü.",P("tulip garden Ottoman night","LALE ŞENLİĞİ",ai=AI_PARTY,ai_first=True)),
+ ("Bu dönemin simgesi: *III. Ahmed Çeşmesi*.",P("Fountain of Ahmed III","III. AHMED ÇEŞMESİ",must=["ahmed","ahmet"])),
+ ("Ama *1730'da* isyan çıktı.",TAPE("İSYAN · 1730")),
+ ("Padişah tahttan indi, sadrazam *öldürüldü*.",SPLIT("LALE","İSYAN","SON")),
+ ("Bugün İstanbul'a her bahar *milyonlarca* lale dikiliyor.",DOC("İBB · 2026","DİKİLEN LALE","3.580.000","ADET",sub="EMİRGAN, GÜLHANE, GÖZTEPE")),
+ ("Sence lalenin vatanı *neresi*? Yorumlara yaz!",SPLIT("TÜRKİYE","HOLLANDA","SENCE?")),
+ ("Yeni dizi için *takip et*.",FOL)]),
+]
+build("S033_lale","Dizi: Lalenin Gizli Tarihi","İLGİNÇ BİLGİLER","dosya",["tulip field","Emirgan Park tulips"],parts,"Lalenin Gizli Tarihi")

@@ -1,0 +1,5 @@
+AI_KONYA="13th century Seljuk Konya street at golden hour, brick minaret with turquoise tiles, domed madrasa, people in long robes and turbans walking, a donkey with baskets, realistic documentary reconstruction, faces small, bright warm light"
+AI_MEET="13th century Konya market street, a middle aged scholar in a large white turban on horseback stopped by a poor wandering dervish in a dark patched cloak grabbing the horse's reins, curious crowd, realistic documentary reenactment, faces small, bright daylight"
+AI_BOOKS="13th century scholar's books thrown into a stone water fountain in a Seljuk courtyard, old leather bound manuscripts floating, bright daylight, realistic documentary reenactment, no faces"
+AI_WRITE="close view of a hand writing Persian calligraphy with a reed pen on old cream paper by an oil lamp, 13th century study, warm bright light, realistic documentary reenactment, no face"
+AI_NIGHT="13th century Konya at night, crowds of people of different faiths in robes holding small oil lamps walking in a long funeral procession towards a green domed tomb, warm lantern light, clearly lit, realistic documentary reconstruction, faces small"

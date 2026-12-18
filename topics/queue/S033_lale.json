@@ -1,0 +1,883 @@
+{
+ "id": "S033_lale",
+ "format": "story",
+ "title": "Dizi: Lalenin Gizli Tarihi",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "tulip field",
+  "Emirgan Park tulips"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Laleyi *Hollanda'nın* sanıyorsan, yanılıyorsun.",
+     "show": {
+      "type": "photo",
+      "search": "tulip field Netherlands",
+      "label": "LALE TARLASI · HOLLANDA",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Lalenin asıl vatanı *Orta Asya'nın* dağları.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": [
+         74.6,
+         41.2
+        ],
+        "label": "Kırgızistan"
+       },
+       {
+        "at": [
+         69.2,
+         41.3
+        ],
+        "label": "Özbekistan"
+       },
+       {
+        "at": [
+         28.97,
+         41.0
+        ],
+        "label": "İstanbul"
+       }
+      ],
+      "view": "med",
+      "title": "LALENİN VATANI"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Orada lale *kayaların arasında* yabani büyür.",
+     "show": {
+      "type": "photo",
+      "search": "wild tulip mountains",
+      "label": "YABANİ LALE · ORTA ASYA",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ],
+      "ai": "wild red tulips growing among rocks on a high mountain slope in the Tien Shan range of Central Asia, snowy peaks behind, spring, bright daylight, realistic nature documentary photograph, no people"
+     }
+    },
+    {
+     "say": "Bütün lalelerin atası *22,8 milyon yıl* önce bu bölgede yaşadı.",
+     "show": {
+      "type": "doc",
+      "org": "IUCN · 2026",
+      "row": "ORTAK ATA",
+      "value": "22,8",
+      "unit": "MİLYON YIL",
+      "sub": "ORTA ASYA"
+     }
+    },
+    {
+     "say": "Sadece Kırgızistan'da *27 yabani lale* türü var.",
+     "show": {
+      "type": "number",
+      "value": "27",
+      "label": "YABANİ TÜR"
+     }
+    },
+    {
+     "say": "Bunlardan biri *Tulipa greigii*.",
+     "show": {
+      "type": "photo",
+      "search": "Tulipa greigii",
+      "label": "TULIPA GREIGII",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "Ama çoğu *tehlikede*: 53 türden 27'si.",
+     "show": {
+      "type": "doc",
+      "org": "IUCN",
+      "row": "TEHLİKEDEKİ TÜR",
+      "value": "27/53",
+      "unit": "TÜR",
+      "sub": "ORTA ASYA"
+     }
+    },
+    {
+     "say": "Lale oradan Anadolu'ya, sonra *İstanbul'a* geldi.",
+     "show": {
+      "type": "photo",
+      "search": "Emirgan Park tulips",
+      "label": "EMİRGAN · İSTANBUL",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "Osmanlı onu *çinilere* bile işledi.",
+     "show": {
+      "type": "photo",
+      "search": "Iznik tile tulip",
+      "label": "İZNİK ÇİNİSİ",
+      "extra": 2,
+      "must": [
+       "iznik",
+       "tile",
+       "çini"
+      ]
+     }
+    },
+    {
+     "say": "Peki Avrupa laleyi *nasıl* tanıdı?",
+     "show": {
+      "type": "qmark",
+      "word": "NASIL?"
+     }
+    },
+    {
+     "say": "Bölüm 2'de: bir *elçinin* çantası.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "ELÇİNİN",
+       "ÇANTASI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "LALE",
+     "KİMİN?"
+    ],
+    "red": 1,
+    "photo_search": "tulip field"
+   },
+   "broll": [
+    "tulip field",
+    "Emirgan Park tulips",
+    "tulips Istanbul",
+    "Keukenhof tulips"
+   ],
+   "publish": {
+    "title": "Lale Aslında Hollanda'nın Değil! 🌷 Bölüm 1 #shorts",
+    "description": "IUCN'nin aktardığı yeni bir çalışmaya göre lalelerin vatanı Orta Asya; bugünkü bütün lalelerin ortak atası yaklaşık 22,8 milyon yıl önce bu bölgede yaşadı. Kırgızistan'da tek başına 27 yabani lale türü var. Orta Asya'da değerlendirilen 53 türden 27'si nesli tükenme tehlikesinde. Lale Avrupa'ya Osmanlı İstanbul'undan gitti.\n\nKaynak: IUCN, Fitzwilliam Müzesi (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nDizi: Lalenin Gizli Tarihi — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#lale",
+     "#laledevri",
+     "#tarih",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "İngilizce *tulip* kelimesi aslında Türkçe.",
+     "show": {
+      "type": "photo",
+      "search": "red tulip",
+      "label": "TULIP",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Kökü: *tülbent*, yani sarık.",
+     "show": {
+      "type": "split",
+      "top": "TÜLBENT",
+      "bottom": "TULIP",
+      "badge": "AYNI KÖK"
+     }
+    },
+    {
+     "say": "Avrupalılar çiçeği *sarığa* benzetti.",
+     "show": {
+      "type": "photo",
+      "search": "Ottoman turban",
+      "label": "SARIK",
+      "extra": 2,
+      "must": [
+       "turban",
+       "sarık",
+       "kavuk"
+      ]
+     }
+    },
+    {
+     "say": "Hikâye *Kanuni'nin* sarayında başlıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Suleiman the Magnificent portrait",
+      "label": "KANUNİ SULTAN SÜLEYMAN",
+      "extra": 2,
+      "must": [
+       "suleiman",
+       "süleyman",
+       "suleyman"
+      ]
+     }
+    },
+    {
+     "say": "Avusturya elçisi *Busbecq* İstanbul'daydı.",
+     "show": {
+      "type": "photo",
+      "search": "Ogier Ghiselin de Busbecq",
+      "label": "BUSBECQ",
+      "extra": 2,
+      "must": [
+       "busbecq",
+       "busbeck"
+      ]
+     }
+    },
+    {
+     "say": "Dönerken çantasına *lale soğanları* koydu.",
+     "show": {
+      "type": "photo",
+      "search": "tulip bulbs gift",
+      "label": "İSTANBUL · 1550'LER",
+      "extra": 2,
+      "ai": "16th century European ambassador in a black doublet and white ruff receiving a small cloth bag of flower bulbs from an Ottoman gardener in a turban in a palace garden in Constantinople, bright daylight, realistic documentary reenactment, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "*1554'te* ilk soğanlar Viyana'ya ulaştı.",
+     "show": {
+      "type": "map",
+      "route": {
+       "from": [
+        28.97,
+        41.0
+       ],
+       "to": [
+        16.37,
+        48.2
+       ],
+       "from_label": "İstanbul",
+       "to_label": "Viyana"
+      },
+      "view": "med",
+      "title": "1554"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Sonra botanikçi Clusius onları *Leiden'e* götürdü.",
+     "show": {
+      "type": "photo",
+      "search": "Carolus Clusius",
+      "label": "CAROLUS CLUSIUS",
+      "extra": 2,
+      "must": [
+       "clusius",
+       "l'écluse",
+       "ecluse"
+      ]
+     }
+    },
+    {
+     "say": "*1594* baharında Hollanda'daki ilk lale açtı.",
+     "show": {
+      "type": "photo",
+      "search": "Hortus Botanicus Leiden",
+      "label": "LEİDEN BOTANİK BAHÇESİ",
+      "extra": 2,
+      "must": [
+       "leiden",
+       "hortus"
+      ]
+     }
+    },
+    {
+     "say": "Hollandalılar ona *delice* âşık oldu.",
+     "show": {
+      "type": "tape",
+      "text": "ÇILGINLIK BAŞLIYOR"
+     }
+    },
+    {
+     "say": "Bölüm 3'te: *ev fiyatına* bir lale soğanı!",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "BİR SOĞAN",
+       "BİR EV"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "TULIP =",
+     "TÜLBENT"
+    ],
+    "red": 1,
+    "photo_search": "tulip"
+   },
+   "broll": [
+    "Busbecq",
+    "Hortus Botanicus Leiden",
+    "tulip",
+    "Suleiman the Magnificent"
+   ],
+   "publish": {
+    "title": "'Tulip' Kelimesi Türkçeden Geliyor 👳 Bölüm 2 #shorts",
+    "description": "Avusturya elçisi Ogier Ghiselin de Busbecq, Kanuni Sultan Süleyman'ın sarayından dönerken 1554'te Viyana'ya lale soğanı ve tohumu götürdü. İngilizce 'tulip' kelimesi, Avrupalıların çiçeği sarığa benzetmesiyle Türkçe 'tülbent' kelimesinden geliyor. Carolus Clusius laleleri 1593'te Leiden'e götürdü; Hollanda'daki ilk lale 1594 baharında açtı.\n\nKaynak: IUCN, Fitzwilliam Müzesi (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nDizi: Lalenin Gizli Tarihi — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#lale",
+     "#laledevri",
+     "#tarih",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bir lale soğanına *Amsterdam'da bir ev* verildi. İddiaya göre.",
+     "show": {
+      "type": "photo",
+      "search": "Semper Augustus tulip",
+      "label": "SEMPER AUGUSTUS",
+      "extra": 2,
+      "must": [
+       "semper",
+       "augustus"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yıl *1636*. Hollanda lale çılgınlığında.",
+     "show": {
+      "type": "tape",
+      "text": "LALE ÇILGINLIĞI"
+     }
+    },
+    {
+     "say": "En pahalısı çizgili *Semper Augustus*.",
+     "show": {
+      "type": "photo",
+      "search": "tulip watercolour 17th century",
+      "label": "17. YÜZYIL LALE ÇİZİMİ",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "Bir soğanı için *10.000 gulden* istendi.",
+     "show": {
+      "type": "doc",
+      "org": "KAYIT",
+      "row": "SEMPER AUGUSTUS",
+      "value": "10.000",
+      "unit": "GULDEN",
+      "sub": "1630'LAR"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "O parayla kanal kenarında *bir ev* alınıyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Amsterdam canal houses",
+      "label": "AMSTERDAM",
+      "extra": 2,
+      "must": [
+       "amsterdam",
+       "gracht",
+       "canal"
+      ]
+     }
+    },
+    {
+     "say": "Soğanlar *toprağı görmeden* el değiştiriyordu.",
+     "show": {
+      "type": "split",
+      "top": "SOĞAN",
+      "bottom": "SÖZLEŞME",
+      "badge": "ÇİÇEK YOK"
+     }
+    },
+    {
+     "say": "Sonra *3 Şubat 1637*, Haarlem'de bir mezat.",
+     "show": {
+      "type": "photo",
+      "search": "Haarlem tavern auction",
+      "label": "HAARLEM · 1637",
+      "extra": 2,
+      "ai": "interior of a 17th century Dutch tavern in Haarlem, merchants in black hats and white collars around a wooden table with a single tulip bulb on a plate, an auctioneer raising his hand, nobody bidding, warm window light, realistic documentary reenactment, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Fiyat düştü, düştü… *kimse almadı*.",
+     "show": {
+      "type": "qmark",
+      "word": "ALICI?"
+     }
+    },
+    {
+     "say": "Yıl sonunda bazı laleler *yüzde 1'ine* satılıyordu.",
+     "show": {
+      "type": "number",
+      "value": "%1",
+      "label": "KALAN DEĞER"
+     }
+    },
+    {
+     "say": "Bu, tarihin ilk *ekonomik balonu* sayılıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Jan Brueghel satire tulipomania",
+      "label": "LALE ÇILGINLIĞI HİCVİ",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "tulp",
+       "brueghel",
+       "bruegel"
+      ]
+     }
+    },
+    {
+     "say": "Bölüm 4'te: o çizgilerin *gizli sebebi*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "GİZLİ",
+       "SEBEP"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "1 SOĞAN",
+     "1 EV"
+    ],
+    "red": 1,
+    "photo_search": "Semper Augustus tulip"
+   },
+   "broll": [
+    "Semper Augustus tulip",
+    "Amsterdam canal houses",
+    "tulip painting 17th century",
+    "Haarlem"
+   ],
+   "publish": {
+    "title": "Bir Lale Soğanına Bir Ev! 🏠 Bölüm 3 #shorts",
+    "description": "Hollanda'daki 'lale çılgınlığı' 1636-37 kışında zirve yaptı. En pahalı lale 'Semper Augustus' soğanının 10.000 gulden değer gördüğü anlatılıyor; bu paraya Amsterdam'da kanal kenarında bir ev alınabiliyordu. Yaygın anlatıya göre çöküş 3 Şubat 1637'de Haarlem'de bir mezatta alıcı çıkmayınca başladı. Yıl sonunda bazı laleler altı ay önceki değerinin yüzde birine el değiştiriyordu.\n\nKaynak: IUCN, Fitzwilliam Müzesi (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nDizi: Lalenin Gizli Tarihi — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#lale",
+     "#laledevri",
+     "#tarih",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Dünyanın en pahalı laleleri aslında *hastaydı*.",
+     "show": {
+      "type": "photo",
+      "search": "striped tulip flamed",
+      "label": "ALEVLİ LALE",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "O alev gibi *çizgiler*, bir virüsün işiydi.",
+     "show": {
+      "type": "sign",
+      "text": "LALE KIRILMA VİRÜSÜ",
+      "style": "green",
+      "tag": "SEBEP"
+     }
+    },
+    {
+     "say": "Ama 1630'larda bunu *kimse bilmiyordu*.",
+     "show": {
+      "type": "qmark",
+      "word": "NEDEN?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Çizgileri *tahmin etmek* imkânsızdı. Bu yüzden nadirdi.",
+     "show": {
+      "type": "photo",
+      "search": "tulip painting 17th century",
+      "label": "17. YÜZYIL LALE RESMİ",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "Virüs, soğanın *yavru vermesini* de zayıflatıyordu.",
+     "show": {
+      "type": "split",
+      "top": "NADİR",
+      "bottom": "PAHALI",
+      "badge": "HASTA"
+     }
+    },
+    {
+     "say": "Yani fiyatı uçuran şey, aslında bir *hastalıktı*.",
+     "show": {
+      "type": "tape",
+      "text": "HASTALIK · HASTALIK"
+     }
+    },
+    {
+     "say": "Peki çılgınlık ülkeyi *batırdı* mı?",
+     "show": {
+      "type": "qmark",
+      "word": "BATTI MI?"
+     }
+    },
+    {
+     "say": "Tarihçi Anne Goldgar *arşivleri* taradı.",
+     "show": {
+      "type": "doc",
+      "org": "ARAŞTIRMA",
+      "row": "ANNE GOLDGAR",
+      "value": "2007",
+      "unit": "KİTAP",
+      "sub": "TULIPMANIA"
+     }
+    },
+    {
+     "say": "Mali zorluğa düşen tüccar sayısı: *altıdan az*!",
+     "show": {
+      "type": "doc",
+      "org": "GOLDGAR",
+      "row": "MALİ ZORLUK",
+      "value": "<6",
+      "unit": "KİŞİ",
+      "sub": "BULUNAN KAYIT"
+     }
+    },
+    {
+     "say": "İşlemlerin çoğu *kâğıt üstünde* kaldı.",
+     "show": {
+      "type": "photo",
+      "search": "Semper Augustus tulip",
+      "label": "SEMPER AUGUSTUS",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     }
+    },
+    {
+     "say": "Bölüm 5'te: Osmanlı'nın *Lale Devri*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "LALE",
+       "DEVRİ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et*, finali kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "HASTA",
+     "LALELER"
+    ],
+    "red": 1,
+    "photo_search": "broken tulip striped"
+   },
+   "broll": [
+    "striped tulip",
+    "tulip painting 17th century",
+    "Semper Augustus tulip",
+    "tulip field"
+   ],
+   "publish": {
+    "title": "En Pahalı Laleler Aslında Hastaydı 🦠 Bölüm 4 #shorts",
+    "description": "Lale çılgınlığında en çok değer gören alevli, çizgili laleler aslında bir virüsle (lale kırılma virüsü) hastaydı; virüs, soğanın yavru soğan üretmesini de zayıflatıyordu. Tarihçi Anne Goldgar'ın 2007'deki araştırmasına göre çılgınlık sanıldığı kadar yaygın değildi ve lale yüzünden iflas eden kişi bulmak çok zor.\n\nKaynak: IUCN, Fitzwilliam Müzesi (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nDizi: Lalenin Gizli Tarihi — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#lale",
+     "#laledevri",
+     "#tarih",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Osmanlı'da bir lale soğanı *bin altın* değerindeydi. İddiaya göre.",
+     "show": {
+      "type": "photo",
+      "search": "Emirgan Park tulips",
+      "label": "EMİRGAN · İSTANBUL",
+      "extra": 2,
+      "must": [
+       "tulip",
+       "lale",
+       "tulipa",
+       "tulpen",
+       "tulp"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "*1718-1730* arası dönemin adı: Lale Devri.",
+     "show": {
+      "type": "doc",
+      "org": "TARİH",
+      "row": "LALE DEVRİ",
+      "value": "1718",
+      "unit": "1730",
+      "sub": "AHMET REFİK'İN ADLANDIRMASI"
+     }
+    },
+    {
+     "say": "Padişah *III. Ahmed*, sadrazamı Damat İbrahim Paşa.",
+     "show": {
+      "type": "photo",
+      "search": "Ahmed III portrait",
+      "label": "III. AHMED",
+      "extra": 2,
+      "must": [
+       "ahmed",
+       "ahmet"
+      ]
+     }
+    },
+    {
+     "say": "*1726'da* İstanbul'da 839 çeşit lale vardı.",
+     "show": {
+      "type": "number",
+      "value": "839",
+      "label": "LALE ÇEŞİDİ"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Her yeni lale *kayda geçiyor*, fiyatı belirleniyordu.",
+     "show": {
+      "type": "sign",
+      "text": "LALE KAYDI",
+      "style": "brown",
+      "tag": "1720'LER"
+     }
+    },
+    {
+     "say": "Anlatılana göre bahçelerde *kaplumbağaların* sırtında mumlar yürürdü.",
+     "show": {
+      "type": "photo",
+      "search": "tulip garden Ottoman night",
+      "label": "LALE ŞENLİĞİ",
+      "extra": 2,
+      "ai": "18th century Ottoman palace garden evening tulip festival in Istanbul, rows of tulips in glass vases, candles placed on the backs of slow tortoises walking among the flowers, lanterns, Bosphorus behind, clearly lit, realistic documentary reconstruction, no faces in focus",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Bu dönemin simgesi: *III. Ahmed Çeşmesi*.",
+     "show": {
+      "type": "photo",
+      "search": "Fountain of Ahmed III",
+      "label": "III. AHMED ÇEŞMESİ",
+      "extra": 2,
+      "must": [
+       "ahmed",
+       "ahmet"
+      ]
+     }
+    },
+    {
+     "say": "Ama *1730'da* isyan çıktı.",
+     "show": {
+      "type": "tape",
+      "text": "İSYAN · 1730"
+     }
+    },
+    {
+     "say": "Padişah tahttan indi, sadrazam *öldürüldü*.",
+     "show": {
+      "type": "split",
+      "top": "LALE",
+      "bottom": "İSYAN",
+      "badge": "SON"
+     }
+    },
+    {
+     "say": "Bugün İstanbul'a her bahar *milyonlarca* lale dikiliyor.",
+     "show": {
+      "type": "doc",
+      "org": "İBB · 2026",
+      "row": "DİKİLEN LALE",
+      "value": "3.580.000",
+      "unit": "ADET",
+      "sub": "EMİRGAN, GÜLHANE, GÖZTEPE"
+     }
+    },
+    {
+     "say": "Sence lalenin vatanı *neresi*? Yorumlara yaz!",
+     "show": {
+      "type": "split",
+      "top": "TÜRKİYE",
+      "bottom": "HOLLANDA",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "LALE",
+     "DEVRİ"
+    ],
+    "red": 1,
+    "photo_search": "Emirgan Park tulips"
+   },
+   "broll": [
+    "Emirgan Park tulips",
+    "Ahmed III",
+    "Fountain of Ahmed III",
+    "tulips Istanbul"
+   ],
+   "publish": {
+    "title": "Lale Devri: 839 Çeşit Lale ve Bir İsyan 🌷 Bölüm 5 #shorts",
+    "description": "Lale Devri adı, tarihçi Ahmet Refik'in 1718-1730 yıllarına verdiği isim: III. Ahmed ve Sadrazam Nevşehirli Damat İbrahim Paşa dönemi. Hürriyet Daily News'e göre 1726'da İstanbul'daki lale çeşidi 839'a ulaştı. 1730'daki isyanla padişah tahttan indirildi, sadrazam öldürüldü. 2026 baharında İBB İstanbul'a 3 milyon 580 bin lale dikti.\n\nKaynak: IUCN, Fitzwilliam Müzesi (Cambridge), British Library, Hürriyet Daily News, City A.M., NTV.\n\nDizi: Lalenin Gizli Tarihi — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#lale",
+     "#laledevri",
+     "#tarih",
+     "#istanbul",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}
