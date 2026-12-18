@@ -71,7 +71,7 @@ dict(title="Hitit İmparatorluğu Neden Çöktü? 🔥 Bölüm 5 #shorts",desc="
  thumb={"lines":["NEDEN","ÇÖKTÜ?"],"red":1,"photo_search":"Hattusa ruins"},broll=["Hattusa ruins","Yazilikaya Hittite relief","Hattusa city wall","Gordion Midas Mound"],
  beats=[
  ("Üç *kurak yıl* koca bir imparatorluğu yıkmış olabilir.",H("city wall","HATTUŞA SURLARI"),"hit"),
- ("İpucu bir *ağacın halkalarında* saklıydı.",P("juniper tree rings cross section","AĞAÇ HALKALARI",ai=AI_RINGS,ai_first=True)),
+ ("İpucu bir *ağacın halkalarında* saklıydı.",P("tree rings cross section","AĞAÇ HALKALARI",must=["ring","dendro"],ai=AI_RINGS)),
  ("Araştırmacılar Gordion'daki *ardıç kütüklerini* inceledi.",P("Gordion tumulus Midas Mound","GORDİON · MİDAS HÖYÜĞÜ",must=["gordion","midas"])),
  ("Üç yıl üst üste *ağır kuraklık* çıktı.",DOC("NATURE · 2023","KURAKLIK","3","YIL",sub="MÖ 1198-1196 CİVARI"),"riser"),
  ("Tarlalar kurudu, *ambarlar boşaldı*.",H("ruins","KURAKLIK",ai=AI_FAMINE,ai_first=True)),

@@ -1,0 +1,876 @@
+{
+ "id": "S031_hattusa",
+ "format": "story",
+ "title": "Dizi: Hattuşa'nın Sırları",
+ "brand": "İLGİNÇ BİLGİLER",
+ "theme": "dosya",
+ "lang": "tr",
+ "voice": {
+  "engine": "edge",
+  "speaker": "ahmet",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Hattusa Lion Gate",
+  "Hattusa ruins"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "Çorum'da bir *imparatorluk başkenti* yatıyor.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa Lion Gate",
+      "label": "ASLANLI KAPI · HATTUŞA",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Adı *Hattuşa*. Hititlerin başkenti, Boğazkale'de.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Çorum",
+        "label": "Hattuşa"
+       },
+       {
+        "at": "Ankara",
+        "label": "Ankara"
+       }
+      ],
+      "fill": [
+       "Çorum"
+      ],
+      "title": "ÇORUM"
+     }
+    },
+    {
+     "say": "Şehrin surları *6 kilometreyi* aşıyordu.",
+     "show": {
+      "type": "number",
+      "value": "6",
+      "label": "KİLOMETRE SUR"
+     }
+    },
+    {
+     "say": "Surun 65 metresi bugün *kerpiçle* aslına uygun yeniden yapıldı.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa reconstructed city wall",
+      "label": "YENİDEN YAPILAN SUR",
+      "extra": 2,
+      "must": [
+       "reconstr",
+       "rekonstr",
+       "rebuilt"
+      ],
+      "ai": "aerial view of a Bronze Age Anatolian hill city: rough grey stone foundations with tan mudbrick walls, square crenellated towers, flat earthen roofs, dirt streets, dry grassy hills, no columns, no Greek or Roman architecture, no domes, bright daylight, realistic documentary reconstruction"
+     }
+    },
+    {
+     "say": "Tahminlere göre *40 binden fazla* insan yaşıyordu.",
+     "show": {
+      "type": "doc",
+      "org": "TAHMİN",
+      "row": "HATTUŞA NÜFUSU",
+      "value": "40.000",
+      "unit": "KİŞİ",
+      "sub": "EN PARLAK DÖNEM"
+     }
+    },
+    {
+     "say": "Sonra şehir *terk edildi* ve adı unutuldu.",
+     "show": {
+      "type": "tape",
+      "text": "UNUTULDU · UNUTULDU"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "*1834'te* Fransız gezgin Charles Texier kalıntıları buldu.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa ruins",
+      "label": "1834 · KEŞİF",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     }
+    },
+    {
+     "say": "Ama kimin şehri olduğunu *bilmiyordu*.",
+     "show": {
+      "type": "qmark",
+      "word": "KİMİN ŞEHRİ?"
+     }
+    },
+    {
+     "say": "Cevap topraktan çıktı: *30 bine yakın* kil tablet!",
+     "show": {
+      "type": "photo",
+      "search": "Hittite cuneiform tablet",
+      "label": "HİTİT TABLETLERİ",
+      "extra": 2,
+      "must": [
+       "hitt",
+       "hatt",
+       "cuneiform",
+       "bogazk",
+       "boğazk"
+      ]
+     }
+    },
+    {
+     "say": "İçlerinden biri *dünya tarihini* değiştirdi.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 2",
+       "İLK BARIŞ",
+       "ANTLAŞMASI"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "ÇORUM'DA",
+     "İMPARATORLUK"
+    ],
+    "red": 1,
+    "photo_search": "Hattusa Lion Gate"
+   },
+   "broll": [
+    "Hattusa Lion Gate",
+    "Hattusa ruins",
+    "Hattusa city wall",
+    "Hattusa Yerkapi"
+   ],
+   "publish": {
+    "title": "Çorum'daki Kayıp İmparatorluk Başkenti 🦁 Bölüm 1 #shorts",
+    "description": "Hattuşa, Çorum Boğazkale'de Hitit İmparatorluğu'nun başkentiydi: 6 kilometreyi aşan surlar, anıtsal kapılar. Kalıntıları 1834'te Charles Texier buldu; 1986'dan beri UNESCO Dünya Mirası.\n\nKaynak: UNESCO, Birleşmiş Milletler (UN Gifts), Smithsonian Magazine, Würzburg Üniversitesi, Cornell Üniversitesi, World History Encyclopedia.\n\nDizi: Hattuşa'nın Sırları — Bölüm 1/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#hattuşa",
+     "#hititler",
+     "#çorum",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bilinen *en eski barış antlaşması* Çorum'dan çıktı.",
+     "show": {
+      "type": "photo",
+      "search": "Treaty of Kadesh tablet",
+      "label": "KADEŞ ANTLAŞMASI",
+      "extra": 2,
+      "must": [
+       "kadesh",
+       "kadeş",
+       "qadesh",
+       "treaty"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Bir yanda *Hititler*, bir yanda *Mısır*.",
+     "show": {
+      "type": "split",
+      "top": "HİTİTLER",
+      "bottom": "MISIR",
+      "badge": "SAVAŞ"
+     }
+    },
+    {
+     "say": "Karşı taraftaki firavun, ünlü *II. Ramses'ti*.",
+     "show": {
+      "type": "photo",
+      "search": "Ramesses II statue",
+      "label": "II. RAMSES",
+      "extra": 2,
+      "must": [
+       "rames",
+       "ramses"
+      ]
+     }
+    },
+    {
+     "say": "Yaklaşık *3.300 yıl önce* barış imzaladılar.",
+     "show": {
+      "type": "number",
+      "value": "3.300",
+      "label": "YIL ÖNCE"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Asıl metin *gümüş tabletlere* yazılmıştı. Onlar kayıp.",
+     "show": {
+      "type": "photo",
+      "search": "silver tablet cuneiform",
+      "label": "GÜMÜŞ TABLET",
+      "extra": 2,
+      "ai": "an ancient polished silver tablet engraved with rows of small wedge shaped cuneiform signs lying on red cloth, bright museum light, sharp focus, realistic documentary photograph, no people",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Bize kil kopyası kaldı: bugün *İstanbul'da*.",
+     "show": {
+      "type": "sign",
+      "text": "ARKEOLOJİ MÜZESİ",
+      "style": "brown",
+      "tag": "İSTANBUL"
+     }
+    },
+    {
+     "say": "Bakır kopyası ise *Birleşmiş Milletler* binasında!",
+     "show": {
+      "type": "doc",
+      "org": "BM HEDİYELERİ",
+      "row": "ANTLAŞMA KOPYASI",
+      "value": "1970",
+      "unit": "YILI",
+      "sub": "TÜRKİYE'NİN HEDİYESİ"
+     }
+    },
+    {
+     "say": "Ve *Eylül 2026*: Hattuşa'da yeni bir parça açıklandı.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa Buyukkale",
+      "label": "BÜYÜKKALE · HATTUŞA",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     }
+    },
+    {
+     "say": "Üzerinde yazan: kaçanların *evleri yıkılmasın*.",
+     "show": {
+      "type": "tape",
+      "text": "EVLERİ YIKILMASIN"
+     }
+    },
+    {
+     "say": "3.300 yıl önce *insan hakları* gibi, değil mi?",
+     "show": {
+      "type": "split",
+      "top": "KESİNLİKLE",
+      "bottom": "ABARTMA",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Bölüm 3'te: surun altındaki *gizli tünel*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 3",
+       "GİZLİ",
+       "TÜNEL"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "Kaçırmamak için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "İLK BARIŞ",
+     "ANTLAŞMASI"
+    ],
+    "red": 1,
+    "photo_search": "Kadesh treaty tablet"
+   },
+   "broll": [
+    "Treaty of Kadesh",
+    "Ramesses II statue",
+    "Hattusa ruins",
+    "Hittite cuneiform tablet"
+   ],
+   "publish": {
+    "title": "Dünyanın En Eski Barış Antlaşması Bizde 🕊️ Bölüm 2 #shorts",
+    "description": "Hitit Kralı III. Hattuşili ile Mısır Firavunu II. Ramses arasındaki antlaşma, bilinen en eski yazılı barış antlaşması sayılıyor (BM'ye göre MÖ 1269). Kil tableti İstanbul Arkeoloji Müzesi'nde; bakır kopyasını Türkiye 24 Eylül 1970'te BM'ye hediye etti. Eylül 2026'da Hattuşa'da yeni bir parçasının bulunduğu açıklandı.\n\nKaynak: UNESCO, Birleşmiş Milletler (UN Gifts), Smithsonian Magazine, Würzburg Üniversitesi, Cornell Üniversitesi, World History Encyclopedia.\n\nDizi: Hattuşa'nın Sırları — Bölüm 2/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#hattuşa",
+     "#hititler",
+     "#çorum",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu tünel *3 bin yıldan* eski ve hâlâ içinden geçiliyor.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa Yerkapi tunnel",
+      "label": "YERKAPI TÜNELİ",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Yer *Hattuşa*. Adı Yerkapı.",
+     "show": {
+      "type": "sign",
+      "text": "YERKAPI",
+      "style": "brown",
+      "tag": "HATTUŞA"
+     }
+    },
+    {
+     "say": "Uzunluğu tam *71 metre*.",
+     "show": {
+      "type": "number",
+      "value": "71",
+      "label": "METRE TÜNEL"
+     }
+    },
+    {
+     "say": "Kemer bilinmiyordu; taşları *üst üste kaydırarak* kapattılar.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa postern",
+      "label": "BİNDİRME TAVAN",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     }
+    },
+    {
+     "say": "2022'de içinde bir şey fark edildi: *249 işaret*!",
+     "show": {
+      "type": "doc",
+      "org": "TESPİT",
+      "row": "HİYEROGLİF",
+      "value": "249",
+      "unit": "İŞARET",
+      "sub": "AĞUSTOS 2022"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Hepsi *boyayla* yazılmış Anadolu hiyeroglifi.",
+     "show": {
+      "type": "photo",
+      "search": "Anatolian hieroglyphs Hattusa",
+      "label": "ANADOLU HİYEROGLİFİ",
+      "extra": 2,
+      "must": [
+       "hierogl",
+       "hattus",
+       "luwian",
+       "hiyerog"
+      ]
+     }
+    },
+    {
+     "say": "Tünelin tepesinde *sfenksler* nöbet tutuyordu.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa Sphinx Gate",
+      "label": "SFENKSLİ KAPI",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     }
+    },
+    {
+     "say": "Biri 1917'de *Almanya'ya* gitti. Onarım için.",
+     "show": {
+      "type": "map",
+      "route": {
+       "from": [
+        34.6,
+        40.0
+       ],
+       "to": [
+        13.4,
+        52.5
+       ],
+       "from_label": "Hattuşa",
+       "to_label": "Berlin"
+      },
+      "view": "med",
+      "title": "1917"
+     }
+    },
+    {
+     "say": "Ancak *2011'de* dönebildi.",
+     "show": {
+      "type": "split",
+      "top": "1917",
+      "bottom": "2011",
+      "badge": "94 YIL"
+     }
+    },
+    {
+     "say": "Şimdi yeniden *Boğazkale'de*.",
+     "show": {
+      "type": "photo",
+      "search": "Bogazkoy Sphinx",
+      "label": "HATTUŞA SFENKSİ",
+      "extra": 2,
+      "must": [
+       "sphinx",
+       "sfenks"
+      ]
+     }
+    },
+    {
+     "say": "Bölüm 4'te: kimsenin çözemediği *yeşil taş*.",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 4",
+       "GİZEMLİ",
+       "YEŞİL TAŞ"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et* ki kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "GİZLİ",
+     "TÜNEL"
+    ],
+    "red": 1,
+    "photo_search": "Hattusa Yerkapi tunnel"
+   },
+   "broll": [
+    "Hattusa Yerkapi",
+    "Hattusa Sphinx Gate",
+    "Hattusa tunnel",
+    "Hattusa city wall"
+   ],
+   "publish": {
+    "title": "Surun Altındaki 3 Bin Yıllık Tünel 🕳️ Bölüm 3 #shorts",
+    "description": "Hattuşa'daki Yerkapı tüneli 71 metre uzunluğunda, 3 metreden biraz yüksek ve hâlâ yürünebiliyor. Ağustos 2022'de içinde 249 Anadolu hiyeroglifi tespit edildi. Üstündeki kapının sfenkslerinden biri 1917'de restorasyon için Almanya'ya gitti, 2011'de geri döndü.\n\nKaynak: UNESCO, Birleşmiş Milletler (UN Gifts), Smithsonian Magazine, Würzburg Üniversitesi, Cornell Üniversitesi, World History Encyclopedia.\n\nDizi: Hattuşa'nın Sırları — Bölüm 3/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#hattuşa",
+     "#hititler",
+     "#çorum",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Bu *yeşil taşın* ne işe yaradığını kimse bilmiyor.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa green stone",
+      "label": "YEŞİL TAŞ · HATTUŞA",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "Küp gibi kesilmiş, *cam gibi* parlatılmış.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa Green Stone Great Temple",
+      "label": "BÜYÜK TAPINAK",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     }
+    },
+    {
+     "say": "Ağırlığı yaklaşık *1 ton*.",
+     "show": {
+      "type": "number",
+      "value": "1",
+      "label": "TON"
+     }
+    },
+    {
+     "say": "Çevrede ona benzeyen *başka taş yok*.",
+     "show": {
+      "type": "tape",
+      "text": "BENZERİ YOK"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Belki *Toroslardan* getirildi. O da kesin değil.",
+     "show": {
+      "type": "map",
+      "pins": [
+       {
+        "at": "Çorum",
+        "label": "Hattuşa"
+       },
+       {
+        "at": "Niğde",
+        "label": "Toroslar?"
+       }
+      ],
+      "title": "NEREDEN?"
+     }
+    },
+    {
+     "say": "Bazılarına göre bir *tanrı heykelinin* kaidesiydi.",
+     "show": {
+      "type": "sign",
+      "text": "HEYKEL KAİDESİ",
+      "style": "blue",
+      "tag": "1. GÖRÜŞ"
+     }
+    },
+    {
+     "say": "Bazılarına göre *kralın tahtı*.",
+     "show": {
+      "type": "sign",
+      "text": "KRAL TAHTI",
+      "style": "brown",
+      "tag": "2. GÖRÜŞ"
+     }
+    },
+    {
+     "say": "Bazılarına göre *sunak*.",
+     "show": {
+      "type": "sign",
+      "text": "SUNAK",
+      "style": "green",
+      "tag": "3. GÖRÜŞ"
+     }
+    },
+    {
+     "say": "Hiçbirinin *kanıtı* yok.",
+     "show": {
+      "type": "qmark",
+      "word": "NE İŞE YARAR?"
+     }
+    },
+    {
+     "say": "Halk ona *dilek taşı* diyor; dokunup dilek tutanlar var.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa Great Temple",
+      "label": "DİLEK TAŞI",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     }
+    },
+    {
+     "say": "Sence *hangisi*? Yorumlara yaz!",
+     "show": {
+      "type": "split",
+      "top": "TAHT",
+      "bottom": "SUNAK",
+      "badge": "SENCE?"
+     }
+    },
+    {
+     "say": "Bölüm 5'te: bu imparatorluk *nasıl yok oldu*?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "BÖLÜM 5",
+       "SON",
+       "GÜNLER"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Takip et*, finali kaçırma.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "BU TAŞ",
+     "NE?"
+    ],
+    "red": 1,
+    "photo_search": "Hattusa green stone"
+   },
+   "broll": [
+    "Hattusa green stone",
+    "Hattusa Great Temple",
+    "Hattusa ruins",
+    "Hattusa Lion Gate"
+   ],
+   "publish": {
+    "title": "Hattuşa'daki Yeşil Taşın Sırrı Ne? 💚 Bölüm 4 #shorts",
+    "description": "Hattuşa Büyük Tapınak kalıntılarındaki küp biçimli, parlatılmış yeşil taş yaklaşık 1 ton. Serpantinit ya da nefrit olduğu düşünülüyor. Ne işe yaradığı bilinmiyor: heykel kaidesi, taht, sunak gibi görüşler var ama hiçbiri kanıtlanmadı.\n\nKaynak: UNESCO, Birleşmiş Milletler (UN Gifts), Smithsonian Magazine, Würzburg Üniversitesi, Cornell Üniversitesi, World History Encyclopedia.\n\nDizi: Hattuşa'nın Sırları — Bölüm 4/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#hattuşa",
+     "#hititler",
+     "#çorum",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Üç *kurak yıl* koca bir imparatorluğu yıkmış olabilir.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa city wall",
+      "label": "HATTUŞA SURLARI",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "İpucu bir *ağacın halkalarında* saklıydı.",
+     "show": {
+      "type": "photo",
+      "search": "tree rings cross section",
+      "label": "AĞAÇ HALKALARI",
+      "extra": 2,
+      "must": [
+       "ring",
+       "dendro"
+      ],
+      "ai": "top-down macro photo of a sawn juniper wood disc on a lab bench, flat cut surface filling the frame, dozens of thin concentric growth rings clearly visible, a magnifying glass beside it, bright even light, no tree, no forest, no people, no text"
+     }
+    },
+    {
+     "say": "Araştırmacılar Gordion'daki *ardıç kütüklerini* inceledi.",
+     "show": {
+      "type": "photo",
+      "search": "Gordion tumulus Midas Mound",
+      "label": "GORDİON · MİDAS HÖYÜĞÜ",
+      "extra": 2,
+      "must": [
+       "gordion",
+       "midas"
+      ]
+     }
+    },
+    {
+     "say": "Üç yıl üst üste *ağır kuraklık* çıktı.",
+     "show": {
+      "type": "doc",
+      "org": "NATURE · 2023",
+      "row": "KURAKLIK",
+      "value": "3",
+      "unit": "YIL",
+      "sub": "MÖ 1198-1196 CİVARI"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Tarlalar kurudu, *ambarlar boşaldı*.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa ruins",
+      "label": "KURAKLIK",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ],
+      "ai": "extreme close-up of parched cracked grey-brown mud ground with deep cracks, a few dead dry plant stems, harsh midday sun, central Anatolian plateau, no green, no crops, no animals, no people, realistic documentary photograph",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Halkın çoğu gitti, şehir *yandı*.",
+     "show": {
+      "type": "photo",
+      "search": "Hattusa city wall",
+      "label": "SON GÜNLER",
+      "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ],
+      "ai": "a Bronze Age hillside city with mudbrick towers burning at dusk, orange flames and thick smoke, no people, clearly lit, realistic documentary reconstruction",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Kuraklık belki *tek neden* değil. Ama ağır bir darbe.",
+     "show": {
+      "type": "split",
+      "top": "KURAKLIK",
+      "bottom": "SAVAŞ",
+      "badge": "HANGİSİ?"
+     }
+    },
+    {
+     "say": "Geriye *kil tabletler* kaldı.",
+     "show": {
+      "type": "photo",
+      "search": "Hittite cuneiform tablet",
+      "label": "HİTİT TABLETİ",
+      "extra": 2,
+      "must": [
+       "hitt",
+       "hatt",
+       "cuneiform",
+       "bogazk",
+       "boğazk"
+      ]
+     }
+    },
+    {
+     "say": "2023'te birinden *bilinmeyen bir dil* çıktı: Kalaşma dili!",
+     "show": {
+      "type": "sign",
+      "text": "KALAŞMA DİLİ",
+      "style": "blue",
+      "tag": "2023 · YENİ DİL"
+     }
+    },
+    {
+     "say": "Kazılar sürüyor. Daha *neler* çıkacak?",
+     "show": {
+      "type": "qmark",
+      "word": "SIRADA NE VAR?"
+     }
+    },
+    {
+     "say": "Hattuşa'ya *gittin mi*? Yorumlara yaz!",
+     "show": {
+      "type": "split",
+      "top": "GİTTİM",
+      "bottom": "GİTMEDİM",
+      "badge": "SEN?"
+     }
+    },
+    {
+     "say": "Yeni dizi için *takip et*.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "TAKİP ET · BİLDİRİMİ AÇ"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "NEDEN",
+     "ÇÖKTÜ?"
+    ],
+    "red": 1,
+    "photo_search": "Hattusa ruins"
+   },
+   "broll": [
+    "Hattusa ruins",
+    "Yazilikaya Hittite relief",
+    "Hattusa city wall",
+    "Gordion Midas Mound"
+   ],
+   "publish": {
+    "title": "Hitit İmparatorluğu Neden Çöktü? 🔥 Bölüm 5 #shorts",
+    "description": "Cornell Üniversitesi'nden Sturt Manning ve ekibi, Gordion'daki ardıç ağaçlarının halkalarında MÖ 1198-1196 civarında (±3 yıl) üç yıl üst üste ağır kuraklık buldu (Nature, 2023). Kuraklık tek neden olmayabilir. 2023'te Hattuşa tabletlerinde daha önce bilinmeyen Kalaşma dili de bulundu.\n\nKaynak: UNESCO, Birleşmiş Milletler (UN Gifts), Smithsonian Magazine, Würzburg Üniversitesi, Cornell Üniversitesi, World History Encyclopedia.\n\nDizi: Hattuşa'nın Sırları — Bölüm 5/5. Tüm bölümler kanalda.",
+    "hashtags": [
+     "#hattuşa",
+     "#hititler",
+     "#çorum",
+     "#tarih",
+     "#ilginçbilgiler",
+     "#shorts"
+    ]
+   }
+  }
+ ]
+}

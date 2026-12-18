@@ -73,7 +73,7 @@ dict(title="Three Dry Years Broke an Empire 🔥 Part 5 #shorts",desc="Cornell's
  thumb={"lines":["HOW IT","ENDED"],"red":1,"photo_search":"Hattusa ruins"},broll=["Hattusa ruins","Yazilikaya Hittite relief","Hattusa city wall","Gordion Midas Mound"],
  beats=[
  ("Three *dry years* may have broken an empire.",H("city wall","THE WALLS OF HATTUSA"),"hit"),
- ("The clue was hiding in *tree rings*.",P("juniper tree rings cross section","TREE RINGS",ai=AI_RINGS,ai_first=True)),
+ ("The clue was hiding in *tree rings*.",P("tree rings cross section","TREE RINGS",must=["ring","dendro"],ai=AI_RINGS)),
  ("Scientists studied juniper logs from a *royal tomb* at Gordion.",P("Gordion tumulus Midas Mound","GORDION · MIDAS MOUND",must=["gordion","midas"])),
  ("They found *three years* of severe drought in a row.",DOC("NATURE · 2023","DROUGHT","3","YEARS",sub="AROUND 1198-1196 BC"),"riser"),
  ("Crops failed. People *left*.",H("ruins","THE DROUGHT",ai=AI_FAMINE,ai_first=True)),
