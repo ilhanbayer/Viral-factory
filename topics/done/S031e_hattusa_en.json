@@ -725,11 +725,14 @@
      "say": "The clue was hiding in *tree rings*.",
      "show": {
       "type": "photo",
-      "search": "juniper tree rings cross section",
+      "search": "tree rings cross section",
       "label": "TREE RINGS",
       "extra": 2,
-      "ai": "macro photograph of the cross section of an ancient juniper log showing many thin dark and light tree rings, a few very narrow rings close together, museum lab table, bright even light, sharp focus, no people, no text",
-      "ai_first": true
+      "must": [
+       "ring",
+       "dendro"
+      ],
+      "ai": "top-down macro photo of a sawn juniper wood disc on a lab bench, flat cut surface filling the frame, dozens of thin concentric growth rings clearly visible, a magnifying glass beside it, bright even light, no tree, no forest, no people, no text"
      }
     },
     {
@@ -770,7 +773,7 @@
        "bogazk",
        "boğazk"
       ],
-      "ai": "close view of dry cracked brown farmland with withered short wheat stalks on the central Anatolian plateau, low bare grassy hills behind, an empty wooden ox cart, no camels, no sand dunes, no desert, bright hazy daylight, realistic documentary photograph",
+      "ai": "extreme close-up of parched cracked grey-brown mud ground with deep cracks, a few dead dry plant stems, harsh midday sun, central Anatolian plateau, no green, no crops, no animals, no people, realistic documentary photograph",
       "ai_first": true
      }
     },
