@@ -516,11 +516,10 @@
      "say": "For centuries, this church lay *buried*.",
      "show": {
       "type": "photo",
-      "search": "church buried silt",
-      "label": "BURIED IN SILT",
+      "search": "St. Nicholas Church Demre",
+      "label": "BELOW STREET LEVEL",
       "extra": 2,
-      "ai": "an old Byzantine stone church half buried in river silt and mud on a coastal plain with orange trees, only the upper walls visible, 19th century, realistic documentary photograph, bright daylight, no people",
-      "ai_first": true
+      "commons": "St. Nicholas Church, Demre 5509.jpg"
      }
     },
     {

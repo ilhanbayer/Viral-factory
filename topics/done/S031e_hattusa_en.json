@@ -72,14 +72,18 @@
      }
     },
     {
-     "say": "At its peak, it looked *something like this*.",
+     "say": "Today, 65 meters of wall stand *rebuilt* in mudbrick, the ancient way.",
      "show": {
       "type": "photo",
-      "search": "Hattusa reconstruction",
-      "label": "HATTUSA",
+      "search": "Hattusa reconstructed city wall",
+      "label": "REBUILT CITY WALL",
       "extra": 2,
-      "ai": "aerial reconstruction of the Bronze Age Hittite capital Hattusa on a rocky Anatolian hillside, long mudbrick and stone city walls with square towers, flat roofed houses and a large temple, bright daylight, realistic documentary reconstruction",
-      "ai_first": true
+      "must": [
+       "reconstr",
+       "rekonstr",
+       "rebuilt"
+      ],
+      "ai": "aerial view of a Bronze Age Anatolian hill city: rough grey stone foundations with tan mudbrick walls, square crenellated towers, flat earthen roofs, dirt streets, dry grassy hills, no columns, no Greek or Roman architecture, no domes, bright daylight, realistic documentary reconstruction"
      }
     },
     {
@@ -721,13 +725,11 @@
      "say": "The clue was hiding in *tree rings*.",
      "show": {
       "type": "photo",
-      "search": "tree rings juniper",
+      "search": "juniper tree rings cross section",
       "label": "TREE RINGS",
       "extra": 2,
-      "must": [
-       "ring",
-       "dendro"
-      ]
+      "ai": "macro photograph of the cross section of an ancient juniper log showing many thin dark and light tree rings, a few very narrow rings close together, museum lab table, bright even light, sharp focus, no people, no text",
+      "ai_first": true
      }
     },
     {
@@ -759,10 +761,16 @@
      "say": "Crops failed. People *left*.",
      "show": {
       "type": "photo",
-      "search": "drought field Anatolia",
+      "search": "Hattusa ruins",
       "label": "THE DROUGHT",
       "extra": 2,
-      "ai": "dry cracked farmland with withered wheat in central Anatolia in the Bronze Age, a small family with a loaded ox cart walking away from a distant walled city, bright hazy daylight, realistic documentary reconstruction, faces small",
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ],
+      "ai": "close view of dry cracked brown farmland with withered short wheat stalks on the central Anatolian plateau, low bare grassy hills behind, an empty wooden ox cart, no camels, no sand dunes, no desert, bright hazy daylight, realistic documentary photograph",
       "ai_first": true
      }
     },
@@ -770,9 +778,15 @@
      "say": "And the capital *burned*.",
      "show": {
       "type": "photo",
-      "search": "burning ancient city",
+      "search": "Hattusa city wall",
       "label": "THE LAST DAYS",
       "extra": 2,
+      "must": [
+       "hattus",
+       "hattuş",
+       "bogazk",
+       "boğazk"
+      ],
       "ai": "a Bronze Age hillside city with mudbrick towers burning at dusk, orange flames and thick smoke, no people, clearly lit, realistic documentary reconstruction",
       "ai_first": true
      }
