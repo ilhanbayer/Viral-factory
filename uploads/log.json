@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 41,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı); 12 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P1 (vwTOTZL_TNg); 13 Ara: TR S012 B3 (8bDKBSkRTJw; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ); 14 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P2 (H_nITcSz_Ho); 15 Ara: TR S012 B4 (MsYvLar4SXo; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ) + 1 doğrulama hatası (eksik parametreli deneme, video yüklenmedi — güvenli tarafta sayıldı); 16 Ara: EN find_channel (✔ Hidden Türkiye), EN S013e P3 (qHFZn9LjL9Y); 17 Ara: EN find_channel (✔ Hidden Türkiye), EN S030e P1 (xnKWqUilKww), EN S030e P2 (gfyPPdgTiQU); 18 Ara: EN find_channel (✔ Hidden Türkiye, 4.477 izlenme), EN S030e P3 (Vzvv3XI4ulU, video-68)"
+   "uploads": 43,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı); 12 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P1 (vwTOTZL_TNg); 13 Ara: TR S012 B3 (8bDKBSkRTJw; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ); 14 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P2 (H_nITcSz_Ho); 15 Ara: TR S012 B4 (MsYvLar4SXo; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ) + 1 doğrulama hatası (eksik parametreli deneme, video yüklenmedi — güvenli tarafta sayıldı); 16 Ara: EN find_channel (✔ Hidden Türkiye), EN S013e P3 (qHFZn9LjL9Y); 17 Ara: EN find_channel (✔ Hidden Türkiye), EN S030e P1 (xnKWqUilKww), EN S030e P2 (gfyPPdgTiQU); 18 Ara: EN find_channel (✔ Hidden Türkiye, 4.477 izlenme), EN S030e P3 (Vzvv3XI4ulU, video-68); EN S030e P4 (gSA7zxnKf3Q, video-70), EN S030e P5 (9577fgGrb2I, video-70) — Noel dizisi EN tamam"
   }
  },
  "uploaded": {
@@ -480,7 +480,9 @@
    "video-19-S013e_basilica_cistern_en_part3": "qHFZn9LjL9Y",
    "video-66-S030e_santa_en_part1": "xnKWqUilKww",
    "video-66-S030e_santa_en_part2": "gfyPPdgTiQU",
-   "video-68-S030e_santa_en_part3": "Vzvv3XI4ulU"
+   "video-68-S030e_santa_en_part3": "Vzvv3XI4ulU",
+   "video-70-S030e_santa_en_part4": "gSA7zxnKf3Q",
+   "video-70-S030e_santa_en_part5": "9577fgGrb2I"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -730,7 +732,7 @@
   "S030_noel_baba (video-66)": "TR B1 9,0 · B3 9,0 · B5 9,0 ONAYLI; B2 8,3 (alakasız modern kadın: 'Myra (Oslo)') · B4 8,8 (arka planda müze bileti) / EN P1 9,0, P2 9,0 YAYINLANDI · P5 9,0 ONAYLI · P3, P4 8,8 (arka planda müze bileti) — B2/B4/P3/P4 için yeniden üretim: çalışma 50079373683",
   "S013e_basilica_cistern_en (video-62)": "P4 9,0 · P5 9,0 ONAYLI (Noel dizisinden sonra yükle)",
   "S016_nemrut (video-65)": "TR B2 9,0 ONAYLI · B1 8,9 · B3 8,4 (ay için AI kadın yüzü) · B4 8,8 · B5 8,5 ('CENDERE KÖPRÜSÜ'nde heykel başı)",
-  "S030_noel_baba (video-68)": "TR B2 9,0 ONAYLI (Oslo karesi gitti); EN P3 9,0 YAYINLANDI (Vzvv3XI4ulU); P4 8,7 (AI 'buried in silt' Babür sarayı) → gerçek kilise fotoğrafıyla yeniden üretimde; P5 9,0 ONAYLI",
+  "S030_noel_baba (video-68)": "TR B2 9,0 ONAYLI; EN P3 (video-68), P4 9,0 ve P5 9,0 (video-70) YAYINLANDI — S030e tamam",
   "S031_hattusa (video-69)": "TR B2 9,0 · B3 9,0 · B4 9,0 ONAYLI; B1 8,6 (AI neoklasik saray) · B5 7,5 (Burning Man, New Mexico yangın haritası, AI çöl+deve) → düzeltildi, yeniden üretimde (çalışma 50311150833)"
  },
  "note_zapier_pace": "Aralık: 7 Ara sonrası 26 çağrı / 24 gün → günde ~1 çağrı: TR YouTube ve EN dönüşümlü (EN günü: find_channel + 1-2 yükleme). Öncelik: TR Shorts sırası, sonra uzun yatay videolar (izlenme saati).",
