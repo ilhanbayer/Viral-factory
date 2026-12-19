@@ -577,7 +577,14 @@ FOREIGN_TRAPS = ("tallinn", "estonia", "neitsitorn", "kiek in de", "baku", "bak�
                  "politician", "siyasetçi",
                  # 17 Ara: 'Troy Museum' -> New York eyaletindeki Troy şehrinin silüeti; 'Nicholas of Myra' -> İngiliz köy kilisesi
                  "geograph.org", "church of st nicholas of myra", "church_of_st_nicholas_of_myra", "troy, ny", "troy ny", "rensselaer", "troy, michigan", "troy, alabama", "troy, ohio", "rapper", "myra (oslo)",
-                 "nicholas church demre 024", "nicholas_church_demre_024")   # 024.jpg: müze bileti ve 1.000 TL karekodu
+                 "nicholas church demre 024", "nicholas_church_demre_024",   # 024.jpg: müze bileti ve 1.000 TL karekodu
+                 # 19 Ara: tarihî kişi aramalarında aynı adı taşıyan YAŞAYAN ünlülerin portreleri
+                 # ('Shams Tabrizi tomb' → 'Shams' adlı şarkıcının stüdyo portresi). Commons'ta yaşayan kişi
+                 # portreleri çoğunlukla '(cropped)', 'singer', 'actress' vb. taşır.
+                 "(cropped)", "_(cropped)", "cropped).", "singer", "şarkıcı", "sängerin", "chanteuse", "actress",
+                 "actor ", "_actor", "oyuncu", "schauspieler", "red carpet", "premiere", "photocall", "tv presenter",
+                 "television presenter", "sunucu", "footballer", "futbolcu", "miss turkey", "miss universe",
+                 "instagram", "selfie", "press conference", "basın toplantısı")
 
 # 13 Ara: yer adı kilidi — arama bilinen bir yeri adlandırıyorsa (Grand Bazaar, Maiden's Tower, Zeugma…)
 # dosya adında o yerin hiçbir karşılığı geçmeyen sonuçlar geriye itilir ve b-roll havuzuna alınmaz.

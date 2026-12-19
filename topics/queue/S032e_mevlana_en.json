@@ -1,0 +1,864 @@
+{
+ "id": "S032e_mevlana_en",
+ "format": "story",
+ "title": "Series: Secrets of Rumi (EN)",
+ "brand": "HIDDEN TÜRKİYE",
+ "theme": "dosya",
+ "lang": "en",
+ "voice": {
+  "engine": "edge",
+  "speaker": "christopher",
+  "rate": "+0%",
+  "pitch": "-2Hz"
+ },
+ "broll": [
+  "Mevlana Museum Konya",
+  "whirling dervishes"
+ ],
+ "parts": [
+  {
+   "beats": [
+    {
+     "say": "One of America's *best-selling* poets is buried in Türkiye.",
+     "show": {
+      "type": "photo",
+      "search": "Mevlana Museum Konya",
+      "label": "MEVLANA MUSEUM · KONYA",
+      "extra": 2,
+      "must": [
+       "mevlana",
+       "mevlâna",
+       "rumi"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "You know him as *Rumi*.",
+     "show": {
+      "type": "sign",
+      "text": "RUMI",
+      "style": "green",
+      "tag": "MEVLÂNA IN TURKISH"
+     }
+    },
+    {
+     "say": "But he wasn't *born* there.",
+     "show": {
+      "type": "qmark",
+      "word": "WHERE?"
+     }
+    },
+    {
+     "say": "He was born in *1207*, in today's Tajikistan.",
+     "show": {
+      "type": "map",
+      "route": {
+       "from": [
+        69.0,
+        38.0
+       ],
+       "to": [
+        32.5,
+        37.9
+       ],
+       "from_label": "Wakhsh",
+       "to_label": "Konya"
+      },
+      "view": "med",
+      "title": "1207"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "As the *Mongols* advanced, his family headed west.",
+     "show": {
+      "type": "photo",
+      "search": "Seljuk caravanserai",
+      "label": "THE JOURNEY",
+      "extra": 2,
+      "must": [
+       "caravan",
+       "kervan",
+       "han"
+      ]
+     }
+    },
+    {
+     "say": "After years on the road, they reached *Konya*.",
+     "show": {
+      "type": "photo",
+      "search": "Konya Seljuk",
+      "label": "SELJUK KONYA",
+      "extra": 2,
+      "ai": "13th century Seljuk Konya street at golden hour, brick minaret with turquoise tiles, domed madrasa, people in long robes and turbans walking, a donkey with baskets, realistic documentary reconstruction, faces small, bright warm light",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Back then it was the capital of the *Seljuks*.",
+     "show": {
+      "type": "photo",
+      "search": "Alaeddin Mosque Konya",
+      "label": "ALAEDDIN MOSQUE · KONYA",
+      "extra": 2,
+      "must": [
+       "alaeddin",
+       "alâeddin",
+       "konya"
+      ]
+     }
+    },
+    {
+     "say": "Rumi became a respected *teacher* there.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "ARRIVAL IN KONYA",
+      "value": "1228",
+      "unit": "AROUND",
+      "sub": "WITH HIS FAMILY"
+     }
+    },
+    {
+     "say": "His *Masnavi* has six books and over 25,000 couplets.",
+     "show": {
+      "type": "number",
+      "value": "25,000+",
+      "label": "COUPLETS · MASNAVI"
+     }
+    },
+    {
+     "say": "But what changed his life wasn't a book. It was a *person*.",
+     "show": {
+      "type": "tape",
+      "text": "ONE MEETING"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Part 2: who was *Shams*?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 2",
+       "WHO WAS",
+       "SHAMS?"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "AMERICA'S",
+     "TOP POET"
+    ],
+    "red": 1,
+    "photo_search": "Mevlana Museum Konya"
+   },
+   "broll": [
+    "Mevlana Museum Konya",
+    "whirling dervishes",
+    "Mevlevi sema ceremony",
+    "Konya"
+   ],
+   "publish": {
+    "title": "America's Top Poet Is Buried in Türkiye 📚 Part 1 #shorts",
+    "description": "Rumi (Mevlânâ Jalal al-Din) was born on 30 September 1207 in Wakhsh, in today's Tajikistan, and died on 17 December 1273 in Konya, Türkiye. His family moved west in the years of the Mongol threat and settled in Konya around 1228. He has been called 'the best-selling poet in America'.\n\nSources: UNESCO, Oxford University Press, Maclean's, Britannica, Wikipedia (Rumi, Sufi whirling).\n\nSeries: Secrets of Rumi — Part 1/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#rumi",
+     "#konya",
+     "#whirlingdervishes",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "*November 15, 1244*. One meeting in Konya changed everything.",
+     "show": {
+      "type": "photo",
+      "search": "Shams Tabrizi Mosque Konya",
+      "label": "SHAMS OF TABRIZ",
+      "extra": 2,
+      "must": [
+       "tabriz",
+       "tebriz"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "On one side: the famous scholar *Rumi*.",
+     "show": {
+      "type": "sign",
+      "text": "RUMI",
+      "style": "green",
+      "tag": "SCHOLAR · AGE 37"
+     }
+    },
+    {
+     "say": "On the other: a poor wandering dervish, *Shams*.",
+     "show": {
+      "type": "sign",
+      "text": "SHAMS",
+      "style": "brown",
+      "tag": "WANDERING DERVISH"
+     }
+    },
+    {
+     "say": "According to legend, Shams grabbed the *reins* of his horse.",
+     "show": {
+      "type": "photo",
+      "search": "Konya street medieval",
+      "label": "THE MEETING",
+      "extra": 2,
+      "ai": "13th century Konya market street, a middle aged scholar in a large white turban on horseback stopped by a poor wandering dervish in a dark patched cloak grabbing the horse's reins, curious crowd, realistic documentary reenactment, faces small, bright daylight",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "He asked a question that *shook* Rumi to the core.",
+     "show": {
+      "type": "qmark",
+      "word": "THE QUESTION?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "One story says Shams threw Rumi's *books* into a fountain.",
+     "show": {
+      "type": "photo",
+      "search": "Rumi books pool",
+      "label": "LEGEND",
+      "extra": 2,
+      "ai": "13th century scholar's books thrown into a stone water fountain in a Seljuk courtyard, old leather bound manuscripts floating, bright daylight, realistic documentary reenactment, no faces",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "From then on, the scholar became a *poet*.",
+     "show": {
+      "type": "photo",
+      "search": "Rumi manuscript poetry",
+      "label": "THE POET",
+      "extra": 2,
+      "ai": "close view of a hand writing Persian calligraphy with a reed pen on old cream paper by an oil lamp, 13th century study, warm bright light, realistic documentary reenactment, no face",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "His Divan has about *35,000* couplets.",
+     "show": {
+      "type": "doc",
+      "org": "WORK",
+      "row": "DIVAN-E SHAMS",
+      "value": "35,000",
+      "unit": "COUPLETS",
+      "sub": "ABOUT"
+     }
+    },
+    {
+     "say": "But in *1248*, Shams disappeared one night.",
+     "show": {
+      "type": "tape",
+      "text": "VANISHED · VANISHED"
+     }
+    },
+    {
+     "say": "What happened to him is still *unclear*.",
+     "show": {
+      "type": "photo",
+      "search": "Shams Tabrizi Mosque Konya",
+      "label": "THE DISAPPEARANCE",
+      "extra": 2,
+      "must": [
+       "tabriz",
+       "tebriz"
+      ],
+      "ai": "empty narrow 13th century Konya street at dawn, a dark patched dervish cloak and a wooden staff left on stone steps of a Seljuk madrasa doorway, mist, mysterious mood, no people, realistic documentary reconstruction, clearly lit",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "Part 3: why do the dervishes *whirl*?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 3",
+       "WHY DO",
+       "THEY WHIRL?"
+      ],
+      "red": 1
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "WHO WAS",
+     "SHAMS?"
+    ],
+    "red": 1,
+    "photo_search": "Shams Tabrizi"
+   },
+   "broll": [
+    "Mevlana Museum Konya",
+    "Konya Seljuk architecture",
+    "Konya",
+    "whirling dervishes"
+   ],
+   "publish": {
+    "title": "The Stranger Who Turned Rumi Into a Poet 🔥 Part 2 #shorts",
+    "description": "According to the sources, Rumi met the wandering dervish Shams of Tabriz in Konya on 15 November 1244. The friendship turned the scholar into a poet. Shams vanished in 1248; what happened to him is still unclear. Rumi's Divan-e Shams has about 35,000 couplets.\n\nSources: UNESCO, Oxford University Press, Maclean's, Britannica, Wikipedia (Rumi, Sufi whirling).\n\nSeries: Secrets of Rumi — Part 2/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#rumi",
+     "#konya",
+     "#whirlingdervishes",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Every piece of a dervish's outfit is a symbol of *death*. Why?",
+     "show": {
+      "type": "photo",
+      "search": "whirling dervishes",
+      "label": "SEMA · KONYA",
+      "extra": 2,
+      "must": [
+       "dervish",
+       "derviş",
+       "sema",
+       "semazen",
+       "mevlevi",
+       "whirl"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The tall hat, the *sikke*: the ego's tombstone.",
+     "show": {
+      "type": "photo",
+      "search": "whirling dervish hat sikke",
+      "label": "SIKKE · TOMBSTONE",
+      "extra": 2,
+      "must": [
+       "dervish",
+       "derviş",
+       "sema",
+       "semazen",
+       "mevlevi",
+       "whirl"
+      ]
+     }
+    },
+    {
+     "say": "The white skirt, the *tennure*: its shroud.",
+     "show": {
+      "type": "photo",
+      "search": "whirling dervish white",
+      "label": "TENNURE · SHROUD",
+      "extra": 2,
+      "must": [
+       "dervish",
+       "derviş",
+       "sema",
+       "semazen",
+       "mevlevi",
+       "whirl"
+      ]
+     }
+    },
+    {
+     "say": "Dropping the black *cloak* means rebirth.",
+     "show": {
+      "type": "split",
+      "top": "BLACK CLOAK",
+      "bottom": "WHITE ROBE",
+      "badge": "REBIRTH"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Right palm *up*, to receive from God.",
+     "show": {
+      "type": "photo",
+      "search": "Mevlevi sema hands",
+      "label": "RIGHT HAND · SKY",
+      "extra": 2,
+      "must": [
+       "dervish",
+       "derviş",
+       "sema",
+       "semazen",
+       "mevlevi",
+       "whirl"
+      ]
+     }
+    },
+    {
+     "say": "Left hand *down*, to pass it on to the world.",
+     "show": {
+      "type": "photo",
+      "search": "sema ceremony Konya",
+      "label": "LEFT HAND · EARTH",
+      "extra": 2,
+      "must": [
+       "dervish",
+       "derviş",
+       "sema",
+       "semazen",
+       "mevlevi",
+       "whirl"
+      ]
+     }
+    },
+    {
+     "say": "They turn *right to left*, around the heart.",
+     "show": {
+      "type": "photo",
+      "search": "Mevlevi sema ceremony",
+      "label": "RIGHT TO LEFT",
+      "extra": 2,
+      "must": [
+       "dervish",
+       "derviş",
+       "sema",
+       "semazen",
+       "mevlevi",
+       "whirl"
+      ]
+     }
+    },
+    {
+     "say": "In 1925, Türkiye *closed* the dervish lodges.",
+     "show": {
+      "type": "doc",
+      "org": "LAW",
+      "row": "LODGES CLOSED",
+      "value": "1925",
+      "unit": "YEAR",
+      "sub": "TÜRKİYE"
+     }
+    },
+    {
+     "say": "Later, UNESCO called the ceremony *world heritage*.",
+     "show": {
+      "type": "doc",
+      "org": "UNESCO",
+      "row": "MEVLEVI SEMA CEREMONY",
+      "value": "2008",
+      "unit": "INSCRIBED",
+      "sub": "PROCLAIMED 2005"
+     }
+    },
+    {
+     "say": "Which moment moves you *most*?",
+     "show": {
+      "type": "split",
+      "top": "THE CLOAK",
+      "bottom": "THE SPIN",
+      "badge": "YOUR PICK?"
+     }
+    },
+    {
+     "say": "Part 4: why is his death night called a *wedding*?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 4",
+       "WEDDING",
+       "NIGHT"
+      ],
+      "red": 2
+     }
+    },
+    {
+     "say": "*Follow* so you don't miss it.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "WHY DO",
+     "THEY SPIN?"
+    ],
+    "red": 1,
+    "photo_search": "whirling dervishes"
+   },
+   "broll": [
+    "whirling dervishes",
+    "Mevlevi sema ceremony",
+    "Mevlana Museum Konya",
+    "Konya"
+   ],
+   "publish": {
+    "title": "Why Do Whirling Dervishes Spin? 🌀 Part 3 #shorts",
+    "description": "UNESCO proclaimed the Mevlevi Sema Ceremony in 2005 and inscribed it on the Representative List of the Intangible Cultural Heritage of Humanity in 2008. The tall hat (sikke) stands for the tombstone of the ego, the white skirt (tennure) for its shroud; removing the black cloak means spiritual rebirth. The right palm faces the sky, the left hand the earth, and the dervish turns right to left around the heart.\n\nSources: UNESCO, Oxford University Press, Maclean's, Britannica, Wikipedia (Rumi, Sufi whirling).\n\nSeries: Secrets of Rumi — Part 3/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#rumi",
+     "#konya",
+     "#whirlingdervishes",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "Rumi called the night of his death his *wedding night*.",
+     "show": {
+      "type": "photo",
+      "search": "Mevlana Museum green dome",
+      "label": "THE GREEN DOME · KONYA",
+      "extra": 2,
+      "must": [
+       "mevlana",
+       "mevlâna",
+       "rumi"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "The date: *December 17, 1273*. Konya.",
+     "show": {
+      "type": "doc",
+      "org": "RECORD",
+      "row": "RUMI'S DEATH",
+      "value": "1273",
+      "unit": "DEC 17",
+      "sub": "KONYA"
+     }
+    },
+    {
+     "say": "Turks call it *Şeb-i Arus*.",
+     "show": {
+      "type": "sign",
+      "text": "ŞEB-İ ARUS",
+      "style": "green",
+      "tag": "WEDDING NIGHT"
+     }
+    },
+    {
+     "say": "For him, death meant *reunion* with God.",
+     "show": {
+      "type": "split",
+      "top": "SEPARATION",
+      "bottom": "REUNION",
+      "badge": "DEATH?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "According to legend, people of *every faith* joined his funeral.",
+     "show": {
+      "type": "photo",
+      "search": "Konya funeral procession",
+      "label": "THE FUNERAL",
+      "extra": 2,
+      "ai": "13th century Konya at night, crowds of people of different faiths in robes holding small oil lamps walking in a long funeral procession towards a green domed tomb, warm lantern light, clearly lit, realistic documentary reconstruction, faces small",
+      "ai_first": true
+     }
+    },
+    {
+     "say": "His tomb is now the *Mevlana Museum*.",
+     "show": {
+      "type": "photo",
+      "search": "Mevlana Museum Konya",
+      "label": "RUMI'S TOMB",
+      "extra": 2,
+      "must": [
+       "mevlana",
+       "mevlâna",
+       "rumi"
+      ]
+     }
+    },
+    {
+     "say": "Every December, Konya holds *Şeb-i Arus* ceremonies.",
+     "show": {
+      "type": "photo",
+      "search": "whirling dervishes Konya",
+      "label": "ŞEB-İ ARUS · KONYA",
+      "extra": 2,
+      "must": [
+       "dervish",
+       "derviş",
+       "sema",
+       "semazen",
+       "mevlevi",
+       "whirl"
+      ]
+     }
+    },
+    {
+     "say": "This year they ran from *December 7 to 17*.",
+     "show": {
+      "type": "sign",
+      "text": "DEC 7-17",
+      "style": "brown",
+      "tag": "KONYA · 2026"
+     }
+    },
+    {
+     "say": "UNESCO named *2007* the International Rumi Year.",
+     "show": {
+      "type": "doc",
+      "org": "UNESCO",
+      "row": "RUMI YEAR",
+      "value": "2007",
+      "unit": "800TH BIRTHDAY"
+     }
+    },
+    {
+     "say": "Could you see death *this way*?",
+     "show": {
+      "type": "split",
+      "top": "YES",
+      "bottom": "NO",
+      "badge": "YOU?"
+     }
+    },
+    {
+     "say": "Part 5: are his famous quotes *really his*?",
+     "show": {
+      "type": "title",
+      "lines": [
+       "PART 5",
+       "FAKE",
+       "QUOTES?"
+      ],
+      "red": 2
+     }
+    },
+    {
+     "say": "*Follow* for the finale.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "DEATH OR",
+     "WEDDING?"
+    ],
+    "red": 1,
+    "photo_search": "Mevlana Museum green dome"
+   },
+   "broll": [
+    "Mevlana Museum Konya",
+    "Mevlana tomb",
+    "whirling dervishes",
+    "Konya"
+   ],
+   "publish": {
+    "title": "Why His Death Is Called a Wedding Night 💍 Part 4 #shorts",
+    "description": "Rumi died in Konya on 17 December 1273. The night is called Şeb-i Arus, the 'wedding night' or 'night of union': for him, death meant reunion with the Beloved. Every December, Konya holds memorial ceremonies; in 2026 they ran from 7 to 17 December. UNESCO declared 2007, the 800th anniversary of his birth, the International Rumi Year.\n\nSources: UNESCO, Oxford University Press, Maclean's, Britannica, Wikipedia (Rumi, Sufi whirling).\n\nSeries: Secrets of Rumi — Part 4/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#rumi",
+     "#konya",
+     "#whirlingdervishes",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  },
+  {
+   "beats": [
+    {
+     "say": "That Rumi quote on your feed might *not be Rumi*.",
+     "show": {
+      "type": "photo",
+      "search": "Mevlana Museum Konya",
+      "label": "MEVLANA MUSEUM",
+      "extra": 2,
+      "must": [
+       "mevlana",
+       "mevlâna",
+       "rumi"
+      ]
+     },
+     "sfx": "hit"
+    },
+    {
+     "say": "He wrote mostly in *Persian*.",
+     "show": {
+      "type": "photo",
+      "search": "Masnavi manuscript",
+      "label": "MASNAVI MANUSCRIPT",
+      "extra": 2,
+      "must": [
+       "masnavi",
+       "mesnevi",
+       "mathnawi",
+       "rumi"
+      ]
+     }
+    },
+    {
+     "say": "The West met him through *free versions*.",
+     "show": {
+      "type": "sign",
+      "text": "THE ESSENTIAL RUMI",
+      "style": "blue",
+      "tag": "USA · 1995"
+     }
+    },
+    {
+     "say": "They sold over *half a million* copies.",
+     "show": {
+      "type": "number",
+      "value": "500,000+",
+      "label": "COPIES"
+     }
+    },
+    {
+     "say": "He's been called *America's best-selling poet*.",
+     "show": {
+      "type": "doc",
+      "org": "MACLEAN'S",
+      "row": "BEST-SELLING POET",
+      "value": "USA",
+      "sub": "BRAD GOOCH"
+     }
+    },
+    {
+     "say": "But critics say many versions *erase* his faith.",
+     "show": {
+      "type": "split",
+      "top": "TRANSLATION",
+      "bottom": "ORIGINAL",
+      "badge": "SAME?"
+     },
+     "sfx": "riser"
+    },
+    {
+     "say": "Even in Türkiye, his most famous line is *disputed*.",
+     "show": {
+      "type": "tape",
+      "text": "COME · WHOEVER YOU ARE"
+     }
+    },
+    {
+     "say": "Some researchers say it was *added* to his name later.",
+     "show": {
+      "type": "qmark",
+      "word": "WHOSE?"
+     }
+    },
+    {
+     "say": "Millions still visit his tomb *every year*.",
+     "show": {
+      "type": "photo",
+      "search": "Mevlana Museum visitors",
+      "label": "MEVLANA MUSEUM",
+      "extra": 2,
+      "must": [
+       "mevlana",
+       "mevlâna",
+       "rumi"
+      ]
+     }
+    },
+    {
+     "say": "And the dervishes still *whirl*.",
+     "show": {
+      "type": "photo",
+      "search": "whirling dervishes",
+      "label": "SEMA",
+      "extra": 2,
+      "must": [
+       "dervish",
+       "derviş",
+       "sema",
+       "semazen",
+       "mevlevi",
+       "whirl"
+      ]
+     }
+    },
+    {
+     "say": "Which Rumi line do *you* know? Drop it below!",
+     "show": {
+      "type": "qmark",
+      "word": "YOUR QUOTE?"
+     }
+    },
+    {
+     "say": "*Follow* for the next series.",
+     "show": {
+      "type": "icon",
+      "name": "eye",
+      "label": "FOLLOW · NEXT PART"
+     }
+    }
+   ],
+   "thumb": {
+    "lines": [
+     "IS IT",
+     "REALLY HIS?"
+    ],
+    "red": 1,
+    "photo_search": "Mevlana Museum Konya"
+   },
+   "broll": [
+    "Mevlana Museum Konya",
+    "whirling dervishes",
+    "Mevlevi sema ceremony",
+    "Konya"
+   ],
+   "publish": {
+    "title": "Is That Famous Rumi Quote Even His? 🤔 Part 5 #shorts",
+    "description": "Coleman Barks' free versions made Rumi 'the best-selling poet in America'; they have reportedly sold more than half a million copies. Critics say some popular English versions strip out his Islamic references. In Türkiye, the famous 'Come, come, whoever you are' quatrain is also disputed: some researchers say it was attributed to him later. Rumi wrote mostly in Persian.\n\nSources: UNESCO, Oxford University Press, Maclean's, Britannica, Wikipedia (Rumi, Sufi whirling).\n\nSeries: Secrets of Rumi — Part 5/5. Watch all parts on the channel.",
+    "hashtags": [
+     "#rumi",
+     "#konya",
+     "#whirlingdervishes",
+     "#turkiye",
+     "#history",
+     "#shorts"
+    ]
+   }
+  }
+ ],
+ "logo": {
+  "brand": "HIDDEN TÜRKİYE",
+  "mono": "HT"
+ }
+}
