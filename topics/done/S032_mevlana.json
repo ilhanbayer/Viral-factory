@@ -190,12 +190,10 @@
      "say": "*15 Kasım 1244*. Konya'da bir karşılaşma her şeyi değiştirdi.",
      "show": {
       "type": "photo",
-      "search": "Shams Tabrizi Konya",
+      "search": "Shams Tabrizi Mosque Konya",
       "label": "ŞEMS-İ TEBRÎZÎ",
       "extra": 2,
       "must": [
-       "shams",
-       "şems",
        "tabriz",
        "tebriz"
       ]
@@ -283,15 +281,15 @@
      "say": "Ne olduğu hâlâ *kesin bilinmiyor*.",
      "show": {
       "type": "photo",
-      "search": "Shams Tabrizi tomb",
-      "label": "ŞEMS'İN MAKAMI · KONYA",
+      "search": "Shams Tabrizi Mosque Konya",
+      "label": "KAYBOLUŞ",
       "extra": 2,
       "must": [
-       "shams",
-       "şems",
        "tabriz",
        "tebriz"
-      ]
+      ],
+      "ai": "empty narrow 13th century Konya street at dawn, a dark patched dervish cloak and a wooden staff left on stone steps of a Seljuk madrasa doorway, mist, mysterious mood, no people, realistic documentary reconstruction, clearly lit",
+      "ai_first": true
      }
     },
     {
@@ -325,7 +323,7 @@
    },
    "broll": [
     "Mevlana Museum Konya",
-    "Shams Tabrizi tomb Konya",
+    "Konya Seljuk architecture",
     "Konya",
     "whirling dervishes"
    ],
@@ -598,7 +596,7 @@
      "say": "Türbesi bugün *Mevlânâ Müzesi*.",
      "show": {
       "type": "photo",
-      "search": "Mevlana Museum tomb",
+      "search": "Mevlana Museum Konya",
       "label": "MEVLÂNA TÜRBESİ",
       "extra": 2,
       "must": [
