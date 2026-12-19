@@ -5,8 +5,8 @@
    "note": "Zapier çağrıları: yüklemeler + find_channel okumaları dahil (29 Kas: 2 throttled deneme dahil sayıldı)"
   },
   "2026-12": {
-   "uploads": 43,
-   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı); 12 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P1 (vwTOTZL_TNg); 13 Ara: TR S012 B3 (8bDKBSkRTJw; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ); 14 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P2 (H_nITcSz_Ho); 15 Ara: TR S012 B4 (MsYvLar4SXo; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ) + 1 doğrulama hatası (eksik parametreli deneme, video yüklenmedi — güvenli tarafta sayıldı); 16 Ara: EN find_channel (✔ Hidden Türkiye), EN S013e P3 (qHFZn9LjL9Y); 17 Ara: EN find_channel (✔ Hidden Türkiye), EN S030e P1 (xnKWqUilKww), EN S030e P2 (gfyPPdgTiQU); 18 Ara: EN find_channel (✔ Hidden Türkiye, 4.477 izlenme), EN S030e P3 (Vzvv3XI4ulU, video-68); EN S030e P4 (gSA7zxnKf3Q, video-70), EN S030e P5 (9577fgGrb2I, video-70) — Noel dizisi EN tamam"
+   "uploads": 45,
+   "note": "1 Ara: EN find_channel, EN S011e B4 yükleme, TR S010 B5 yükleme, TR find_channel; 2 Ara: EN find_channel, EN S011e B5, TR S011 B1; 3 Ara: EN find_channel, EN S012e P1, TR S011 B2; 4 Ara: TR S011 B3 (EN bütçe için atlandı); 5 Ara: EN find_channel, EN S012e P2, TR S011 B4; 6 Ara: EN find_channel, EN S012e P3, TR find_channel, TR S011 B5; 7 Ara: TR S011 B6 (EN bütçe için atlandı); 8 Ara: EN find_channel (özel araç connection_id'yi yok sayıp TR kanalını döndürdü), EN find_channel (execute_zapier_read_action + connection_id ✔ Hidden Türkiye), EN S012e P4; 9 Ara: TR S012 B1 yükleme (execute_zapier_write_action + TR connection_id ✔ İLGİNÇ BİLGİLER kanalı); 10 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S012e P5 (PaBmInUhlRE); 11 Ara: TR S012 B2 (z7tEMS7b1dc; ilk deneme parametre doğrulama hatası — güvenli tarafta sayıldı); 12 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P1 (vwTOTZL_TNg); 13 Ara: TR S012 B3 (8bDKBSkRTJw; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ); 14 Ara: EN find_channel (execute_zapier_read_action + EN connection_id ✔ Hidden Türkiye), EN S013e P2 (H_nITcSz_Ho); 15 Ara: TR S012 B4 (MsYvLar4SXo; execute_zapier_write_action + TR connection_id ✔ kanal UCj4AqO637OZjnjqpXxdlmNQ) + 1 doğrulama hatası (eksik parametreli deneme, video yüklenmedi — güvenli tarafta sayıldı); 16 Ara: EN find_channel (✔ Hidden Türkiye), EN S013e P3 (qHFZn9LjL9Y); 17 Ara: EN find_channel (✔ Hidden Türkiye), EN S030e P1 (xnKWqUilKww), EN S030e P2 (gfyPPdgTiQU); 18 Ara: EN find_channel (✔ Hidden Türkiye, 4.477 izlenme), EN S030e P3 (Vzvv3XI4ulU, video-68); EN S030e P4 (gSA7zxnKf3Q, video-70), EN S030e P5 (9577fgGrb2I, video-70) — Noel dizisi EN tamam; 19 Ara: EN find_channel (✔ Hidden Türkiye, 5.145 izlenme, 29 video), EN yatay-S030e_santa_en uzun video (NoO-6GZtMU0, 1920x1080 ffprobe ✔) — ARALIK BÜTÇESİ DOLDU (45/45)"
   }
  },
  "uploaded": {
@@ -482,7 +482,8 @@
    "video-66-S030e_santa_en_part2": "gfyPPdgTiQU",
    "video-68-S030e_santa_en_part3": "Vzvv3XI4ulU",
    "video-70-S030e_santa_en_part4": "gSA7zxnKf3Q",
-   "video-70-S030e_santa_en_part5": "9577fgGrb2I"
+   "video-70-S030e_santa_en_part5": "9577fgGrb2I",
+   "yatay-S030e_santa_en": "NoO-6GZtMU0"
   },
   "stats_2026-11-25": {
    "subscribers": 0,
@@ -570,6 +571,12 @@
    "views": 3397,
    "videos": 25,
    "note": "S030e P1-P2 yüklenmeden önce"
+  },
+  "stats_2026-12-19": {
+   "subscribers": 1,
+   "views": 5145,
+   "videos": 29,
+   "note": "uzun Noel videosu yüklenmeden önce"
   }
  },
  "tr_channel": {
@@ -733,7 +740,9 @@
   "S013e_basilica_cistern_en (video-62)": "P4 9,0 · P5 9,0 ONAYLI (Noel dizisinden sonra yükle)",
   "S016_nemrut (video-65)": "TR B2 9,0 ONAYLI · B1 8,9 · B3 8,4 (ay için AI kadın yüzü) · B4 8,8 · B5 8,5 ('CENDERE KÖPRÜSÜ'nde heykel başı)",
   "S030_noel_baba (video-68)": "TR B2 9,0 ONAYLI; EN P3 (video-68), P4 9,0 ve P5 9,0 (video-70) YAYINLANDI — S030e tamam",
-  "S031_hattusa (video-69)": "TR B2 9,0 · B3 9,0 · B4 9,0 ONAYLI; B1 8,6 (AI neoklasik saray) · B5 7,5 (Burning Man, New Mexico yangın haritası, AI çöl+deve) → düzeltildi, yeniden üretimde (çalışma 50311150833)"
+  "S031_hattusa (video-69)": "TR B2 9,0 · B3 9,0 · B4 9,0 ONAYLI; B1 8,6 (AI neoklasik saray) · B5 7,5 (Burning Man, New Mexico yangın haritası, AI çöl+deve) → düzeltildi, yeniden üretimde (çalışma 50311150833)",
+  "S031_hattusa (video-71)": "B1 8,8 (kapanış beyaz flaş geçişi, sorun değil) · B5 9,0 (gerçek ağaç halkası, AI kuraklık ve yanan tepeler üretildi; Gordion ardıç kirişleri Nature 2023 çalışmasıyla uyumlu) — B2-B5 ONAYLI, B1 8,8",
+  "S032_mevlana (video-72)": "B1 8,9 · B2 7,5 ('Şems'in makamı' karesinde aynı adlı yaşayan şarkıcının portresi) · B3 9,0 · B4 8,8 · B5 8,8 — yeniden üretimde (19 Ara dispatch)"
  },
  "note_zapier_pace": "Aralık: 7 Ara sonrası 26 çağrı / 24 gün → günde ~1 çağrı: TR YouTube ve EN dönüşümlü (EN günü: find_channel + 1-2 yükleme). Öncelik: TR Shorts sırası, sonra uzun yatay videolar (izlenme saati).",
  "note_tiktok_2026-12-05": "4 Ara 19:00 S011 B4: Instagram yayınlandı (DgiFrRRzI2r), TikTok HATA 401 'access token invalid' → Metricool'daki TikTok bağlantısının süresi doldu; kullanıcının Metricool'da TikTok'u yeniden bağlaması gerekiyor. Sonraki IG+TT gönderileri olduğu gibi bırakıldı (yeniden bağlanınca TikTok kendiliğinden devam eder; IG etkilenmiyor). 6 Ara: 5 Ara 19:00 S011 B5 de TikTok'ta 'Refresh token is invalid or expired' hatası verdi; IG yayınlandı (DgkqqqITLQ8). Kullanıcı Metricool'da TikTok'u yeniden bağlamalı.",
@@ -743,5 +752,6 @@
  "note_noel_2026-12-16": "S030e_santa_en (5 bölüm) EN kanalın önceliği: 17-24 Ara arası sırayla yükle (Noel'den önce bitsin), sonra S013e P4-P5. TR YouTube: S030 TR bölümleri + S012 B5. Zapier kalan 9 çağrı.",
  "note_saat_analizi_2026-12-17": "Saat tek başına belirleyici DEĞİL: 15 Ara 19:00 paylaşımı (S013 B4 Ağlayan Sütun) 1.329 izlenme aldı. İlk 3 sn'de geçilme oranı %30,3 (o hafta %34-59). Örneklem küçük; 110-135 izlenmeli bazı videolarda da oran düşük, yani tek neden bu da değil. Soru/gizem + tek ve net nesne kancası denenmeye devam.",
  "note_plan_2026-12-18": "Zapier kalan 6 çağrı. 18 Ara: find_channel + S030e P3+P4+P5 (P3/P4'ün YENİ sürümü 9+ ise) = 4 çağrı. Kalan 2: TR YouTube. Çalışma 50078700093 = S012, S017, S017e; 50079373683 = S029, S029e, S030, S030e. S031 18 Ara 14:47'de.",
- "note_plan_2026-12-19": "Zapier kalan 4 (41/45): 18 Ara S030e P4 (yeni sürüm 9+ ise) + P5. Kalan 2: 19-20 Ara TR S030 B1 (Noel Baba, Zapier TR bağlantısı) ya da EN S013e P4. Metricool Aralık sınırı dolu; 20 Ara S011 uzun bekliyor. Kuyruk: S032 Mevlânâ (+EN) 19 Ara, S033 Lale (+EN) 20 Ara."
+ "note_plan_2026-12-19": "Zapier kalan 4 (41/45): 18 Ara S030e P4 (yeni sürüm 9+ ise) + P5. Kalan 2: 19-20 Ara TR S030 B1 (Noel Baba, Zapier TR bağlantısı) ya da EN S013e P4. Metricool Aralık sınırı dolu; 20 Ara S011 uzun bekliyor. Kuyruk: S032 Mevlânâ (+EN) 19 Ara, S033 Lale (+EN) 20 Ara.",
+ "note_plan_2026-12-20": "Zapier Aralık 45/45: 1 Ocak'a kadar YouTube yüklemesi yok. Metricool Aralık sınırı dolu (20 Ara 15:00 S011 uzun beklemede, büyük olasılıkla hata verir). 1 Ocak'tan itibaren: EN S031e Hattuşa P1-P5, S032e; TR sırası S013'ten (Metricool IG+TT) ve Zapier TR. Kuyruk: S032+S032e yeniden üretim (19 Ara dispatch), S033 Lale 20 Ara 14:47."
 }

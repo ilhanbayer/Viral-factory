@@ -4,9 +4,9 @@
 
 **828 video** · **9 tanesi YouTube'da** · yeni videolar her gün otomatik eklenir · [tüm sürümler](https://github.com/ilhanbayer/Viral-factory/releases)
 
-**Sıradaki konular:** Dizi: Lalenin Gizli Tarihi → Series: The Secret History of Tulips (EN)
+**Sıradaki konular:** Dizi: Mevlânâ'nın Sırları → Series: Secrets of Rumi (EN) → Dizi: Lalenin Gizli Tarihi → Series: The Secret History of Tulips (EN)
 
-Zapier yükleme çağrısı (toplam): 88 · aylık sınır 45
+Zapier yükleme çağrısı (toplam): 90 · aylık sınır 45
 
 | Kapak | Video | İndir |
 |:-:|---|:-:|
